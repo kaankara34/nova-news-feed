@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "tr",
-  "generatedAt": "2026-11-28T03:30:41.368Z",
+  "generatedAt": "2026-11-29T03:32:25.547Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -78,6 +78,24 @@
   "total": 27,
   "articles": [
     {
+      "id": "b0f739263998f907e787",
+      "category": "Exhibitions",
+      "source": "Art Basel",
+      "sourceDomain": "artbasel.com",
+      "publishedAt": "2026-11-28T22:27:09.000Z",
+      "url": "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1",
+      "image": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_500/https://d2u3kfwd92fzu7.cloudfront.net/asset/news/Frame_36__3_.png",
+      "originalTitle": "Art Basel announces further highlights of its 2026 Miami Beach edition - Art Basel",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 60,
+      "brandFit": 90,
+      "title": "Art Basel Miami Beach 2026 Edisyonu Önemli Ayrıntılarını Duyurdu",
+      "excerpt": "Art Basel Miami Beach, 272 katılımcı galeri ve yeniden yapılandırılmış fuar alanı ile aralık ayında kapılarını açmaya hazırlanıyor. Etkinlik, çağdaş sanatın önde gelen isimlerini bir araya getirecek.",
+      "content": "Art Basel Miami Beach, 40'tan fazla ülke ve bölgeden 272 katılımcıyı bir araya getiren 2026 edisyonunun detaylarını duyurdu. Miami Beach Kongre Merkezi'nde gerçekleştirilecek fuar, VIP önizleme günlerinin ardından aralık ayında ziyaretçilerini ağırlayacak. Sergi alanında, katılımcıların ve seçici komitenin geri bildirimleri doğrultusunda daha odaklı ve yeniden yapılandırılmış bir düzen kuruldu. Galeriler sektörü, Latin Amerika ve Karayipler başta olmak üzere Amerika, Avrupa ve Asya'dan önde gelen sanat programlarını buluşturuyor. Mendes Wood DM, Gladstone, David Kordansky Gallery ve Mariane Ibrahim gibi pek çok uluslararası galeri, yirminci yüzyıl ve çağdaş sanatın önemli örneklerini sergileyecek. Öte yandan, dijital sanat dönemi inisiyatifi Zero 10, Miami Beach'teki en büyük katılımıyla yer alacak ve Art Basel Ödülleri yeniden sahiplerini bulacak."
+    },
+    {
       "id": "87d911a15f952f1eae1d",
       "category": "Art & Exhibitions",
       "source": "ARTnews.com",
@@ -106,30 +124,12 @@
       "originalTitle": "After nearly two decades, the Old Acropolis Museum in Athens re-opens - The Art Newspaper",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 70,
-      "brandFit": 95,
-      "title": "Atina'daki Tarihi Eski Akropolis Müzesi Yeniden Ziyarete Açıldı",
-      "excerpt": "Yunanistan'ın modern dönemde inşa edilen ilk müzesi olan Eski Akropolis Müzesi, kapsamlı restorasyon çalışmalarının ardından halkla yeniden buluşuyor.",
-      "content": "Yunanistan'ın modern dönemde inşa edilen ilk müzesi olan Eski Akropolis Müzesi, kapsamlı bir restorasyon projesinin ardından yeniden kapılarını açtı. 1874 yılında kurulan ve Akropolis tepesinin eteklerinde yer alan tarihî yapı, 2007 yılından bu yana ziyarete kapalıydı. Yeni Akropolis Müzesi'nin 2009 yılında hizmete girmesinin ardından uzun süre boş kalan binanın idari ofis ve depoya dönüştürülmesi planlanmış, ancak Yunan devleti bu fikirden vazgeçerek yapıyı orijinal amacına uygun bir sergi ve kültür alanına dönüştürme kararı almıştı. Müze, Atina'nın tarihi ile arkeolojisini merkeze alan sergilerin yanı sıra çağdaş sanat programlarına da ev sahipliği yapacak. Açılış kapsamında, kapatılacağını duyuran Neon sanat vakfının desteğiyle Amerikalı sanatçı Michael Rakowitz'in yerleştirmesi sergileniyor. \"What You Leave Behind Is Not What Is Engraved\" adlı eser, Osmanlı İmparatorluğu'nun çöküş dönemindeki nüfus mübadelesini ve göç olgusunu tuğlalar ile fırınlar aracılığıyla ele alıyor."
-    },
-    {
-      "id": "b0f739263998f907e787",
-      "category": "Exhibitions",
-      "source": "Art Basel",
-      "sourceDomain": "artbasel.com",
-      "publishedAt": "2026-11-27T14:38:09.000Z",
-      "url": "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1",
-      "image": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_500/https://d2u3kfwd92fzu7.cloudfront.net/asset/news/Frame_36__3_.png",
-      "originalTitle": "Art Basel announces further highlights of its 2026 Miami Beach edition - Art Basel",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 40,
+      "technicalValue": 80,
       "brandFit": 90,
-      "title": "Art Basel Miami Beach 2026, Yeni Galeri Sunumları ve Program Ayrıntılarını Açıkladı",
-      "excerpt": "272 katılımcıyı bir araya getiren Art Basel Miami Beach, 4-6 Aralık 2026 tarihlerinde Miami Beach Kongre Merkezi'nde gerçekleştirilecek ve ön izleme günleri 2-3 Aralık'ta yapılacak.",
-      "content": "Art Basel Miami Beach, 2026 edisyonuna yönelik yeni galeri sunumlarını, Conversations programını, Zero 10: Generation için kurumsal girişimleri ve sanatçı odaklı projeleri duyurdu. Küresel Lider Ortağı UBS olan etkinlik, 4-6 Aralık 2026 tarihlerinde Miami Beach Kongre Merkezi'nde düzenlenecek ve VIP ön izleme günleri 2 ile 3 Aralık tarihlerinde yapılacak. 40'tan fazla ülkeden ve bölgeden 272 katılımcıyı bir araya getiren fuar, çağdaş sanat pratiklerini yirminci yüzyıl ve savaş sonrası önemli eserlerle buluşturuyor. Fuar alanı, katılımcıların, koleksiyonerlerin ve Seçim Komitesi'nin geri bildirimleri doğrultusunda yeniden yapılandırıldı. Genişletilmiş ve daha odaklı bir yerleşim düzeni sunan sergi salonu, farklı ölçeklerdeki sunumların bir araya gelmesini sağlıyor. Kongre Merkezi'nin yanı sıra, Art Basel Ödülleri, sanat komisyonları ve Greater Miami genelindeki kurumsal sergiler de programın kapsamını genişletiyor. Galleries sektöründe Mendes Wood DM, Gladstone, David Kordansky Gallery, Mariane Ibrahim, Spinello Projects ve diğer uluslararası galeriler önemli sunumlar gerçekleştiriyor. Ayrıca Zero 10 projesinin dijital sanat edisyonu Miami Beach'te şimdiye kadarki en büyük ölçeğiyle geri dönüyor."
+      "title": "Atina'daki Eski Akropolis Müzesi Kapsamlı Restorasyonun Ardından Yeniden Ziyarete Açıldı",
+      "excerpt": "Yunanistan'ın modern dönemde inşa edilen ilk müzesi olan Eski Akropolis Müzesi, 2007 yılından bu yana kapalı kalmasının ardından kapsamlı bir restorasyonla yeniden açıldı.",
+      "content": "Yunanistan'ın modern çağdaş anlamda kurulan ilk müzesi olan ve Akropolis kayalığında yer alan Eski Akropolis Müzesi, pazartesi günü gerçekleştirilen törenle yeniden kapılarını açtı. 1874 yılında kurulan bina, 2007 yılına kadar hizmet verdikten sonra kentin güneyinde daha büyük bir müzenin inşa edilmesiyle boş kalmıştı. Uzun süre idari birimler ve depo olarak değerlendirilmesi planlanan yapı, 2019 yılında Yunan devletinin kararıyla özgün işlevine döndürüldü ve sergi alanına dönüştürüldü. Restorasyon çalışmalarının ardından kapılarını açan müze, antik eserleri çağdaş sanat programlarıyla buluşturuyor. Açılış sergisi kapsamında, kapanacağını duyuran Neon sanat vakfının desteğiyle Amerikalı sanatçı Michael Rakowitz'in göç olgusunu ve Akropolis'in geçmişini konu alan What You Leave Behind Is Not What Is Engraved başlıklı enstalasyonu yer alıyor. Eser, Osmanlı İmparatorluğu'nun çöküş dönemindeki nüfus mübadelesine ve yerinden edilme tarihine odaklanan özgün tuğlalar ile yeni üretilen tuğlaları bir araya getiriyor."
     },
     {
       "id": "a5cb2a814606c5a9db2a",
@@ -142,12 +142,12 @@
       "originalTitle": "Brussels’s expansive, €230m Kanal art complex set to open in former Citroën garage - The Art Newspaper",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 95,
-      "technicalValue": 90,
-      "brandFit": 100,
-      "title": "Brüksel'deki 230 Milyon Avroluk Kanal Sanat Kompleksi Açılıyor",
-      "excerpt": "Eski bir Citroën garajında yer alan ve uzun süren tartışmalar ile maliyet artışlarına sahne olan 40 bin metrekarelik Kanal sanat kompleksi kapılarını açıyor.",
-      "content": "Brüksel'deki Charleroi-Brüksel Kanalı kıyısında yer alan eski bir Citroën garajı ve teşhir salonunda kurulan Kanal sanat kompleksi kapılarını açıyor. 1934 tarihli yapı, Brüksel-Capital Region tarafından 2015 yılında kültürel merkeze dönüştürülmek üzere satın alınmıştı. noAarchitecten, EM2N ve Sergison Bates'in uluslararası ortaklığıyla hayata geçirilen 40 bin metrekarelik kompleks, oditoryum, arşiv alanları ve sergi salonlarını barındırıyor. 2017 yılında Paris'teki Centre Pompidou ile imzalanan anlaşma kapsamında müze, küratöryel destek ve koleksiyon erişimi sağlıyor. Açılış sergisi \"A Truly Immense Journey\", uluslararası ödünç eserlerin yanı sıra Belçika bağlantılı çağdaş sanatçıların işlerini bir araya getiren 350 esere ev sahipliği yapıyor. Başlangıçta 150 milyon avro olarak öngörülen bütçe yaklaşık 230 milyon avroya yükselirken, projenin finansmanı ve yerel sanatçılara yeterince yer verilmemesi gibi konular eleştirilere neden oldu. Müze yönetimi, kapsayıcılığı önceliklendirerek toplumu sürece dahil etmeyi hedeflerken, 2030 yılına kadar yıllık 550 bin ziyaretçi çekmeyi bekliyor."
+      "editorialScore": 90,
+      "technicalValue": 95,
+      "brandFit": 95,
+      "title": "Brüksel'in Eski Citroën Garajında Kurulan 230 Milyon Avroluk Kanal Sanat Kompleksi Açılıyor",
+      "excerpt": "Brüksel'in eski bir Citroën garajında yer alan ve uzun süren tartışmalar ile artan maliyetlerin ardından hayata geçirilen 40 bin metrekarelik Kanal sanat kompleksi kapılarını açıyor.",
+      "content": "Brüksel'in Charleroi-Brüksel Kanalı kıyısında, 1934 tarihli eski bir Citroën garajı ve teşhir salonunda yer alan Kanal kompleksi kapılarını açıyor. Brüksel-Başkent Bölgesi'nin 2015 yılında kültürel merkez oluşturmak amacıyla edindiği alan, noAarchitecten, EM2N ve Sergison Bates'in aralarında bulunduğu uluslararası bir ekip tarafından tasarlandı. Toplam 40 bin metrekarelik alana yaygınlaşan komplekste rassembleur adı verilen idari bina, CIVA mimarlık merkezine ev sahipliği yapacak Kanal Architecture ve sergi alanı yer alıyor. Paris'teki Centre Pompidou ile yapılan anlaşma çerçevesinde modern ve çağdaş sanat eserlerine ev sahipliği yapacak olan kurumun açılış sergisi A Truly Immense Journey, üç katta 350 eseri bir araya getiriyor. Projenin başlangıçta 150 milyon avro olarak belirlenen bütçesi yaklaşık 230 milyon avroya yükseldi. Bölgesel hükümetin verilerine göre, 2027 yılına kadar çevredeki yol yapım çalışmaları devam edecek olan kurum, 2030 yılına kadar yıllık 550 bin ziyaretçi çekmeyi hedefliyor."
     },
     {
       "id": "64a03870fd054e1d6452",
@@ -179,11 +179,29 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 90,
-      "technicalValue": 75,
+      "technicalValue": 70,
       "brandFit": 95,
-      "title": "Victoria and Albert Müzesi, Osmanlı Sanatı Üzerine Çevrim İçi Kurs Düzenliyor",
-      "excerpt": "Victoria and Albert Müzesi, 14. yüzyıldan 19. yüzyıla kadar Osmanlı sanatını ve mimarisini inceleyen beş haftalık çevrim içi bir kurs duyurdu. 22 Şubat 2027 tarihinde başlayacak programın katılım ücreti 125 Sterlin olarak belirlendi.",
-      "content": "Victoria and Albert Müzesi, Osmanlı sanatının gelişimini ve mimari eserlerini ele alan çevrim içi bir eğitim programı sunuyor. 22 Şubat 2027 ile 22 Mart 2027 tarihleri arasında gerçekleştirilecek kurs, pazartesi günleri beş hafta boyunca devam edecek. Katılımcılar, ders kayıtlarına kurs bitiminden sonra ek beş hafta boyunca erişebilecek. Kursun katılım ücreti 125 Sterlin olarak açıklandı. Biletler, V&A üyeleri için 2 Aralık 2026 tarihinde, genel katılımcılar için ise 4 Aralık 2026 tarihinde satışa sunulacak. Program, Bursa'daki Yeşil Cami'nin çinilerinden İstanbul'daki Dolmabahçe Sarayı'na kadar geniş bir yelpazede Osmanlı görsel kültürünü inceleyecek. Çevrim içi kursa katılım yaşı 18 ve üzeri olarak belirlendi. Eğitimi sanat tarihçisi Dr. Antonia Gatward Cevizli yönetecek. Haftalık ders konuları arasında ilk başkentler Bursa ve Edirne, Topkapı Sarayı ve 19. yüzyıl Osmanlı resmi yer alıyor. Program, İznik çinileri, halılar, kadifeler ve el yazması resimler gibi zengin bir görsel materyal sunmayı amaçlıyor. Başvuru ve kayıt işlemleri için müzenin ilgili birimleriyle iletişime geçilebiliyor."
+      "title": "Victoria and Albert Museum Osmanlı Sanatı Üzerine Çevrim İçi Kurs Düzenliyor",
+      "excerpt": "Victoria and Albert Museum, 22 Şubat - 22 Mart 2027 tarihleri arasında Osmanlı Sanatı: İnanç, Güzellik ve Güç başlıklı çevrim içi bir kurs düzenliyor. Kursun katılım ücreti 125 İngiliz Sterlini olarak belirlendi.",
+      "content": "Victoria and Albert Museum, Osmanlı sanatının erken dönemlerinden imparatorluğun son yıllarına kadar uzanan gelişimini inceleyen çevrim içi bir eğitim programı duyurdu. Osmanlı Sanatı: İnanç, Güzellik ve Güç başlıklı kurs, 22 Şubat ile 22 Mart 2027 tarihleri arasında gerçekleştirilecek. Beş hafta boyunca pazartesi günleri düzenlenecek olan program, katılımcılara ders kayıtlarına erişim için ekstra beş haftalık bir izleme süresi de sunuyor. Sanat tarihçisi Dr. Antonia Gatward Cevizli tarafından liderlik edilecek kursun ücreti 125 İngiliz Sterlini olarak açıklandı. Program, Bursa ve Edirne'deki ilk başkentlerden Topkapı Sarayı'na, İznik seramiklerinin bitkisel motiflerinden 19. yüzyıl Osmanlı resim sanatına kadar geniş bir yelpazeyi kapsıyor. Üyeler için öncelikli bilet satışları 2 Aralık 2026 tarihinde başlarken, genel bilet satışları 4 Aralık 2026 tarihinde açılacak. Program, katılımcılara Osmanlı İmparatorluğu'nun sanat ve mimari üzerindeki küresel etkisini tarihi bir perspektifle inceleme imkanı tanıyor."
+    },
+    {
+      "id": "674106d5910b8e8ad969",
+      "category": "Art & Exhibitions",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "publishedAt": "2026-11-26T18:28:25.000Z",
+      "url": "https://www.artnews.com/art-news/market/marie-antoinette-breast-bowl-hammers-past-estimate-rare-1234808074/",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/11/ARTNEWS-SIZING-2.png?w=1024",
+      "originalTitle": "Rare Marie Antoinette ‘Breast Bowl’ Hammers for $2.47 M. in Paris, Surpassing Top Estimate - ARTnews.com",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 80,
+      "technicalValue": 50,
+      "brandFit": 85,
+      "title": "Marie Antoinette'e Ait Nadide 'Göğüs Kasesi' Paris'te Müzayedede Satıldı",
+      "excerpt": "Fransız Kraliçe Marie Antoinette'e ait nadide porselen fincan, Paris'teki bir müzayedede yüksek bir fiyatla alıcı buldu. Sèvres kraliyet fabrikası tarafından üretilen eser, beklentileri aştı.",
+      "content": "Fransa Kraliçesi Marie Antoinette'e ait olan ve özel koleksiyonda kalan son \"Göğüs Kaselerinden\" biri, Paris'teki Hôtel Drouot'da düzenlenen müzayedede 2,25 milyon euro yani 2,47 milyon dolara satıldı. Komisyonlarla birlikte bu rakam 2,945 milyon euroya ulaştı. Eser, 2 milyon euroluk yüksek tahminini geride bıraktı. Sèvres Kraliyet Porselen Fabrikası tarafından 1787 yılında üretilen parça, Versailles yakınlarındaki Rambouillet'de bulunan kraliyet süt işletmesi için hazırlanan dört çanak arasında yer alıyordu. Antik Yunan mastos kaplarından esinlenilerek yapılan sert hamurlu porselen, et rengine boyanmış olup uç kısmında meme ucu barındırıyor. Eser, Kasım 2025'te hayatını kaybeden Fransız tüccar Claude Meyer'in koleksiyonundan çıkarken, çocukları tarafından depodaki kutular arasında bulundu. Eserin üç benzeri Sèvres Müzesi ve Napoli'deki Museo Duca di Martina gibi kamusal koleksiyonlarda korunuyor. Satışa keçi başı kabartmalarıyla süslenmiş yontulmuş bir üç ayaklı sehpa da eşlik etti."
     },
     {
       "id": "5b555958b7a3a83b2569",
@@ -238,24 +256,6 @@
       "title": "Victoria and Albert Müzesi İstanbul'un İki İmparatorluk Tarihini Sergiliyor",
       "excerpt": "Victoria and Albert Müzesi, Bizans Constantinople'ü ile Osmanlı İstanbul'unun sanat ve tasarım geleneklerini inceleyen sergi için geniş yazılı bir rehber yayımladı. Rehber, kentin 16 asırlık başkentlik rolünü ve iki imparatorluk mirasını ele alıyor.",
       "content": "Victoria and Albert Müzesi tarafından yayımlanan sergi rehberi, bir şehrin iki farklı imparatorluğa başkentlik yapma geçmişini inceliyor. Roma İmparatoru I. Constantinus tarafından 330 yılında Nova Roma olarak adlandırılan kent, daha sonra Constantinople adını alarak Bizans İmparatorluğu'nun merkezi haline geldi. 1453 yılında Bizans'ın düşüşünün ardından şehir, Osmanlı İmparatorluğu'nun başkenti oldu ve 1922 yılına kadar bu statüsünü korudu. Asya ve Avrupa'nın kesişim noktasında yer alan metropol, deniz yolları üzerindeki stratejik konumu sayesinde ticaret ve kültür merkezi oldu. Sergi rehberinde, kentin mimari yapısı, surları, su tedarik sistemleri ve dini kalıntıları ele alınıyor. Bizans döneminde dini ve siyasi yaşamda önemli bir yer tutan kutsal tasvirler ve ikonalar ile Osmanlı döneminde metin ve hat sanatı üzerinden ifade edilen manevi anlayış arasındaki kontrast vurgulanıyor. İstanbul Arkeoloji Müzeleri, Cambridge Üniversitesi Fitzwilliam Müzesi, Dublin Chester Beatty Kütüphanesi, Atina Benaki Müzesi ve Louvre Müzesi gibi kurumlardan ödünç alınan fildişi levhalar, cameo mücevherler ve kitabeler sergilenen eserler arasında yer alıyor. Bizans dönemi sur kalıntıları ve Valens Su Kemeri gibi mühendislik başarıları da kentin güvenliğini ve refahını sağlayan unsurlar olarak belgeleniyor."
-    },
-    {
-      "id": "6212e9fd078422dfd408",
-      "category": "Art & Exhibitions",
-      "source": "ARTnews.com",
-      "sourceDomain": "artnews.com",
-      "publishedAt": "2026-11-25T20:38:16.000Z",
-      "url": "https://www.artnews.com/art-news/news/tate-liverpool-plans-fall-2027-reopening-surrealism-survey-1234807954/",
-      "image": "https://www.artnews.com/wp-content/uploads/2026/11/Salvador-Dali-Lobster-Telephone-1938-Salvador-Dali-Gala-Salvador-Dali-FoundationDACS-London-2026.jpeg?w=1024",
-      "originalTitle": "Tate Liverpool Plans Fall 2027 Reopening With Surrealism Survey - ARTnews.com",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 50,
-      "brandFit": 85,
-      "title": "Tate Liverpool 2027 Sonbaharında Sürrealizm Sergisiyle Yeniden Açılıyor",
-      "excerpt": "Tate Liverpool, 30 milyon sterlinlik dönüşümün ardından 2027 sonbaharında kapılarını açacak ve açılışı Salvador Dalí ile Man Ray gibi isimlerin eserlerini içeren sürrealizm sergisiyle yapacak.",
-      "content": "Tate Liverpool, Royal Albert Dock'taki 1846 yapımı eski bir depoda sürdürülen 30 milyon sterlinlik dönüşüm çalışmalarının ardından 2027 sonbaharında yeniden ziyaretçileriyle buluşmaya hazırlanıyor. Galeri, açılışını müzenin 1988 yılındaki ilk sürrealist sergisine atıfta bulunan \"Surrealism: Staging Dream Worlds\" başlıklı seçkiyle gerçekleştirecek. 2027 sonbaharından 2028 ilkbaharına kadar sürecek olan sergide Salvador Dalí, Eileen Agar ve Man Ray gibi sanatçıların eserleri yer alacak. Tate Liverpool'un açıklamasına göre etkinlik, hareketin sahne tasarımları ve kostümleri üzerindeki rolünü inceleyerek tiyatro ve dans tarihindeki önemini de ele alacak. Sergi kapsamında Dorothea Tanning'in The Witch balesi için hazırladığı kostüm tasarımları, Sheila Legge'nin 1936'daki Londra Uluslararası Sürrealizm Sergisi'ndeki performansına ait fotoğraflar ve Ted Joans'ın arşiv malzemeleri de izleyiciyle buluşacak. Ekim 2023'te kapanan ve ilk olarak 2025'te açılması planlanan galeri, fon toplama sürecindeki zorluklar nedeniyle açılış tarihini ertelemek zorunda kaldı. 6a architects firması tarafından yürütülen mimari yenileme projesinin toplam maliyeti ise 35 milyon sterlin olarak duyuruldu."
     },
     {
       "id": "1e6e6f8b4991e63388f3",
@@ -322,12 +322,12 @@
       "originalTitle": "Are trees on buildings more than a greenwashing gimmick? - Dezeen",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 80,
+      "editorialScore": 80,
+      "technicalValue": 85,
       "brandFit": 85,
-      "title": "Binalardaki Ağaçlar Mimari Bir Çözüm mü Yoksa Çevresel Bir Göz Boyama mı?",
-      "excerpt": "Dünya genelinde artan ağaç kaplı binalar trendi, karbon maliyeti, biyolojik çeşitlilik ve yapısal zorluklar ekseninde mimarlık dünyasını ikiye böldü.",
-      "content": "Son on yılda New York, Paris, Şanghay ve Sidney gibi şehirlerde ağaç barındıran binalar yaygınlaşarak dönemin tanımlayıcı mimari akımlarından biri haline geldi. BIG, MVRDV, MAD ve Ateliers Jean Nouvel gibi stüdyolar bu yaklaşımı benimserken, her proje yeşil aklama ve hile iddialarını beraberinde getiriyor. Buro Happold bünyesinde çalışan Fernando Scherner, binalardaki bitki örtüsünün biyolojik çeşitliliği desteklediğini ve yaprakların sağladığı gölge ile terlemenin evleri serin tutarak enerji kullanımını azalttığını belirtiyor. Ancak eleştirmenler, ağaçların ve toprağın ağırlığını taşımak için gereken ekstra çelik ve betonun yarattığı öncül karbon maliyetinin, ağaçların tutacağı karbonu fazlasıyla aşabileceğini savunuyor. Dünya Yeşil Bina Konseyi'nden Carolina Montano Owen, ağaçların nispeten yavaş karbon tuttuğuna dikkat çekiyor. Milano'daki Bosco Verticale gibi projeler başarıyla uygulanırken, Sidney'deki One Central Park ve Çin'deki Qiyi City Forest Garden gibi bazı yapılarda bakım sorunları ve düşen saksılar gibi ciddi problemler yaşandı. Uzmanlar, bu tür projelerin disiplinler arası ekiplerle, botanik bilgisiyle ve her projenin kendi koşullarına göre ele alınması gerektiği konusunda birleşiyor."
+      "title": "Binalarda Ağaç Kullanımı: Mimari Bir Çözüm mü Yoksa Çevresel Bir Göz Boyama mı?",
+      "excerpt": "Dünya genelinde binalar üzerine inşa edilen ağaçlar ve bitkilendirme projeleri mimarlık dünyasında tartışma yaratıyor. Uzmanlar biyolojik çeşitliliğe ve soğutmaya katkısını savunurken, karbon maliyeti ve yapısal yükler konusunda eleştiriler yöneltiyor.",
+      "content": "Son yıllarda New York, Paris, Şanghay ve Sidney gibi şehirlerde ağaçlarla kaplı binalar mimari eğilimler arasında öne çıkıyor. Buro Happold'dan Fernando Scherner, bitkilendirmenin biyolojik çeşitliliği desteklediğini ve yaprakların sağladığı gölge ile buharlaşmanın sıcak havalarda binaları soğutarak enerji kullanımını azalttığını belirtiyor. Buna karşın eleştirmenler, ağaçların ve toprak yükünün gerektirdiği ek beton ve çeliğin getirdiği karbon maliyetinin, bitkilerin tuttuğu karbondan çok daha yüksek olduğunu savunuyor. World Green Building Council'dan Carolina Montano Owen, bu tür uygulamalarda karbon emisyonlarının öncelikli gerekçe olmasının tartışmalı olduğunu ifade ediyor. Milano'daki Bosco Verticale gibi öncü projeler botanikçilerle işbirliği içinde yürütülürken, Sidney ve Çengdu gibi farklı coğrafyalarda planlama hataları, bakım zorlukları veya bitki kayıpları gibi çeşitli sorunlar da yaşandı. Uzmanlar, bitkilendirmenin yüzeysel bir estetik unsurdan ziyade bütüncül bir çevresel strateji olarak ele alınması gerektiğini vurguluyor."
     },
     {
       "id": "457dc4231280f1a9c8b9",
@@ -343,9 +343,9 @@
       "editorialScore": 85,
       "technicalValue": 80,
       "brandFit": 90,
-      "title": "Brüksel'deki Eski Citroën Garajı, Yeni Kültür Merkezine Dönüştürüldü",
-      "excerpt": "Atelier Kanal konsorsiyumu tarafından restore edilen eski Citroën garajı, 40 bin metrekarelik alana sahip bir müze ve kamusal kültür merkezi olarak Brüksel'de açılıyor. Mekân, Centre Pompidou koleksiyonundan eserlere ev sahipliği yapıyor.",
-      "content": "EM2N, noAarchitecten ve Sergison Bates mimarlık bürolarından oluşan Atelier Kanal konsorsiyumu tarafından tasarlanan Kanal, Brüksel'de kapılarını açıyor. Charleroi-Brüksel Kanalı kıyısında 1933-1934 yıllarında inşa edilen eski Citroën kompleksi, 40 bin metrekarelik alana sahip bir müze ve kamusal kültür merkezine dönüştürüldü. Proje, 20 bin metrekareden fazla serbestçe erişilebilen kamusal alan sunarken çağdaş sanat, mimarlık, performans ve sinema etkinliklerini tek çatı altında topluyor. Centre Pompidou ile yürütülen uzun vadeli ortaklık sayesinde kurum, dünyanın önde gelen modern ve sanat koleksiyonlarından birine erişim sağlıyor. Açılış sergisi A truly immense journey, 20. yüzyılın başından günümüze uzanan 350'den fazla eseri bir araya getiriyor. Yapının beş katı boyunca sergi galerileri, performans ve film odaları, atölyeler, kütüphane ve araştırma merkezi yer alıyor. Ayrıca mimarlık müzesi CIVA'nın yeni evi olan Kanal Architecture, yapılı çevre ile toplum arasındaki ilişkiyi inceleyen programlar düzenliyor. Assemble tarafından tasarlanan 700 metrekarelik kapalı oyun alanı ise kentin endüstriyel geçmişine gönderme yaparken çocuklara yönelik kamusal alanlar sunuyor."
+      "title": "Brüksel'deki Eski Citroën Garajı Yeni Kültür Merkezine Dönüştü",
+      "excerpt": "Brüksel'deki eski Citroën garajı, Atelier Kanal konsorsiyumu tarafından 40.000 metrekarelik bir müze ve kamusal kültür merkezine dönüştürülerek 28 Kasım 2026 tarihinde kapılarını açıyor.",
+      "content": "EM2N, noAarchitecten ve Sergison Bates architects ortaklığındaki Atelier Kanal tarafından tasarlanan Kanal, Brüksel'de 28 Kasım 2026 tarihinde kapılarını açıyor. Charleroi-Brüksel Kanalı kıyısında 1933-1934 yıllarında inşa edilen eski Citroën kompleksi, 40.000 metrekarelik bir müze ve kamusal kültür merkezine dönüştürüldü. Proje, 20.000 metrekareden fazla serbestçe erişilebilir kamusal alan sunuyor. Centre Pompidou ile yapılan uzun vadeli ortaklık sayesinde kurum, modern ve çağdaş sanat koleksiyonlarına ev sahipliği yapıyor. Açılış sergisi A truly immense journey, 20. yüzyılın başından günümüze 350'den fazla eseri bir araya getiriyor. Kompleks içerisinde sergi galerileri, performans ve film odaları, kütüphane, araştırma merkezi ve Assemble tasarımlı 700 metrekarelik kapalı bir çocuk oyun alanı yer alıyor. Ayrıca mimarlık, peyzaj ve şehircilik üzerine programlar yürüten Kanal Architecture da bu bünyede hizmet verecek."
     },
     {
       "id": "47ba8fd0a15f225c4cbe",
@@ -376,12 +376,12 @@
       "originalTitle": "“Intensely physical patterns” cloak Gerhard Richter’s self-designed gallery in Doha - Dezeen",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 80,
-      "brandFit": 88,
-      "title": "Doha'da Sanatçi Gerhard Richter Tasarımlı Altıgen Galeri Ziyarete Açıldı",
-      "excerpt": "Sanatçı Gerhard Richter ve Selldorf Architects işbirliğiyle MIA Park'ta inşa edilen Doha Pavilion, sanatçının Strip resimlerinden ilham alan renkli çinilerle kaplandı.",
-      "content": "Doha'daki MIA Park'ta yer alan Doha Pavilion, sanatçı Gerhard Richter ve ABD'li stüdyo Selldorf Architects ortaklığıyla kalıcı bir kamusal yapı ve galeri olarak tasarlandı. İslami sanat geometrilerine atıfta bulunan altıgen yapı, Richter'in soyut resimlerini dikey şeritlere böldüğü Strip resim serisinden ilham alan psikodelik ve kaleydoskopik çinilerle kaplandı. Richter, 2013 yılında kenti ziyaret ettiğinde edindiği izlenimlerin bu pavilyon fikrini tetiklediğini belirtti. Mimar Annabelle Selldorf, projenin sanatçının soyutlama alanındaki uzun yıllara dayanan araştırmalarının derin bir sonucu olduğunu ifade etti. Galeri alanının içerisinde, Richter'in arşiv niteliğindeki eserlerinin yanı sıra pavilyona özel üretilen Strip Tower isimli üç parçalı heykel gibi yeni çalışmaları da sergileniyor. Yapının açılışı, Rubaiya Qatar 2026 uluslararası görsel sanatlar bienalinin ilk edisyonuyla aynı döneme denk geldi."
+      "editorialScore": 80,
+      "technicalValue": 75,
+      "brandFit": 90,
+      "title": "Gerhard Richter ve Selldorf Architects Tasarımı Doha Pavilion Kapılarını Açtı",
+      "excerpt": "Sanatçı Gerhard Richter ve Selldorf Architects işbirliğiyle Doha'daki MIA Park'ta inşa edilen Doha Pavilion, altıgen formu ve psikodelik çini kaplamalarıyla ziyarete açıldı.",
+      "content": "Sanatçı Gerhard Richter ile ABD merkezli Selldorf Architects tarafından tasarlanan Doha Pavilion, Katar'daki MIA Park'ta kalıcı bir kamusal yapı ve galeri olarak açıldı. IM Pei tarafından tasarlanan İslam Eserleri Müzesi'nin yakınındaki bu altıgen yapı, Richter'in soyut resim çalışmalarından türetilen renkli ve tekrarlayan geometrik desenlerle kaplandı. Richter, 2013 yılındaki Doha ziyaretinin ve kentin mimari geçmişinin bu tasarımı şekillendirmede etkili olduğunu belirtti. Yapının dış cephesi, sanatçının Strip resim serisinin temellerini oluşturan desenlere atıfta bulunan seramiklerle kaplandı. Mimar Annabelle Selldorf, projenin Richter'in soyutlama alanındaki araştırmalarının somut bir yansıması olduğunu ifade etti. Galeri alanında sanatçının arşivsel eserlerinin yanı sıra mekân için özel olarak üretilen Strip Tower gibi yeni heykelleri de sergileniyor. Binanın açılışı, Rubaiya Qatar 2026 görsel sanatlar bienaliyle aynı döneme denk geldi."
     },
     {
       "id": "deaf56f559e6da82caad",
@@ -395,11 +395,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 84,
-      "brandFit": 86,
-      "title": "Le Corbusier'nin Zürih'teki Son Yapısı Sökülüp Taşınabilir mi?",
-      "excerpt": "Fransız-İsviçreli mimar Le Corbusier'nin Zürih Göl kıyısındaki cam ve çelikten oluşan son binası Pavillon Le Corbusier, prefabrikasyona dayalı tasarımı ve sökülebilirliği hakkındaki söylentilere rağmen beton merdivenleri ve rampasıyla orijinal yerine bağlı kalmaya devam ediyor.",
-      "content": "Zürih Gölü kıyısında yer alan Pavillon Le Corbusier, mimarın tamamlanan son binası olma özelliğini taşıyor. Cam ve çelik kullanılarak inşa edilen bu yapı, mimarın bu formatta inşa edilen tek binası konumunda bulunuyor. Galeri sahibi Heidi Weber ile yapılan 50 yıllık arsa kiralama anlaşmasının ardından 1967 yılında kapılarını açan yapı, prefabrikasyon ilkeleri doğrultusunda yaklaşık 22.000 vida kullanılarak şantiyede birleştirilen modüler birimlerden oluşuyor. Binanın mülkiyet ve kira süresinin sona ermesinin ardından, Heidi Weber'in yapıyı söküp başka bir yere taşımaya çalışmış olabileceğine dair şehirde dolaşan yaygın söylentiler, yapının dış görünüşü itibarıyla sökülebilir olduğu izlenimini vermesinden kaynaklanıyor. Ancak Museum für Gestaltung Zürich direktörü Christian Brändle'a göre, binanın beton rampası ve merdiveni nedeniyle yapının sökülüp başka bir yerde yeniden kurulması teknik olarak mümkün değil. 2019 yılından bu yana Zürih Tasarım Müzesi'nin bir parçası olarak yönetilen yapı, Kovid-19 sonrası gerçekleştirilen restorasyon çalışmalarının ardından göl kenarındaki konumunda yer almaya devam ediyor."
+      "technicalValue": 80,
+      "brandFit": 90,
+      "title": "Le Corbusier'in Zürih'teki Son Eseri Taşınabilir mi?",
+      "excerpt": "Fransız-İsviçreli mimar Le Corbusier'in cam ve çelikten oluşan son yapısı Pavillon Le Corbusier, sökülüp taşınabilirliği konusundaki tartışmalarla gündeme geliyor.",
+      "content": "Zürih Gölü kıyısında yer alan Pavillon Le Corbusier, ünlü mimarın cam ve çelik malzemeyle inşa edilen tek yapısı olma özelliğini taşıyor. Galeri sahibi Heidi Weber'in girişimleri ve belediye ile yapılan elli yıllık arazi anlaşması sayesinde hayata geçirilen yapı, 15 Temmuz 1967 tarihinde ziyarete açıldı. Müze direktörü Christian Brändle, binanın sökülerek başka bir yere taşınabileceğine dair şehirdeki yaygın söylentilere değiniyor. Prefabrikasyon ilkelerine göre tasarlanan ve binlerce vidanın yanı sıra standart küp modülleriyle kurulan yapının sökülmesinin, beton merdiven ve rampa nedeniyle teknik olarak mümkün olmadığını belirtiyor. Yapının tasarımında makine çağının mimari yansımaları ve standartlaştırılmış elemanlar ön plana çıkıyor. Zaman içinde mülkiyet ve bakım tartışmaları yaşayan yapı, 2019 yılından bu yana Zürih Tasarım Müzesi yönetimi altında bulunuyor. Kapsamlı bir restorasyon sürecinden geçen yapı, hareketli bir mimari anlayış ile yerine bağlı kalan geleneksel yapı kavramı arasındaki tezatlığı gözler önüne seriyor."
     },
     {
       "id": "de9bf5957bf60ce438a1",
@@ -412,12 +412,12 @@
       "originalTitle": "A first look at Burberry’s Christmas tree for London’s V&A Museum, which features a collaboration with artist Ann Carrington - Wallpaper*",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 88,
+      "editorialScore": 85,
       "technicalValue": 80,
-      "brandFit": 92,
-      "title": "V&A Müzesi için Tasarlanan Yılbaşı Ağacında Günlük Nesneler Sanata Dönüştü",
-      "excerpt": "Londra'daki Victoria and Albert Müzesi, yaratıcı yönetmen Daniel Lee ve sanatçı Ann Carrington işbirliğiyle hazırlanan 16 feet uzunluğundaki yılbaşı ağacını sergiliyor.",
-      "content": "Londra'daki 172 yıllık Victoria and Albert Müzesi, yeni yıl kutlamaları kapsamında sergilenmek üzere hazırlanan yılbaşı ağacını tanıttı. Müzenin büyük giriş salonunda kurulan 16 feet yüksekliğindeki heykel, yaratıcı yönetmen Daniel Lee'nin tasarımıyla ve sanatçı Ann Carrington'ın katkılarıyla hayata geçirildi. Buluntu ve atık nesneleri kullanan Carrington, teneke kutular, yemek takımları, gümüş tepsiler, madeni paralar ve çatal bıçakları roset ve kurdele gibi süslemelere dönüştürdü. Tasarımda yer alan çay kutusu gibi bazı nesnelerin geleneksel Britanya yılbaşı kutlamalarıyla doğrudan ilişkili olduğu belirtildi. Enstalasyon, müzenin Prens Consort Galerisi'nde devam eden 'The Burberry Trench: Crafting an Icon' sergisiyle aynı döneme denk geliyor. Müze direktörü Tristram Hunt, işbirliğinden duydukları memnuniyeti dile getirirken, serginin 3 Ocak 2027 tarihine kadar ziyaret edilebileceği açıklandı."
+      "brandFit": 90,
+      "title": "Burberry ve Sanatçı Ann Carrington Londra'daki V&A Müzesi İçin Yılbaşı Ağacı Tasarladı",
+      "excerpt": "Burberry yaratıcı direktörü Daniel Lee ve sanatçı Ann Carrington, Londra'daki Victoria and Albert Museum için günlük objelerden oluşan 16 fit yüksekliğinde bir yılbaşı ağacı heykeli hazırladı.",
+      "content": "İngiliz moda evi Burberry’nin 170. yıl kutlamaları kapsamında V&A müzesinin Prince Consort Gallery bölümünde sergilenen 'The Burberry Trench: Crafting an Icon' sergisi devam ederken, kurum müzenin yılbaşı ağacı tasarımı için Burberry yaratıcı direktörü Daniel Lee ile iş birliği yaptı. Müzenin ana giriş salonuna kurulan 16 fit yüksekliğindeki heykel, Margate'te yaşayan ve buluntu nesnelerle yaptığı heykellerle tanınan İngiliz sanatçı Ann Carrington tarafından tasarlandı. Eserde madeni paralar, tabaklıklar, gümüş tepsiler ve bisküvi kutuları gibi günlük hayatta kullanılan pek çok nesne roket ve kurdele gibi dekoratif detaylara dönüştürüldü. V&A direktörü Tristram Hunt, iş birliğinden duyduğu memnuniyeti dile getirirken, Lee ve Carrington'ın tanıdık malzemeleri dönüştürerek ziyaretçilere yeni bir bakış açısı sunduğunu belirtti. Siper kaotunun tarihini ve ikonik geçmişini ele alan sergi ve yılbaşı yerleştirmesi, 3 Ocak 2027 tarihine kadar ziyaret edilebilecek."
     },
     {
       "id": "ee695718eb6abca82a80",
@@ -556,12 +556,12 @@
       "originalTitle": "Building a Permanent Home for a Space Shuttle Was an Engineering Endeavor - Engineering News-Record",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 90,
-      "brandFit": 80,
-      "title": "Los Angeles'ta Uzay Mekiği Endeavour İçin Yeni Sergi Alanı Açıldı",
+      "editorialScore": 75,
+      "technicalValue": 85,
+      "brandFit": 70,
+      "title": "Los Angeles'ta Uzay Mekiği Endeavour İçin Yeni Merkez Açıldı",
       "excerpt": "California Science Center bünyesinde inşa edilen 450 milyon dolar değerindeki Samuel Oschin Air and Space Center, fırlatma pozisyonundaki tek uzay mekiği Endeavour'a ev sahipliği yapmak üzere kapılarını açtı.",
-      "content": "California Science Center bünyesindeki 200 bin sq-ft büyüklüğündeki Samuel Oschin Air and Space Center, 13 Kasım'da törenle açıldı. Yaklaşık 450 milyon dolara mal olan yeni merkez, 2011 yılından bu yana 25 uçuş gerçekleştiren ve fırlatma pozisyonunda sergilenen dünyadaki tek uzay mekiği olan Endeavour'u barındırıyor. Proje kapsamında, mekiğin geometrisine uygun olarak 200 ft yüksekliğinde eğrisel paslanmaz çelikten bağımsız bir yapı tasarlandı. California Science Center yönetimi ve proje yetkilileri, sismik analizlerin ve inşaat sürecinin en zorlu aşamaları oluşturduğunu belirtti. Mekiğin etrafındaki kırılgan termal silika karoların korunması için işçiler güvenlik önlemlerini üst düzeye çıkardı. Arup mühendislik firmasının verilerine göre, yapı yer hareketlerine karşı 3 çift sürtünmeli sarkaç izolatör yatakla desteklendi. Yapının yüksekliği, Exposition Park kampüsündeki diğer tesisleri gölgede bırakmaması için 25 ft yer altında olacak şekilde planlandı ve toplam yükseklik 200 ft ile sınırlandırıldı."
+      "content": "Los Angeles'taki California Science Center bünyesinde yer alan Samuel Oschin Air and Space Center, 13 Kasım tarihinde törenle açıldı. Toplam 450 milyon dolara mal olan ve 200 bin metrekarelik alana yayılan merkez, kalkış pozisyonunda sergilenen dünyadaki tek uzay mekiği olma özelliğini taşıyan Endeavour'ı barındırıyor. 2011 yılının Haziran ayında son uçuşunu gerçekleştiren mekik; yörünge aracı, iki katı yakıt roket hızlandırıcısı ve harici tanktan oluşan 20 kat yüksekliğindeki yapısıyla sergileniyor. ZGF Architects, genel yüklenici MATT Construction ve mühendislik firması Arup iş birliğiyle tasarlanan yapı, diğer sergilerden bağımsız olarak mekiğin geometrisine uygun biçimde inşa edildi. Proje yetkilileri, yapının sismik analiz süreçlerinin en zorlu aşamayı oluşturduğunu belirtti. Sismik riskleri yönetmek amacıyla binanın temelinde altı adet üçlü sürtünmeli sarkaç yalıtım yatağı kullanıldı. Yapının inşası sırasında mekiğin hassas termal silika karolarını korumak için 400 işçi görev aldı ve özel güvenlik önlemleri uygulandı. Exposition Park kampüsünde yer alan 200 fit yüksekliğindeki bina, bölgedeki diğer tesislerin gölgesinde kalmaması için 25 fit derinliğe inşa edildi."
     }
   ]
 }

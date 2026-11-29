@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "en",
-  "generatedAt": "2026-11-28T03:30:41.368Z",
+  "generatedAt": "2026-11-29T03:32:25.547Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -78,6 +78,24 @@
   "total": 27,
   "articles": [
     {
+      "id": "b0f739263998f907e787",
+      "category": "Exhibitions",
+      "source": "Art Basel",
+      "sourceDomain": "artbasel.com",
+      "publishedAt": "2026-11-28T22:27:09.000Z",
+      "url": "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1",
+      "image": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_500/https://d2u3kfwd92fzu7.cloudfront.net/asset/news/Frame_36__3_.png",
+      "originalTitle": "Art Basel announces further highlights of its 2026 Miami Beach edition - Art Basel",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 60,
+      "brandFit": 90,
+      "title": "Art Basel Announces Further Highlights for 2026 Miami Beach Edition",
+      "excerpt": "Art Basel Miami Beach has revealed further highlights for its upcoming December edition, featuring 272 exhibitors, a reconfigured floor layout, and expanded institutional collaborations.",
+      "content": "Art Basel Miami Beach has released further highlights for its 2026 edition, convening 272 exhibitors from more than 40 countries and territories. Taking place at the Miami Beach Convention Center, the fair features VIP preview days leading into public dates in December. Shaped by feedback from exhibitors and the selection committee, the 2026 edition introduces a reconfigured floor layout designed to create closer dialogue between presentations. The Galleries sector brings together prominent artistic programs from the Americas, Europe, Asia, and beyond, featuring major modern, postwar, and contemporary works by artists represented by galleries such as Mendes Wood DM, Gladstone, David Kordansky Gallery, and Mariane Ibrahim. Furthermore, the Zero 10 digital art initiative returns in its largest iteration to date alongside the Art Basel Awards."
+    },
+    {
       "id": "87d911a15f952f1eae1d",
       "category": "Art & Exhibitions",
       "source": "ARTnews.com",
@@ -106,30 +124,12 @@
       "originalTitle": "After nearly two decades, the Old Acropolis Museum in Athens re-opens - The Art Newspaper",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 70,
-      "brandFit": 95,
-      "title": "Historic Old Acropolis Museum in Athens Reopens After Decades",
-      "excerpt": "Greece's first modern museum, the Old Acropolis Museum, welcomes the public once again following extensive restoration works.",
-      "content": "Greece's first museum built in modern times, the Old Acropolis Museum, reopened its doors following a major restoration project. Founded in 1874 and nestled into the Acropolis hill, the historic building had been inaccessible to the public since 2007. After a newer Acropolis Museum opened in 2009, the older building remained empty for years with plans to convert it into storage and offices; however, the Greek state reversed this decision to restore the venue for exhibition and cultural purposes. The museum will host exhibitions focusing on the history and archaeology of Athens alongside contemporary art programmes. For the reopening, the venue presents an installation by American artist Michael Rakowitz, commissioned by the roving art foundation Neon, which has announced its closure. Titled What You Leave Behind Is Not What Is Engraved, the installation explores population exchanges during the collapse of the Ottoman Empire and themes of migration through bricks and kilns."
-    },
-    {
-      "id": "b0f739263998f907e787",
-      "category": "Exhibitions",
-      "source": "Art Basel",
-      "sourceDomain": "artbasel.com",
-      "publishedAt": "2026-11-27T14:38:09.000Z",
-      "url": "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1",
-      "image": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_500/https://d2u3kfwd92fzu7.cloudfront.net/asset/news/Frame_36__3_.png",
-      "originalTitle": "Art Basel announces further highlights of its 2026 Miami Beach edition - Art Basel",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 40,
+      "technicalValue": 80,
       "brandFit": 90,
-      "title": "Art Basel Miami Beach 2026 Announces New Gallery Presentations and Program Details",
-      "excerpt": "Bringing together 272 exhibitors, Art Basel Miami Beach will take place from December 4-6, 2026, at the Miami Beach Convention Center, with VIP preview days on December 2-3.",
-      "content": "Art Basel Miami Beach has announced new highlights for its 2026 edition, including presentations in Galleries, the Conversations program, institutional initiatives for Zero 10: Generation, and artist-led projects. With UBS as its Global Lead Partner, the event takes place from December 4 to 6, 2026, at the Miami Beach Convention Center, featuring VIP Preview Days on December 2 and 3. Bringing together 272 exhibitors from over 40 countries and territories, the fair connects contemporary practices with significant twentieth-century and postwar works. The 2026 edition features a reconfigured, more focused showfloor shaped by feedback from exhibitors, collectors, and the Selection Committee. This layout distributes international programs across the Convention Center to create deeper engagement. Beyond the venue, the Art Basel Awards, public programs, and institutional exhibitions across Greater Miami extend the cultural landscape. The Galleries sector features presentations from international exhibitors including Mendes Wood DM, Gladstone, David Kordansky Gallery, Mariane Ibrahim, Spinello Projects, Ortuzar, Crèvecœur, OMR, and others. Additionally, Zero 10 returns to Miami Beach in its largest iteration to date, bringing together 21 exhibitors across 19 projects."
+      "title": "Old Acropolis Museum in Athens Re-opens After Nearly Two Decades Following Major Restoration",
+      "excerpt": "Greece's first modern museum, the Old Acropolis Museum has reopened following a major restoration project after remaining closed to the public since 2007.",
+      "content": "Greece's first modern museum, nestled into the Acropolis hill and established in 1874, reopened following a major restoration project after remaining inaccessible since 2007. Following the construction of a larger museum down the hill in 2009, the historic building had faced proposals for conversion into administrative offices and storage. The Greek state reversed this plan in 2019, deciding to restore the building to its original purpose. The restored museum now hosts a rotating selection of antiquities alongside contemporary art exhibitions. The inaugural contemporary presentation features an installation by American artist Michael Rakowitz, commissioned by the roving art foundation Neon. Titled What You Leave Behind Is Not What Is Engraved, the installation examines population exchanges during the collapse of the Ottoman Empire and incorporates historical and newly fired bricks to reflect histories of displacement."
     },
     {
       "id": "a5cb2a814606c5a9db2a",
@@ -142,12 +142,12 @@
       "originalTitle": "Brussels’s expansive, €230m Kanal art complex set to open in former Citroën garage - The Art Newspaper",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 95,
-      "technicalValue": 90,
-      "brandFit": 100,
-      "title": "Brussels Expansive €230m Kanal Art Complex Set to Open",
-      "excerpt": "Situated in a former Citroën garage, the 40,000-square-metre Kanal art complex opens its doors following years of debate and budget increases.",
-      "content": "Established in a former Citroën garage and showroom along the Charleroi-Brussels Canal, the Kanal art complex opens its doors. The 1934 structure was acquired by the Brussels-Capital Region in 2015 to be transformed into a cultural centre. Executed by an international team including noAarchitecten, EM2N and Sergison Bates, the 40,000-square-metre complex houses an auditorium, archives and exhibition spaces. Under an agreement signed in 2017 with Paris's Centre Pompidou, the institution gains access to collection works and curatorial support. The inaugural exhibition, titled A Truly Immense Journey, features 350 works combining international loans with pieces by contemporary artists connected to Belgium. The initial investment budget of €150m rose to approximately €230m, while the project faced debates regarding funding and institutional partnerships. Emphasizing inclusivity and public engagement, the museum aims to attract 550,000 visitors annually by 2030."
+      "editorialScore": 90,
+      "technicalValue": 95,
+      "brandFit": 95,
+      "title": "Brussels’s Expansive, €230m Kanal Art Complex Set to Open in Former Citroën Garage",
+      "excerpt": "Situated in a former Citroën garage, the 40,000-square-metre Kanal art complex opens in Brussels following years of debate regarding its funding and institutional partnerships.",
+      "content": "Located along the Charleroi-Brussels Canal in a 1934 former Citroën garage and showroom, the Kanal complex opens to the public. Acquired by the Brussels-Capital Region in 2015, the site was developed by an international team including noAarchitecten, EM2N and Sergison Bates. Spanning 40,000 square metres, the complex features three structures housing an auditorium, the CIVA architecture archives, and exhibition spaces developed in partnership with Paris's Centre Pompidou under an agreement running until 2031. The inaugural exhibition, A Truly Immense Journey, presents 350 works across three levels. The initial investment budget of 150 million euros rose to approximately 230 million euros. While surrounding redevelopment works are scheduled to continue through late 2027, the institution projects an annual attendance of 550,000 visitors by 2030."
     },
     {
       "id": "64a03870fd054e1d6452",
@@ -179,11 +179,29 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 90,
-      "technicalValue": 75,
+      "technicalValue": 70,
       "brandFit": 95,
-      "title": "Victoria and Albert Museum Organises Online Course on Ottoman Art",
-      "excerpt": "The Victoria and Albert Museum has announced a five-week online course examining Ottoman art and architecture from the 14th to the 19th century. Starting on 22 February 2027, the programme costs £125.",
-      "content": "The Victoria and Albert Museum is offering an educational online programme exploring the development and architectural works of Ottoman art. Scheduled to run from 22 February 2027 to 22 March 2027, the course will take place every Monday for five weeks. Participants will have access to lecture recordings for an additional five weeks following the conclusion of the course. The participation fee for the programme is set at £125. Tickets become available to V&A members on 2 December 2026 and to the general public on 4 December 2026. The programme examines Ottoman visual culture across a wide spectrum, from the tiles of the Green Mosque in Bursa to Dolmabahçe Palace in Istanbul. Participation in the online course is restricted to individuals aged 18 and over. The sessions will be led by art historian Dr Antonia Gatward Cevizli. Weekly lecture topics include the early capitals of Bursa and Edirne, Topkapı Palace, and 19th-century Ottoman painting. The programme aims to present a rich visual collection including Iznik ceramics, carpets, velvets, and manuscript paintings. Enquiries regarding enrollment and registration can be directed to the museum's admissions team."
+      "title": "Victoria and Albert Museum Announces Online Course on Ottoman Art",
+      "excerpt": "The Victoria and Albert Museum is holding an online course titled Art of the Ottomans: Faith, Beauty and Power from 22 February to 22 March 2027. The course fee is set at £125.",
+      "content": "The Victoria and Albert Museum has announced an online educational program examining the development of Ottoman art from its early beginnings to the final decades of the empire. Titled Art of the Ottomans: Faith, Beauty and Power, the course will run from 22 February to 22 March 2027. Scheduled for Mondays over five weeks, the program also provides participants with an additional five weeks to catch up on lecture recordings. Led by art historian Dr. Antonia Gatward Cevizli, the course is priced at £125. The curriculum covers a wide spectrum ranging from the first capitals of Bursa and Edirne to Topkapı Palace, the floral motifs of Iznik ceramics, and 19th-century Ottoman painting. Priority booking for members opens on 2 December 2026, while general booking begins on 4 December 2026. The program offers participants the opportunity to examine the global impact of the Ottoman Empire on art and architecture from a historical perspective."
+    },
+    {
+      "id": "674106d5910b8e8ad969",
+      "category": "Art & Exhibitions",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "publishedAt": "2026-11-26T18:28:25.000Z",
+      "url": "https://www.artnews.com/art-news/market/marie-antoinette-breast-bowl-hammers-past-estimate-rare-1234808074/",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/11/ARTNEWS-SIZING-2.png?w=1024",
+      "originalTitle": "Rare Marie Antoinette ‘Breast Bowl’ Hammers for $2.47 M. in Paris, Surpassing Top Estimate - ARTnews.com",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 80,
+      "technicalValue": 50,
+      "brandFit": 85,
+      "title": "Rare Marie Antoinette 'Breast Bowl' Fetches High Price at Paris Auction",
+      "excerpt": "A rare porcelain bowl once belonging to Queen Marie Antoinette has sold at a Paris auction for a price exceeding its high estimate, originating from the royal Sèvres manufactory.",
+      "content": "One of the last known breast bowls once owned by Queen Marie Antoinette hammered for 2.25 million euros at an evening auction in Paris at Hôtel Drouot. Including fees, the total reached 2.945 million euros, surpassing its high estimate of 2 million euros. Produced in 1787 by the Royal Sèvres manufactory, the hard-paste porcelain piece was among four delivered for the royal pleasure dairy in Rambouillet gifted by King Louis XVI. Inspired by ancient Greek mastos drinking cups, the bowl is painted in fleshy light pink with an areola and nipple at the tip. The rare object originates from the collection of the late French dealer Claude Meyer, whose children discovered it in storage boxes following his passing in November 2025. Three of the original four bowls are housed in public institutions including the Musée de Sèvres and the Museo Duca di Martina in Naples. The sale included an intricately carved tripod stand featuring relief decorations of goat heads designed to hold the vessel upside down."
     },
     {
       "id": "5b555958b7a3a83b2569",
@@ -238,24 +256,6 @@
       "title": "Victoria and Albert Museum Exhibits the Two-Empire History of Istanbul",
       "excerpt": "The Victoria and Albert Museum has published a large print guide for an exhibition examining the art and design traditions of Byzantine Constantinople and Ottoman Istanbul. The guide highlights the city's 16-century role as a capital and its dual imperial heritage.",
       "content": "An exhibition guide published by the Victoria and Albert Museum examines the history of a single city serving as the capital for two distinct empires. Named Nova Roma by Roman Emperor Constantine I in 330 CE, the city subsequently became known as Constantinople, serving as the centre of the Byzantine Empire. Following the fall of Byzantium in 1453, the city became the capital of the Ottoman Empire, maintaining this status until 1922. Located at the intersection of Asia and Europe, the metropolis functioned as a hub of trade and culture due to its strategic position on maritime routes. The exhibition guide discusses the city's architectural fabric, defensive walls, water supply systems, and religious relics. It highlights the contrast between sacred images and icons that held a prominent place in Byzantine religious and political life, and the spiritual expression conveyed through text and calligraphy during the Ottoman era. Works on display include ivory plaques, cameo jewels, and inscriptions borrowed from institutions such as the Istanbul Archaeological Museums, the Fitzwilliam Museum at the University of Cambridge, the Chester Beatty Library in Dublin, the Benaki Museum in Athens, and the Louvre Museum. Engineering achievements such as Byzantine wall remnants and the Valens Aqueduct are also documented as elements that sustained the city's security and prosperity."
-    },
-    {
-      "id": "6212e9fd078422dfd408",
-      "category": "Art & Exhibitions",
-      "source": "ARTnews.com",
-      "sourceDomain": "artnews.com",
-      "publishedAt": "2026-11-25T20:38:16.000Z",
-      "url": "https://www.artnews.com/art-news/news/tate-liverpool-plans-fall-2027-reopening-surrealism-survey-1234807954/",
-      "image": "https://www.artnews.com/wp-content/uploads/2026/11/Salvador-Dali-Lobster-Telephone-1938-Salvador-Dali-Gala-Salvador-Dali-FoundationDACS-London-2026.jpeg?w=1024",
-      "originalTitle": "Tate Liverpool Plans Fall 2027 Reopening With Surrealism Survey - ARTnews.com",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 50,
-      "brandFit": 85,
-      "title": "Tate Liverpool Plans Fall 2027 Reopening With Surrealism Exhibition",
-      "excerpt": "Following a £30 million transformation, Tate Liverpool will reopen in fall 2027 with an exhibition featuring works by Salvador Dalí, Eileen Agar, and Man Ray.",
-      "content": "Tate Liverpool is preparing to reopen in fall 2027 after undergoing a £30 million transformation of its home inside an 1846 warehouse on the Royal Albert Dock. The gallery will mark its reopening with the exhibition “Surrealism: Staging Dream Worlds,” echoing the institution's inaugural surrealist show held in 1988. Scheduled to run from fall 2027 through spring 2028, the exhibition will present works by artists such as Salvador Dalí, Eileen Agar, and Man Ray. According to Tate Liverpool, the showcase will additionally explore the movement's significant role in theater and dance history through major stage set and costume commissions. Visitors will also be able to view Dorothea Tanning's costume designs for the ballet The Witch, photographs documenting Sheila Legge's performance at the 1936 International Surrealist Exhibition in London, and archival materials from Ted Joans. The gallery originally closed in October 2023 with a planned reopening for 2025, but fundraising challenges pushed the schedule back. Architectural redesign of the building is being handled by 6a architects as part of an overall £35 million renovation effort."
     },
     {
       "id": "1e6e6f8b4991e63388f3",
@@ -322,12 +322,12 @@
       "originalTitle": "Are trees on buildings more than a greenwashing gimmick? - Dezeen",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 80,
+      "editorialScore": 80,
+      "technicalValue": 85,
       "brandFit": 85,
-      "title": "Are Trees on Buildings an Architectural Solution or Greenwashing?",
-      "excerpt": "The rising global trend of tree-covered buildings has divided the architectural world over carbon costs, biodiversity, and structural challenges.",
-      "content": "Over the past decade, buildings featuring trees have sprouted globally in cities such as New York, Paris, Shanghai, and Sydney, becoming a defining architectural trend. While studios like BIG, MVRDV, MAD, and Ateliers Jean Nouvel have embraced this approach, nearly every project triggers accusations of greenwashing. Fernando Scherner of Buro Happold notes that vegetation on buildings supports biodiversity and provides natural cooling through shade and evapotranspiration, reducing air conditioning needs. However, critics argue that the extra structural steel and concrete required to support trees and soil generate upfront carbon emissions that far outweigh what the trees can sequester. Carolina Montano Owen of the World Green Building Council points out that trees sequester carbon relatively slowly compared to these upfront manufacturing costs. While projects like Milan's Bosco Verticale achieved international acclaim, others like Sydney's One Central Park and China's Qiyi City Forest Garden faced severe maintenance issues, falling planters, and pest infestations. Experts emphasize that such arboreal architecture demands rigorous multidisciplinary collaboration, botanical expertise, and case-by-case feasibility assessments rather than acting as a mere aesthetic decoration."
+      "title": "Trees on Buildings: Architectural Innovation or Environmental Greenwashing?",
+      "excerpt": "The integration of trees and vegetation onto buildings worldwide sparks debate among architects and engineers. While proponents highlight biodiversity and cooling benefits, critics raise concerns regarding carbon costs and structural loads.",
+      "content": "Buildings adorned with trees have emerged across cities such as New York, Paris, Shanghai, and Sydney over the past decade. Fernando Scherner of Buro Happold notes that vegetation boosts biodiversity and that leaf shade and evapotranspiration effectively cool buildings in hot weather, reducing energy use. However, critics argue that the carbon cost of additional concrete and steel required to support trees and soil outweighs the carbon sequestered by the plants. Carolina Montano Owen of the World Green Building Council points out that using carbon sequestration as a primary justification is problematic given the upfront emissions. While pioneering projects like Milan's Bosco Verticale involved extensive botanical collaboration, other locations such as Sydney and Chengdu have encountered maintenance challenges, pest issues, and structural incidents. Experts emphasize that incorporating greenery must function as an integrated environmental strategy rather than a purely decorative aesthetic choice."
     },
     {
       "id": "457dc4231280f1a9c8b9",
@@ -343,9 +343,9 @@
       "editorialScore": 85,
       "technicalValue": 80,
       "brandFit": 90,
-      "title": "Former Citroen Garage in Brussels Transformed into a New Cultural Center",
-      "excerpt": "Restored by Atelier Kanal, the former Citroen garage opens in Brussels as a 40,000-square-meter museum and public cultural center, hosting modern and contemporary art from the Centre Pompidou collections.",
-      "content": "Designed by Atelier Kanal—a consortium comprising EM2N, noAarchitecten, and Sergison Bates architects—Kanal opens in Brussels as a 40,000-square-meter museum and public cultural center. Built in 1933 and 1934 along the Charleroi-Brussels Canal, the former Citroen complex preserves its monumental industrial architecture while incorporating exhibition galleries, performance and film auditoriums, workshops, a library, and research facilities. More than 20,000 square meters of the space remain freely accessible to the public. Through a long-term partnership with the Centre Pompidou, the institution gains access to a major collection of modern and contemporary art. The opening exhibition, A truly immense journey, brings together over 350 works ranging from the early 20th century to the present day. The complex also houses Kanal Architecture, formerly known as CIVA, focusing on the built environment and urbanism. Additionally, a 700-square-meter indoor playground designed by Assemble reflects the industrial history of the surrounding neighborhood through an exploratory landscape for children."
+      "title": "Former Citroen Garage in Brussels Converted into Cultural Center",
+      "excerpt": "The former Citroen garage in Brussels is transformed into a 40,000-square-meter museum and cultural center by Atelier Kanal, opening on November 28, 2026.",
+      "content": "Designed by Atelier Kanal, a consortium of EM2N, noAarchitecten, and Sergison Bates architects, Kanal opens in Brussels on November 28, 2026. Built in 1933-34 along the Charleroi-Brussels Canal, the former Citroen complex has been transformed into a 40,000-square-meter museum and public cultural center featuring over 20,000 square meters of freely accessible public space. Through a partnership with Centre Pompidou, the institution gains access to modern and contemporary art collections. The inaugural exhibition, A truly immense journey, gathers over 350 works ranging from the early 20th century to the present. The facility accommodates exhibition galleries, performance and film auditoriums, a library, a research center, and a 700-square-meter indoor playground designed by Assemble. Additionally, Kanal Architecture will operate within the complex to focus on the built environment and urbanism."
     },
     {
       "id": "47ba8fd0a15f225c4cbe",
@@ -376,12 +376,12 @@
       "originalTitle": "“Intensely physical patterns” cloak Gerhard Richter’s self-designed gallery in Doha - Dezeen",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 80,
-      "brandFit": 88,
-      "title": "Artist Gerhard Richter Opens Hexagonal Gallery Pavilion in Doha",
-      "excerpt": "Built in MIA Park through a collaboration between artist Gerhard Richter and Selldorf Architects, the Doha Pavilion features vibrant tiles inspired by Richter's Strip paintings.",
-      "content": "Located in MIA Park in Doha, the Doha Pavilion was conceived as a permanent public structure and gallery space designed by artist Gerhard Richter in collaboration with US studio Selldorf Architects. Featuring a six-sided hexagonal form, the pavilion is wrapped in psychedelic, kaleidoscopic tiles that recall geometric patterns found in Islamic art, nodding to Richter's Strip painting series. Richter noted that his 2013 visit to the city sparked the idea for a structure uniting the themes of that body of work. Architect Annabelle Selldorf described the design as a profound culmination of the artist's years of research into abstraction. Inside the gallery, visitors can view archival works alongside new pieces created specifically for the pavilion, including a freestanding tripartite sculpture titled the Strip Tower. The opening of the Doha Pavilion coincides with the inaugural edition of the Rubaiya Qatar 2026 international visual arts quadrennial."
+      "editorialScore": 80,
+      "technicalValue": 75,
+      "brandFit": 90,
+      "title": "Doha Pavilion Designed by Gerhard Richter and Selldorf Architects Opens in Qatar",
+      "excerpt": "Designed by artist Gerhard Richter in collaboration with Selldorf Architects, the Doha Pavilion opens in MIA Park featuring a hexagonal form and kaleidoscopic exterior tiles.",
+      "content": "Conceived by artist Gerhard Richter and US-based Selldorf Architects, the Doha Pavilion has opened as a permanent public structure and gallery within MIA Park in Qatar. Situated near the Museum of Islamic Art designed by I.M. Pei, the hexagonal building features an exterior wrapped in kaleidoscopic tiles referencing Islamic geometry and Richter's own Strip painting series. Richter noted that his 2013 visit to Doha and the local architecture inspired the pavilion's thematic development. Annabelle Selldorf described the structure as a culmination of the artist's research into abstraction, materialized through intense physical patterns. The interior gallery space exhibits both archival pieces and new works created specifically for the site, including a tripartite freestanding sculpture titled the Strip Tower. The opening of the pavilion coincides with the inaugural edition of the Rubaiya Qatar 2026 visual arts quadrennial."
     },
     {
       "id": "deaf56f559e6da82caad",
@@ -395,11 +395,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 84,
-      "brandFit": 86,
-      "title": "Can Le Corbusier's Last Building in Zurich Be Disassembled and Shipped?",
-      "excerpt": "French-Swiss architect Le Corbusier's final glass and steel building on Lake Zurich, Pavillon Le Corbusier, remains anchored to its original site by concrete stairs and a ramp, despite rumors regarding its prefabricated design and potential disassembly.",
-      "content": "Situated on the shores of Lake Zurich, the Pavillon Le Corbusier is the final completed building by the French-Swiss architect. Constructed from glass and steel, it is his only building built in this format. Following a 50-year land lease agreement initiated by gallerist Heidi Weber, the pavilion opened in 1967. Designed around prefabricated principles, the building was assembled on site using approximately 22,000 screws and modular units. After the half-century land lease period came to a close, popular rumors circulated in the city suggesting that Weber attempted to dismantle and relocate the building alongside interior furnishings due to its prefabricated appearance. However, according to Christian Brändle, director of the Museum für Gestaltung Zürich, unscrewing and rebuilding the structure elsewhere is technically impossible because its staircase and ramp are made of concrete. Managed since 2019 as part of the Zurich Design Museum following major restoration work, the building remains anchored to its original lakeside plot."
+      "technicalValue": 80,
+      "brandFit": 90,
+      "title": "Can Le Corbusier's Final Building in Zurich Be Disassembled?",
+      "excerpt": "French-Swiss architect Le Corbusier's final glass and steel structure, Pavillon Le Corbusier, draws attention regarding debates over its disassembly.",
+      "content": "Situated on the shores of Lake Zurich, the Pavillon Le Corbusier remains the renowned architect's only structure constructed from glass and steel. Realized through the efforts of gallerist Heidi Weber and a fifty-year land lease, the pavilion officially opened on July 15, 1967. Christian Brändle, director of the Museum für Gestaltung Zürich, addresses local rumors regarding whether the building could be taken apart. Although the pavilion was designed using modular units and thousands of screws to reflect prefabrication principles, Brändle explains that dismantling and relocating it is technically impossible due to its concrete staircase and ramp. The structure embodies modernist ideas concerning industrial design and machine-age habitation. Following various maintenance disputes and changes in management, the building has been operated by the Zurich Design Museum since 2019. Having undergone major restoration work, the pavilion continues to highlight the tension between mobile architectural concepts and site-bound permanence."
     },
     {
       "id": "de9bf5957bf60ce438a1",
@@ -412,12 +412,12 @@
       "originalTitle": "A first look at Burberry’s Christmas tree for London’s V&A Museum, which features a collaboration with artist Ann Carrington - Wallpaper*",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 88,
+      "editorialScore": 85,
       "technicalValue": 80,
-      "brandFit": 92,
-      "title": "Burberry and Ann Carrington Unveil New Christmas Tree at London V&A Museum",
-      "excerpt": "The Victoria and Albert Museum in London features a new Christmas tree created by Daniel Lee and artist Ann Carrington.",
-      "content": "London's Victoria and Albert Museum has unveiled its new Christmas tree installation, conceived by creative director Daniel Lee in collaboration with artist Ann Carrington. Constructed in the grand entrance hall of the 172-year-old institution, the 16ft sculpture transforms everyday objects into holiday decorations. Carrington utilised found and discarded items, including tin cans, plates, silver trays, money boxes and cutlery, to create rosettes and ribbons. Several objects, such as biscuit tins, feature direct relevance to traditional British festive celebrations. The project accompanies 'The Burberry Trench: Crafting an Icon', an exhibition running concurrently in the museum's Prince Consort Gallery. V&A director Tristram Hunt welcomed the festive installation, noting that visitors can view the free display until January 3, 2027."
+      "brandFit": 90,
+      "title": "Burberry and Artist Ann Carrington Design Christmas Tree for London's V&A Museum",
+      "excerpt": "Burberry creative director Daniel Lee and artist Ann Carrington created a 16ft Christmas tree sculpture crafted from everyday objects for London's Victoria and Albert Museum.",
+      "content": "As the 'The Burberry Trench: Crafting an Icon' exhibition remains on view in the V&A's Prince Consort Gallery as part of the brand's 170th anniversary celebrations, the museum collaborated with Burberry creative director Daniel Lee to conceive its annual Christmas tree. Erected in the grand entrance hall of the 172-year-old London institution, the 16ft sculpture was created in partnership with Margate-based British artist Ann Carrington, who is known for intricate sculptures constructed from found and discarded objects. The installation transforms everyday items such as money boxes, plates, silver trays, and biscuit tins into rosettes, ribbons, and decorations. V&A director Tristram Hunt noted that the collaboration invites viewers to experience familiar materials in unexpected ways. The festive installation accompanies the ongoing trench coat exhibition, which runs through January 3, 2027."
     },
     {
       "id": "ee695718eb6abca82a80",
@@ -556,12 +556,12 @@
       "originalTitle": "Building a Permanent Home for a Space Shuttle Was an Engineering Endeavor - Engineering News-Record",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 90,
-      "brandFit": 80,
-      "title": "New Permanent Home Unveiled for Space Shuttle Endeavour in Los Angeles",
-      "excerpt": "The $450-million Samuel Oschin Air and Space Center at the California Science Center opened its doors to house Endeavour, the only space shuttle exhibited in launch position.",
-      "content": "The 200,000-sq-ft Samuel Oschin Air and Space Center within the California Science Center was unveiled on Nov. 13. Valued at $450 million, the new facility houses Endeavour, which completed its final mission in June 2011 and remains the only space shuttle exhibited in launch position. ZGF Architects, MATT Construction and engineering teams designed a 200-ft-tall curvilinear stainless-steel structure around the shuttle stack. Project director Dennis R. Jenkins noted that seismic analysis was the most complex aspect of the build, requiring civil and aerospace engineers to coordinate closely to protect the $2-billion NASA-valued orbiter. Safety protocols required workers to secure tools and fasteners with lanyards to prevent damage to the fragile thermal silica tiles. According to Arup, the perimeter diagrid system handles gravity, wind and seismic loads, while six triple-friction pendulum isolator bearings separate the foundation. The center's height was restricted to 200 ft, with the structure built 25 ft below grade to preserve sightlines across Exposition Park."
+      "editorialScore": 75,
+      "technicalValue": 85,
+      "brandFit": 70,
+      "title": "New Facility Unveiled in Los Angeles for Space Shuttle Endeavour",
+      "excerpt": "The $450-million Samuel Oschin Air and Space Center at the California Science Center opened to house Endeavour, the only space shuttle exhibited in launch position.",
+      "content": "The Samuel Oschin Air and Space Center at the California Science Center in Los Angeles was unveiled on November 13. Built at a cost of $450 million and spanning 200,000 sq ft, the facility houses Endeavour, the only space shuttle in the world exhibited in launch position. Endeavour flew its final mission in June 2011 and is displayed in a configuration comprising the orbiter, two solid rocket boosters, and an external tank, reaching a height of 20 stories. Designed by ZGF Architects, general contractor MATT Construction, and engineering firm Arup, the curvilinear stainless-steel structure was built independently around the geometry of the shuttle stack. Project directors noted that seismic analysis was the most complex aspect of the construction. To mitigate seismic risks, engineers integrated six triple-friction pendulum isolator bearings into the foundation. Throughout construction, 400 workers maintained strict safety protocols to protect the fragile thermal silica tiles covering the orbiter. Situated on the Exposition Park campus, the 200-ft-tall center was designed 25 ft below grade to prevent it from dwarfing neighboring facilities."
     }
   ]
 }
