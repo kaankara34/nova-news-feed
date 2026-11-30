@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "en",
-  "generatedAt": "2026-11-29T03:32:25.547Z",
+  "generatedAt": "2026-11-30T03:33:43.372Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -78,6 +78,42 @@
   "total": 27,
   "articles": [
     {
+      "id": "7e34ebdc972b8ec6f34a",
+      "category": "Galleries & Museums",
+      "source": "Victoria and Albert Museum",
+      "sourceDomain": "vam.ac.uk",
+      "publishedAt": "2026-11-29T17:01:39.000Z",
+      "url": "https://www.vam.ac.uk/info/constantinople-to-istanbul-one-city-two-empires-large-print-guide",
+      "image": "https://assets-cdn.vam.ac.uk/2026/11/06/10/03/20/1eb735f7-67fc-46a2-b33c-7aa5591314be/640.jpg",
+      "originalTitle": "Constantinople to Istanbul: One City, Two Empires – exhibition large print guide - Victoria and Albert Museum",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 60,
+      "brandFit": 90,
+      "title": "Constantinople to Istanbul: One City Shared by Two Empires",
+      "excerpt": "The Victoria and Albert Museum explores the rich history of Constantinople and Istanbul as a capital for two empires across 16 centuries.",
+      "content": "In 324 CE, Roman Emperor Constantine I chose the ancient Greek city of Byzantion as a new capital. Renamed Nova Roma in 330 CE, it soon became known as Constantinople, serving as the seat of the Byzantine Empire. For 16 centuries, the city stood at the meeting point of Asia and Europe, attracting trade, wealth, and taxation to fund monumental architecture. Following the fall of the Byzantine capital in 1453, the city rose as Istanbul, the capital of the Ottoman Empire until 1922. According to the Victoria and Albert Museum exhibition guide, the city's inhabitants experienced shifts in religion from Roman paganism through Christianity to a majority Islamic society. The prosperity and security of the metropolis relied on engineering feats such as the 5.6 km Theodosian Walls and the Aqueduct of Valens. The exhibition highlights the contrasting artistic traditions of both empires, showcasing ivory plaques, restoration inscriptions, architectural fragments from the Golden Gate, and personal amulets. These surviving artefacts record the complex heritage of a cosmopolitan metropolis shaped by diverse cultures, religions, and craftsmanship."
+    },
+    {
+      "id": "cea55e6ede53587806de",
+      "category": "Architecture & Design",
+      "source": "Designboom",
+      "sourceDomain": "designboom.com",
+      "publishedAt": "2026-11-29T15:15:16.000Z",
+      "url": "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture/",
+      "image": "https://www.designboom.com/twitterimages/uploads/2026/11/factories-turned-museums-designboom-11.jpg",
+      "originalTitle": "cattelan in a locomotive factory: how former factories have been transformed by culture - Designboom",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 80,
+      "brandFit": 90,
+      "title": "Industrial Spaces Transformed into Cultural Hubs Across Continents",
+      "excerpt": "Historic factories, warehouses, and infrastructure facilities are finding new life as contemporary art museums and cultural destinations following twentieth-century deindustrialization.",
+      "content": "Many prominent museums across Europe and America occupy former industrial structures that once drove manufacturing from the late eighteenth through the twentieth century. As deindustrialization left these massive facilities disused, their proximity to city centers turned them into prime locations for adaptive architectural reuse. Institutions such as London's Tate Modern and Shanghai's Power Station of Art along the Huangpu River exemplify this trend by converting former power infrastructure into vast contemporary art spaces. In Prague, the DOX Centre for Contemporary Art occupies a former machine factory that later produced aircraft. Milan's Pirelli HangarBicocca utilizes a former locomotive manufacturing facility with nearly 30-meter-tall ceilings to display large-scale installations. In Cape Town, Zeitz MOCAA repurposed a concrete grain silo comprising 42 vertical tubes into a contemporary African art museum. Germany's Zollverein Coal Mine and Coking Plant, which closed in the late twentieth century, now houses the Ruhr Museum within a UNESCO World Heritage Site. Finally, the former submarine base in Bordeaux was transformed into Les Bassins des Lumières, opening in 2020 as a large-scale digital art venue."
+    },
+    {
       "id": "b0f739263998f907e787",
       "category": "Exhibitions",
       "source": "Art Basel",
@@ -89,11 +125,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 60,
+      "technicalValue": 40,
       "brandFit": 90,
       "title": "Art Basel Announces Further Highlights for 2026 Miami Beach Edition",
-      "excerpt": "Art Basel Miami Beach has revealed further highlights for its upcoming December edition, featuring 272 exhibitors, a reconfigured floor layout, and expanded institutional collaborations.",
-      "content": "Art Basel Miami Beach has released further highlights for its 2026 edition, convening 272 exhibitors from more than 40 countries and territories. Taking place at the Miami Beach Convention Center, the fair features VIP preview days leading into public dates in December. Shaped by feedback from exhibitors and the selection committee, the 2026 edition introduces a reconfigured floor layout designed to create closer dialogue between presentations. The Galleries sector brings together prominent artistic programs from the Americas, Europe, Asia, and beyond, featuring major modern, postwar, and contemporary works by artists represented by galleries such as Mendes Wood DM, Gladstone, David Kordansky Gallery, and Mariane Ibrahim. Furthermore, the Zero 10 digital art initiative returns in its largest iteration to date alongside the Art Basel Awards."
+      "excerpt": "Art Basel Miami Beach will take place from December 4 to 6, 2026, at the Miami Beach Convention Center, bringing together 272 exhibitors and introducing new gallery presentations and the full Conversations program.",
+      "content": "Art Basel has announced further highlights for its 2026 Miami Beach edition. The fair, whose Global Lead Partner is UBS, takes place from December 4 to 6, 2026, at the Miami Beach Convention Center, preceded by VIP Preview Days on December 2 and 3. Bringing together 272 exhibitors from more than 40 countries and territories, the event convenes leading galleries alongside collectors, curators, and institutional leaders. The 2026 edition introduces a more focused and reconfigured showfloor shaped by feedback from exhibitors, collectors, and the Selection Committee, distributing international programs more widely across the Convention Center. The Galleries sector features ambitious contemporary presentations alongside twentieth-century and postwar works, bringing programs from the Americas into dialogue with galleries from Europe, Asia, and beyond. Newly announced presentations include Mendes Wood DM showcasing Rosana Paulino's bronze sculpture, Gladstone presenting Wangechi Mutu's monumental bronze sculpture, and Spinello Projects making its debut in Galleries. Additionally, Zero 10, Art Basel's global initiative for digital-era art, returns to Miami Beach in its largest iteration to date, featuring 21 exhibitors across 19 projects."
     },
     {
       "id": "87d911a15f952f1eae1d",
@@ -106,12 +142,12 @@
       "originalTitle": "Hoor Al Qasimi Named Curator of 2028 Venice Biennale, Report Details Limited Damage to Bayeux Tapestry Following Transport to the British Museum, and More: Morning Links for November 27, 2026 - ARTnews.com",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 40,
-      "brandFit": 80,
-      "title": "Sheikha Hoor Al Qasimi Appointed Curator of the 2028 Venice Biennale",
-      "excerpt": "Sheikha Hoor Al Qasimi has been named curator for the 2028 edition of the Venice Biennale, making her the first Arab curator in the history of the major art exhibition.",
-      "content": "Sheikha Hoor Al Qasimi has been named curator of the 2028 edition of the Venice Biennale, which is scheduled to run from April 8 to November 26, 2028. Al Qasimi serves as president and director of the Sharjah Art Foundation, heads the Sharjah Museums Authority, and belongs to the United Arab Emirates’s Sharjawi royal family. Selected upon the recommendation of Biennale president Pietrangelo Buttafuoco and the board, she will be the first Arab curator of the exhibition. In separate museum news, a report published by France’s ministry of culture detailed fiber breakage and new folds sustained by the Bayeux Tapestry during its transfer from Normandy to the British Museum. Eight conservationists deemed the overall state of the 950-year-old artifact satisfactory following controlled ground transport designed to minimize vibrations. Meanwhile, a painting recently attributed to Titian, purchased in 2024 for nearly $70,000, is currently listed for sale at a London gallery for $1.97 million as part of an ongoing exhibition."
+      "editorialScore": 80,
+      "technicalValue": 60,
+      "brandFit": 85,
+      "title": "Sheikha Hoor Al Qasimi Named Curator of 2028 Venice Biennale",
+      "excerpt": "Sheikha Hoor Al Qasimi, president of the Sharjah Art Foundation, has been appointed curator of the 2028 Venice Biennale, scheduled from April 8 to November 26, 2028. She will be the first Arab curator.",
+      "content": "Sheikha Hoor Al Qasimi, president and director of the Sharjah Art Foundation and president of the Sharjah Museums Authority, has been named curator of the 2028 Venice Biennale, running from April 8 to November 26, 2028. Selected upon the recommendation of president Pietrangelo Buttafuoco, Al Qasimi will be the first Arab curator of the exhibition. Meanwhile, a report made public by France's ministry of culture detailed damage sustained by the Bayeux Tapestry during its transfer from Normandy to the British Museum. Eight conservationists found two zones of fiber breakage, new folds, tensions, and very small damage in previously weakened areas, though the overall state of the 950-year-old artifact was deemed satisfactory following controlled ground transport. In London, a painting recently attributed to Titian, purchased for nearly $70,000 in 2024, is on sale for $1.97 million. In Brussels, the nearly 10-acre Kanal-Centre Pompidou museum opened to the public, though leaders noted that publicly funded budgets from the Brussels-Capital Region are expected to decrease by 2029."
     },
     {
       "id": "3a4638c3327043b2b2c6",
@@ -143,11 +179,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 90,
-      "technicalValue": 95,
+      "technicalValue": 90,
       "brandFit": 95,
-      "title": "Brussels’s Expansive, €230m Kanal Art Complex Set to Open in Former Citroën Garage",
-      "excerpt": "Situated in a former Citroën garage, the 40,000-square-metre Kanal art complex opens in Brussels following years of debate regarding its funding and institutional partnerships.",
-      "content": "Located along the Charleroi-Brussels Canal in a 1934 former Citroën garage and showroom, the Kanal complex opens to the public. Acquired by the Brussels-Capital Region in 2015, the site was developed by an international team including noAarchitecten, EM2N and Sergison Bates. Spanning 40,000 square metres, the complex features three structures housing an auditorium, the CIVA architecture archives, and exhibition spaces developed in partnership with Paris's Centre Pompidou under an agreement running until 2031. The inaugural exhibition, A Truly Immense Journey, presents 350 works across three levels. The initial investment budget of 150 million euros rose to approximately 230 million euros. While surrounding redevelopment works are scheduled to continue through late 2027, the institution projects an annual attendance of 550,000 visitors by 2030."
+      "title": "Brussels Expansive €230m Kanal Art Complex Opens in Former Citroën Garage",
+      "excerpt": "Spanning 40,000 square meters in a former Citroën garage, the €230m Kanal art complex opens to the public in Brussels.",
+      "content": "Spanning 40,000 square meters in a former Citroën garage and showroom dating back to 1934, the Kanal art complex opens in Brussels. Acquired by the Brussels-Capital Region in 2015, the site was redeveloped by an international team to host administrative offices, an architecture center, creative studios, and the Kanal-Centre Pompidou museum. Under a 2017 agreement valid until 2031, the Paris institution provides collection access and curatorial support. The project faced debate regarding its cost, with the initial investment budget rising from €150m to approximately €230m. In May, the region granted a €60m loan to help complete construction. Operating budgets are projected to decrease in coming years, and regional officials noted private investors will be needed from 2028. The inaugural exhibition, A Truly Immense Journey, features 350 works combining international loans with contemporary pieces connected to Belgium. Kanal expects to attract 550,000 visitors annually by 2030."
     },
     {
       "id": "64a03870fd054e1d6452",
@@ -160,12 +196,12 @@
       "originalTitle": "Koo Jeong A and the smell of elsewhere - Art Basel",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 80,
+      "editorialScore": 75,
       "technicalValue": 35,
-      "brandFit": 85,
-      "title": "Koo Jeong A's Works and New Sculpture Project Set for Exhibition in Aspen",
-      "excerpt": "Artist Koo Jeong A's new marble sculpture is scheduled to be unveiled in Aspen in February 2027, with exhibitions currently on view in Seoul and Berlin.",
-      "content": "Working across drawing, sculpture, film, and scent since the early 1990s, artist Koo Jeong A opened two major exhibitions in late 2026: 'OUSSSMOS' at the Leeum Museum of Art in Seoul and 'OUSSSEAN' at the KW Institute for Contemporary Art in Berlin. The Berlin exhibition features [GALACTIC STENCH], an olfactory work referencing the city's history of burning brown coal, developed with a professional perfumer. Koo maintains modest studio spaces in London and near Lake Greifensee in Switzerland, describing an itinerant practice rooted in institutional relationships. Returning to material from a 2007 residency at the Aspen Art Museum, Koo is creating a new horizontal version of [SNOWMASS], a sculpture formed from Colorado marble. Curated with the museum's Claude Adjil and Daniel Merritt, the updated sculpture utilizes stone from a quarry that has cut deeper into the mountain, resulting in a changed grain. The new work is scheduled for public unveiling in February 2027 as part of the exhibition 'VACUUMOUSSS', running from December 11, 2026, to April 4, 2027. Koo also participates in the Art Basel Miami Beach Conversations program on December 2, 2026."
+      "brandFit": 80,
+      "title": "Koo Jeong A's Works and Comprehensive Exhibitions Open to the Public",
+      "excerpt": "Artist Koo Jeong A's works are featured in exhibitions in Seoul and Berlin, while a new exhibition and marble sculpture at the Aspen Art Museum open in December 2026.",
+      "content": "Working across drawing, sculpture, film, and scent since the early 1990s, artist Koo Jeong A maintains an active international exhibition schedule. Following the presentation of an olfactory portrait of Korea at the Korean Pavilion during the 2024 Venice Biennale, the artist opened two major solo exhibitions in September and October 2026: 'OUSSSMOS' at the Leeum Museum of Art in Seoul and 'OUSSSEAN' at the KW Institute for Contemporary Art in Berlin, which features a coal-scented work referencing Berlin's past. Koo maintains modest studios in London and near Lake Greifensee outside Zurich, approaching artistic practice through flexible institutional relationships. Meanwhile, a sculptural work originally created in 2007 during an artist residency at the Aspen Art Museum is being revisited. The new horizontal version utilizes Colorado marble sourced from a quarry now owned by a Carrara-based company, reflecting changes in the stone's appearance over time. The sculpture is scheduled for unveiling in February 2027, while the exhibition titled 'VACUUMOUSSS' runs at the Aspen Art Museum from December 11, 2026, to April 4, 2027."
     },
     {
       "id": "f547041b1e256a8e0d60",
@@ -178,12 +214,12 @@
       "originalTitle": "Art of the Ottomans: Faith, Beauty and Power - Victoria and Albert Museum",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 70,
+      "editorialScore": 85,
+      "technicalValue": 65,
       "brandFit": 95,
       "title": "Victoria and Albert Museum Announces Online Course on Ottoman Art",
-      "excerpt": "The Victoria and Albert Museum is holding an online course titled Art of the Ottomans: Faith, Beauty and Power from 22 February to 22 March 2027. The course fee is set at £125.",
-      "content": "The Victoria and Albert Museum has announced an online educational program examining the development of Ottoman art from its early beginnings to the final decades of the empire. Titled Art of the Ottomans: Faith, Beauty and Power, the course will run from 22 February to 22 March 2027. Scheduled for Mondays over five weeks, the program also provides participants with an additional five weeks to catch up on lecture recordings. Led by art historian Dr. Antonia Gatward Cevizli, the course is priced at £125. The curriculum covers a wide spectrum ranging from the first capitals of Bursa and Edirne to Topkapı Palace, the floral motifs of Iznik ceramics, and 19th-century Ottoman painting. Priority booking for members opens on 2 December 2026, while general booking begins on 4 December 2026. The program offers participants the opportunity to examine the global impact of the Ottoman Empire on art and architecture from a historical perspective."
+      "excerpt": "The Victoria and Albert Museum is launching an online course exploring Ottoman art and architecture from the 14th to the 19th century.",
+      "content": "The Victoria and Albert Museum has announced an online course examining Ottoman art and architecture from its early beginnings to the late 19th century. Scheduled from 22 February 2027 to 22 March 2027, the course is priced at 125.00 GBP. The programme covers the journey of Ottoman visual culture, ranging from the tiles of the Green Mosque in Bursa to the Dolmabahçe Palace in Istanbul. The curriculum explores how Ottoman art absorbed and reinterpreted diverse artistic traditions from East and West. Key historical milestones, such as the conquest of Constantinople and the architectural legacy of Hagia Sophia, form central lecture themes. Participants will examine prominent patrons including Sultan Mehmed II and Süleyman the Magnificent. The five-week online course includes access to lecture recordings and downloadable materials. Membership priority booking opens on 2 December 2026, followed by general booking on 4 December 2026."
     },
     {
       "id": "674106d5910b8e8ad969",
@@ -199,9 +235,9 @@
       "editorialScore": 80,
       "technicalValue": 50,
       "brandFit": 85,
-      "title": "Rare Marie Antoinette 'Breast Bowl' Fetches High Price at Paris Auction",
-      "excerpt": "A rare porcelain bowl once belonging to Queen Marie Antoinette has sold at a Paris auction for a price exceeding its high estimate, originating from the royal Sèvres manufactory.",
-      "content": "One of the last known breast bowls once owned by Queen Marie Antoinette hammered for 2.25 million euros at an evening auction in Paris at Hôtel Drouot. Including fees, the total reached 2.945 million euros, surpassing its high estimate of 2 million euros. Produced in 1787 by the Royal Sèvres manufactory, the hard-paste porcelain piece was among four delivered for the royal pleasure dairy in Rambouillet gifted by King Louis XVI. Inspired by ancient Greek mastos drinking cups, the bowl is painted in fleshy light pink with an areola and nipple at the tip. The rare object originates from the collection of the late French dealer Claude Meyer, whose children discovered it in storage boxes following his passing in November 2025. Three of the original four bowls are housed in public institutions including the Musée de Sèvres and the Museo Duca di Martina in Naples. The sale included an intricately carved tripod stand featuring relief decorations of goat heads designed to hold the vessel upside down."
+      "title": "Rare Marie Antoinette Porcelain Breast Bowl Sold in Paris",
+      "excerpt": "A rare porcelain breast bowl that once belonged to French Queen Marie Antoinette sold for €2.25 million, excluding fees, at a Coutau-Begarie & Associés auction in Paris.",
+      "content": "One of the last known breast bowls once belonging to French Queen Marie Antoinette hammered for €2.25 million ($2.47 million), totaling €2.945 million with fees ($3.23 million) at the Coutau-Begarie & Associés evening auction at Paris's Hôtel Drouot, surpassing its high estimate of €2 million. Produced in 1787 by the royal Sèvres manufactory, the hard-paste porcelain piece was among four delivered for the royal pleasure dairy in Rambouillet gifted by King Louis XVI to Marie Antoinette. Inspired by ancient Greek mastos drinking cups, the bowl emerged from the collection of late French dealer Claude Meyer. Auctioneer Alexandre de La Forest Divonne noted that the object has become a symbol of the queen."
     },
     {
       "id": "5b555958b7a3a83b2569",
@@ -240,24 +276,6 @@
       "content": "The Board of La Biennale di Venezia appointed Hoor Al-Qasimi as Director of the Visual Arts Department during its meeting on 20 November. Following the recommendation of President Pietrangelo Buttafuoco, Al-Qasimi will curate the 62nd International Art Exhibition scheduled for 2028. The exhibition will take place from 8 April to 26 November 2028, with pre-opening dates set for 5, 6, and 7 April. Al-Qasimi has served as President and Director of the Sharjah Art Foundation since founding it in 2009, alongside her extensive international curatorial experience, which includes directing the Sharjah Biennial, the Aichi Triennale, and the Biennale of Sydney. President Buttafuoco praised her balanced perspective and attentiveness to deep-rooted memory and contemporary complexities. Al-Qasimi noted the historical importance of the exhibition as a critical platform for global artistic exchange and expressed gratitude to the board for their trust in appointing her to lead the upcoming edition."
     },
     {
-      "id": "7e34ebdc972b8ec6f34a",
-      "category": "Galleries & Museums",
-      "source": "Victoria and Albert Museum",
-      "sourceDomain": "vam.ac.uk",
-      "publishedAt": "2026-11-26T09:03:55.000Z",
-      "url": "https://www.vam.ac.uk/info/constantinople-to-istanbul-one-city-two-empires-large-print-guide",
-      "image": "https://assets-cdn.vam.ac.uk/2026/11/06/10/03/20/1eb735f7-67fc-46a2-b33c-7aa5591314be/640.jpg",
-      "originalTitle": "Constantinople to Istanbul: One City, Two Empires – exhibition large print guide - Victoria and Albert Museum",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 80,
-      "brandFit": 95,
-      "title": "Victoria and Albert Museum Exhibits the Two-Empire History of Istanbul",
-      "excerpt": "The Victoria and Albert Museum has published a large print guide for an exhibition examining the art and design traditions of Byzantine Constantinople and Ottoman Istanbul. The guide highlights the city's 16-century role as a capital and its dual imperial heritage.",
-      "content": "An exhibition guide published by the Victoria and Albert Museum examines the history of a single city serving as the capital for two distinct empires. Named Nova Roma by Roman Emperor Constantine I in 330 CE, the city subsequently became known as Constantinople, serving as the centre of the Byzantine Empire. Following the fall of Byzantium in 1453, the city became the capital of the Ottoman Empire, maintaining this status until 1922. Located at the intersection of Asia and Europe, the metropolis functioned as a hub of trade and culture due to its strategic position on maritime routes. The exhibition guide discusses the city's architectural fabric, defensive walls, water supply systems, and religious relics. It highlights the contrast between sacred images and icons that held a prominent place in Byzantine religious and political life, and the spiritual expression conveyed through text and calligraphy during the Ottoman era. Works on display include ivory plaques, cameo jewels, and inscriptions borrowed from institutions such as the Istanbul Archaeological Museums, the Fitzwilliam Museum at the University of Cambridge, the Chester Beatty Library in Dublin, the Benaki Museum in Athens, and the Louvre Museum. Engineering achievements such as Byzantine wall remnants and the Valens Aqueduct are also documented as elements that sustained the city's security and prosperity."
-    },
-    {
       "id": "1e6e6f8b4991e63388f3",
       "category": "Architecture & Design",
       "source": "Dezeen",
@@ -286,12 +304,12 @@
       "originalTitle": "Project Domani Public Consultation - The National Gallery, London",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 65,
-      "brandFit": 90,
-      "title": "National Gallery Launches Public Consultation for Project Domani New Wing",
-      "excerpt": "The National Gallery has launched a public consultation for a proposed new wing at the St Vincent House site. Running until 23 December 2026, the initiative aims to enhance collections and public spaces.",
-      "content": "The National Gallery has opened a public consultation for Project Domani, an emerging proposal to develop a new wing on the St Vincent House site behind the Sainsbury Wing. Designed by Kengo Kuma and MICA Architects, the initiative aims to create approximately 6,000 square meters of gallery and exhibition space, allowing visitors to trace Western painting from the 13th century to the present. Director Sir Gabriele Finaldi stated that the extension will incorporate 20th and 21st-century works into the permanent display. Proposals also feature improved pedestrian connections between Trafalgar Square and Leicester Square, operational facility enhancements, and a landscaped public roof garden. The consultation remains open until 23 December 2026, with feedback informing subsequent design development ahead of more detailed proposals scheduled for Spring 2027."
+      "editorialScore": 85,
+      "technicalValue": 80,
+      "brandFit": 85,
+      "title": "National Gallery Announces New Wing Project for St Vincent House in London",
+      "excerpt": "The National Gallery in London has launched a public consultation on Project Domani, proposals for a new wing located on the site of St Vincent House behind the Sainsbury Wing. The consultation runs until 23 December 2026.",
+      "content": "The National Gallery in London has launched public consultations under the title Project Domani for emerging proposals for a new wing on the site of St Vincent House, located behind the Sainsbury Wing. Aiming to present the Western painting tradition as a continuous journey from the 13th century to the present day, the initiative is designed to provide approximately 6,000 square meters of gallery, exhibition, and supporting space with capacity for roughly 250 works. Designed alongside architect Kengo Kuma, BDP, and MICA Architects, the new wing will feature improved art handling and operational facilities, enhance connections between Trafalgar Square and Leicester Square, and incorporate a publicly accessible landscaped roof garden. St Vincent House, built in the 1960s for hotel, office, and commercial uses, was acquired by the Gallery in the 1990s. The current public consultation marks the first stage of engagement on the proposals and remains open until 23 December 2026, helping to inform the next stage of design development ahead of more detailed plans in Spring 2027."
     },
     {
       "id": "8e12341051e94c260eaa",
@@ -304,12 +322,12 @@
       "originalTitle": "Discover the best installations at Sharjah Architecture Triennial 2026 - Wallpaper*",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 75,
+      "editorialScore": 84,
+      "technicalValue": 82,
       "brandFit": 90,
-      "title": "Sharjah Architecture Triennial 2026 Focuses on Ethnography and Alternative Spatial Practices",
-      "excerpt": "Curated by Vyjayanthi V Rao, the third edition of the Sharjah Architecture Triennial emphasizes film, photography, and research rather than traditional buildings, welcoming audiences across six venues in Sharjah.",
-      "content": "Curated by Vyjayanthi V Rao, visiting professor at the Yale School of Architecture, the third edition of the Sharjah Architecture Triennial presents work from more than 35 global participants. Described by president and director Sheikha Hoor Al Qasimi as an opportunity to explore the expanded field of architecture, the exhibition centers on film, photography, and research rather than physical buildings. Bahrain-based practice Civil Architecture linked the six exhibition venues across central Sharjah using standard open-mesh galvanised steel floor panels and felt for seating and signage. Al Qasimiyah School serves as the central hub, providing shaded courtyards and classrooms for small exhibitions and gatherings. Architectural adviser Mona El Mousfy notes that occupying buildings threatened with demolition aims to create a dialogue with history. In the residential neighborhood of Um al Tarafa, architect Azza Aboualam designed a community greenhouse using industrial materials, supporting the United Arab Emirates' target of producing 50 percent of its food domestically by 2030. Across various locations, featured designers and researchers address themes of migration, urban customs, and alternative spatial practices."
+      "title": "Sharjah Architecture Triennial 2026 Focuses on the Expanded Field of Architecture",
+      "excerpt": "Curated by Vyjayanthi V Rao, the third edition of the Sharjah Architecture Triennial features exhibitions across six venues in Sharjah with a strong focus on film, photography, and research.",
+      "content": "Curated by anthropologist and artist Vyjayanthi V Rao, the Sharjah Architecture Triennial explores the expanded field of architecture across six locations in central Sharjah. Rather than focusing on physical buildings, the third edition emphasizes film, photography, and research. Al Qasimiyah School serves as the central hub, providing courtyards and classrooms for small exhibitions, film installations, and gatherings. Architectural adviser Mona El Mousfy notes that the event occupies buildings threatened with demolition to establish a dialogue with history. Among the featured works is a community greenhouse in Um al Tarafa designed by Azza Aboualam, which aligns with the United Arab Emirates target of producing 50 percent of its food domestically by 2030. Other installations include three shaggy domes by Mohamad Nahleh and Ozayr Saloojee, and works reflecting on movement, migration, and humanitarian technologies. The event graphic identity, designed by London-based All Around Design, draws color inspiration from traditional Emirati desert elements. The exhibition runs across various venues, presenting alternative ways of working with communities and understanding architecture as a continuous process."
     },
     {
       "id": "95c3c83ede029e0c8825",
@@ -322,12 +340,12 @@
       "originalTitle": "Are trees on buildings more than a greenwashing gimmick? - Dezeen",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 85,
+      "editorialScore": 90,
+      "technicalValue": 88,
       "brandFit": 85,
-      "title": "Trees on Buildings: Architectural Innovation or Environmental Greenwashing?",
-      "excerpt": "The integration of trees and vegetation onto buildings worldwide sparks debate among architects and engineers. While proponents highlight biodiversity and cooling benefits, critics raise concerns regarding carbon costs and structural loads.",
-      "content": "Buildings adorned with trees have emerged across cities such as New York, Paris, Shanghai, and Sydney over the past decade. Fernando Scherner of Buro Happold notes that vegetation boosts biodiversity and that leaf shade and evapotranspiration effectively cool buildings in hot weather, reducing energy use. However, critics argue that the carbon cost of additional concrete and steel required to support trees and soil outweighs the carbon sequestered by the plants. Carolina Montano Owen of the World Green Building Council points out that using carbon sequestration as a primary justification is problematic given the upfront emissions. While pioneering projects like Milan's Bosco Verticale involved extensive botanical collaboration, other locations such as Sydney and Chengdu have encountered maintenance challenges, pest issues, and structural incidents. Experts emphasize that incorporating greenery must function as an integrated environmental strategy rather than a purely decorative aesthetic choice."
+      "title": "Architectural Integration of Trees Sparks Debate Over Carbon and Biodiversity",
+      "excerpt": "As the integration of trees into building facades and terraces spreads globally, experts remain divided on the carbon costs and environmental benefits of arboreal architecture.",
+      "content": "The practice of integrating trees onto buildings has spread across cities such as New York, Paris, Shanghai, and Sydney, becoming a prominent architectural trend. Proponents argue that vegetation supports biodiversity and that shade and leaf evapotranspiration effectively keep interiors cooler, reducing energy consumption. Fernando Scherner of engineering firm Buro Happold states that these benefits are indisputable. Conversely, critics contend that the upfront carbon cost of additional concrete and steel required to support the weight of trees and soil outweighs the carbon sequestered by the trees over time. Carolina Montano Owen of the World Green Building Council notes that using carbon sequestration as the main justification is problematic because similar cooling benefits can be achieved through simpler passive measures like awnings and shutters. Philip Oldfield from the University of New South Wales suggests that while projects like Bosco Verticale present a challenging greenhouse gas equation, they remain inspiring by offering a suburban lifestyle feel in high-rise settings, which can make high-density living more attractive. Experts emphasize that planting strategies must be integrated environmental approaches rather than purely decorative additions, requiring multidisciplinary planning from inception."
     },
     {
       "id": "457dc4231280f1a9c8b9",
@@ -340,12 +358,12 @@
       "originalTitle": "kanal-centre pompidou opens in brussels inside restored 1930s citroën garage - Designboom",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 80,
-      "brandFit": 90,
-      "title": "Former Citroen Garage in Brussels Converted into Cultural Center",
-      "excerpt": "The former Citroen garage in Brussels is transformed into a 40,000-square-meter museum and cultural center by Atelier Kanal, opening on November 28, 2026.",
-      "content": "Designed by Atelier Kanal, a consortium of EM2N, noAarchitecten, and Sergison Bates architects, Kanal opens in Brussels on November 28, 2026. Built in 1933-34 along the Charleroi-Brussels Canal, the former Citroen complex has been transformed into a 40,000-square-meter museum and public cultural center featuring over 20,000 square meters of freely accessible public space. Through a partnership with Centre Pompidou, the institution gains access to modern and contemporary art collections. The inaugural exhibition, A truly immense journey, gathers over 350 works ranging from the early 20th century to the present. The facility accommodates exhibition galleries, performance and film auditoriums, a library, a research center, and a 700-square-meter indoor playground designed by Assemble. Additionally, Kanal Architecture will operate within the complex to focus on the built environment and urbanism."
+      "editorialScore": 92,
+      "technicalValue": 90,
+      "brandFit": 95,
+      "title": "Former Citroën Garage in Brussels Opens as a 40,000-Square-Meter Museum",
+      "excerpt": "Transformed by Atelier Kanal, the former Citroën building opens in Brussels on November 28, 2026, as a museum and public cultural center through a partnership with the Centre Pompidou.",
+      "content": "Built along the Charleroi-Brussels Canal in 1933 and 1934, the former Citroën complex has been transformed by the Atelier Kanal consortium into a 40,000-square-meter museum and public cultural center. Designed by EM2N, noAarchitecten, and Sergison Bates architects, Kanal opens in Brussels on November 28, 2026. Developed through a long-term partnership with the Centre Pompidou, the institution houses modern and contemporary art collections across five floors, incorporating exhibition galleries, performance and film auditoriums, workshops, a library, a research center, and community spaces, alongside more than 20,000 square meters of freely accessible public space. The public program features a 700-square-meter indoor playground designed by Assemble, drawing on the industrial history of the canal. The opening exhibition, A truly immense journey, brings together over 350 works dating from the early 20th century to the present day from the collections of the Centre Pompidou and Kanal, alongside other public and private collections."
     },
     {
       "id": "47ba8fd0a15f225c4cbe",
@@ -384,24 +402,6 @@
       "content": "Conceived by artist Gerhard Richter and US-based Selldorf Architects, the Doha Pavilion has opened as a permanent public structure and gallery within MIA Park in Qatar. Situated near the Museum of Islamic Art designed by I.M. Pei, the hexagonal building features an exterior wrapped in kaleidoscopic tiles referencing Islamic geometry and Richter's own Strip painting series. Richter noted that his 2013 visit to Doha and the local architecture inspired the pavilion's thematic development. Annabelle Selldorf described the structure as a culmination of the artist's research into abstraction, materialized through intense physical patterns. The interior gallery space exhibits both archival pieces and new works created specifically for the site, including a tripartite freestanding sculpture titled the Strip Tower. The opening of the pavilion coincides with the inaugural edition of the Rubaiya Qatar 2026 visual arts quadrennial."
     },
     {
-      "id": "deaf56f559e6da82caad",
-      "category": "Architecture & Design",
-      "source": "Designboom",
-      "sourceDomain": "designboom.com",
-      "publishedAt": "2026-11-24T11:25:21.000Z",
-      "url": "https://www.designboom.com/interviews/can-le-corbusier-last-building-disassembled-shipped/",
-      "image": "https://www.designboom.com/twitterimages/uploads/2026/11/pavillon-le-corbusier-designboom-03.jpg",
-      "originalTitle": "can le corbusier’s last building be disassembled and shipped? - Designboom",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 80,
-      "brandFit": 90,
-      "title": "Can Le Corbusier's Final Building in Zurich Be Disassembled?",
-      "excerpt": "French-Swiss architect Le Corbusier's final glass and steel structure, Pavillon Le Corbusier, draws attention regarding debates over its disassembly.",
-      "content": "Situated on the shores of Lake Zurich, the Pavillon Le Corbusier remains the renowned architect's only structure constructed from glass and steel. Realized through the efforts of gallerist Heidi Weber and a fifty-year land lease, the pavilion officially opened on July 15, 1967. Christian Brändle, director of the Museum für Gestaltung Zürich, addresses local rumors regarding whether the building could be taken apart. Although the pavilion was designed using modular units and thousands of screws to reflect prefabrication principles, Brändle explains that dismantling and relocating it is technically impossible due to its concrete staircase and ramp. The structure embodies modernist ideas concerning industrial design and machine-age habitation. Following various maintenance disputes and changes in management, the building has been operated by the Zurich Design Museum since 2019. Having undergone major restoration work, the pavilion continues to highlight the tension between mobile architectural concepts and site-bound permanence."
-    },
-    {
       "id": "de9bf5957bf60ce438a1",
       "category": "Fashion & Luxury",
       "source": "Wallpaper*",
@@ -413,11 +413,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 80,
+      "technicalValue": 75,
       "brandFit": 90,
-      "title": "Burberry and Artist Ann Carrington Design Christmas Tree for London's V&A Museum",
-      "excerpt": "Burberry creative director Daniel Lee and artist Ann Carrington created a 16ft Christmas tree sculpture crafted from everyday objects for London's Victoria and Albert Museum.",
-      "content": "As the 'The Burberry Trench: Crafting an Icon' exhibition remains on view in the V&A's Prince Consort Gallery as part of the brand's 170th anniversary celebrations, the museum collaborated with Burberry creative director Daniel Lee to conceive its annual Christmas tree. Erected in the grand entrance hall of the 172-year-old London institution, the 16ft sculpture was created in partnership with Margate-based British artist Ann Carrington, who is known for intricate sculptures constructed from found and discarded objects. The installation transforms everyday items such as money boxes, plates, silver trays, and biscuit tins into rosettes, ribbons, and decorations. V&A director Tristram Hunt noted that the collaboration invites viewers to experience familiar materials in unexpected ways. The festive installation accompanies the ongoing trench coat exhibition, which runs through January 3, 2027."
+      "title": "Burberry and Artist Ann Carrington Design Christmas Tree for V&A Museum",
+      "excerpt": "Burberry creative director Daniel Lee and artist Ann Carrington have conceived a 16ft Christmas tree made from everyday objects for the entrance hall of London's Victoria and Albert Museum.",
+      "content": "To accompany the ongoing exhibition The Burberry Trench: Crafting an Icon at the Victoria and Albert Museum, Burberry creative director Daniel Lee has collaborated with British artist Ann Carrington to create a bespoke Christmas tree installation in the museum main entrance hall. The 16-foot sculpture incorporates everyday and discarded objects such as tin cans, plates, silver trays, money boxes, and cutlery, transforming them into ribbons, rosettes, and festive decorations. V&A director Tristram Hunt noted that the collaboration invites visitors to experience familiar materials in unexpected ways. The installation merges Burberry brand heritage and playfulness with the museum's tradition of celebrating craftsmanship. The broader exhibition, which charts the history of the Burberry trench coat from battlefield origins to contemporary iterations, remains open to the public through January 3, 2027, in the Prince Consort Gallery."
     },
     {
       "id": "ee695718eb6abca82a80",
@@ -521,11 +521,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 78,
-      "brandFit": 88,
-      "title": "Musée des Arts Décoratifs to Present First Major Exhibition on David and Sybil Yurman",
-      "excerpt": "Paris museum announces first retrospective exhibition dedicated to American artists and jewelry founders David and Sybil Yurman.",
-      "content": "The Musée des Arts Décoratifs in Paris has announced its first exhibition dedicated to American artist couple David and Sybil Yurman. Scheduled to run from September 27 to February 6, 2028, the exhibition will occupy the Rivoli gallery on the museum's third floor. Curated by Thierry-Maxime Loriot and Matthieu Rousset-Perier, the presentation will span over 400 works across seven spaces, including jewelry, sculptures, paintings, drawings, photographs, and archival documents. Rather than adopting a chronological layout, the exhibits will explore the underlying themes and ideas connecting their fine art and craftsmanship practices. Founded in 1980, the jewelry house currently operates more than 50 stores globally, with its creative foundations previously documented through publications and museum discussions in London."
+      "technicalValue": 70,
+      "brandFit": 90,
+      "title": "David and Sybil Yurman to Receive First Museum Exhibition in Paris",
+      "excerpt": "The Musée des Arts Décoratifs in Paris has announced the first museum exhibition dedicated to American artist couple David and Sybil Yurman.",
+      "content": "The Musée des Arts Décoratifs in Paris has announced that it will present the first exhibition dedicated to American artist couple David and Sybil Yurman. Curated by Thierry-Maxime Loriot and Matthieu Rousset-Perier, the exhibition is scheduled to open on September 27 and run until February 6, 2028, in the Rivoli gallery located on the museum's third floor. Influenced by the artistic and social movements of the 1960s and 1970s, the couple developed a shared creative practice that bridged the worlds of fine art and craftsmanship. Spread across seven spaces, the exhibition will feature more than 400 works, spanning jewels, sculptures, paintings, drawings, photographs, videos, and archival documents. Among them will be pieces by Theodore Roszak and Jacques Lipchitz. Founded in 1980, the jewelry company is led today by their son Evan Yurman as president and chief creative officer, maintaining over 50 stores globally. The artists have previously engaged with institutions such as the Victoria and Albert Museum in London and the American Museum of Natural History in New York."
     },
     {
       "id": "e8abaf74b9d58f11b0c7",
