@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "tr",
-  "generatedAt": "2026-12-03T03:38:57.888Z",
+  "generatedAt": "2026-12-04T03:32:55.518Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -22,7 +22,7 @@
     "Exhibitions": 5,
     "Galleries & Museums": 5,
     "Architecture & Design": 6,
-    "Construction": 1,
+    "Construction": 0,
     "Urban Transformation": 0,
     "Kadıköy": 0,
     "Technical & Legal": 0,
@@ -50,7 +50,7 @@
       "targetMet": true
     },
     "Construction": {
-      "count": 1,
+      "count": 0,
       "target": 5,
       "targetMet": false
     },
@@ -75,8 +75,80 @@
       "targetMet": true
     }
   },
-  "total": 25,
+  "total": 24,
   "articles": [
+    {
+      "id": "7e34ebdc972b8ec6f34a",
+      "category": "Galleries & Museums",
+      "source": "Victoria and Albert Museum",
+      "sourceDomain": "vam.ac.uk",
+      "publishedAt": "2026-12-03T10:57:51.000Z",
+      "url": "https://www.vam.ac.uk/info/constantinople-to-istanbul-one-city-two-empires-large-print-guide",
+      "image": "https://assets-cdn.vam.ac.uk/2026/11/06/10/03/20/1eb735f7-67fc-46a2-b33c-7aa5591314be/640.jpg",
+      "originalTitle": "Constantinople to Istanbul: One City, Two Empires – exhibition large print guide - Victoria and Albert Museum",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 70,
+      "brandFit": 90,
+      "title": "Konstantinopolis'ten İstanbul'a Sergisi İki İmparatorluğun Mirasını İnceliyor",
+      "excerpt": "Victoria and Albert Museum, Roma ve Osmanlı imparatorluklarına başkentlik yapmış olan kentin on altı asırlık zengin tarihini, sanat geleneklerini ve yapılarını inceleyen bir sergi rehberi sunuyor.",
+      "content": "İmparator I. Constantinus tarafından 330 yılında Nova Roma adıyla kurulan ve sonrasında Konstantinopolis olarak anılan kent, Bizans İmparatorluğu'nun merkezi olmuştur. 1453 yılında Bizans'ın düşüşünün ardından Osmanlı egemenliğine geçerek 1922 yılına kadar Osmanlı'nın başkenti İstanbul olarak kalmıştır. Asya ve Avrupa'nın kesişim noktasında yer alan metropol, ticaret ve vergi gelirleriyle zenginleşerek anıtsal mimari projelere ev sahipliği yapmıştır. Victoria and Albert Museum tarafından paylaşılan sergi materyalleri, kentin hem Hristiyan Bizans dönemine hem de İslami gelenekleri benimseyen Osmanlı dönemine ait sanat eserlerini, el yazmalarını, fildişi objeleri ve mimari kalıntıları bir araya getirmektedir. Ziyaretçilere sunulan içerikte, kentin surları ve su kemerleri gibi mühendislik başarılarının yanı sıra dinin, ticaretin ve farklı halkların şehir dokusunu nasıl şekillendirdiği ele alınmaktadır. Sergide yer alan fildişi plakalar, hat sanatı örnekleri, minyatürler ve değerli taşlardan üretilen kameolar, iki farklı estetik geleneğin izlerini gözler önüne sermektedir."
+    },
+    {
+      "id": "c1c190ed348453ab4935",
+      "category": "Architecture & Design",
+      "source": "Wallpaper*",
+      "sourceDomain": "wallpaper.com",
+      "publishedAt": "2026-12-03T10:45:50.000Z",
+      "url": "https://www.wallpaper.com/architecture/public-buildings/memphis-art-museum-herzog-de-meuron",
+      "image": "https://cdn.mos.cms.futurecdn.net/2mYmTAgHRW3wB6wfKkUwyf-2000-80.jpg",
+      "originalTitle": "'We wouldn’t do a Bilbao-style building': Jacques Herzog on Memphis' humble new art museum - Wallpaper*",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 70,
+      "brandFit": 90,
+      "title": "Herzog & de Meuron İmzalı Yeni Sanat Müzesi Memphis'te Kapılarını Açıyor",
+      "excerpt": "Mimarlık bürosu Herzog & de Meuron'un yerel ortaklığında tasarlanan yeni Memphis Sanat Müzesi, Mississippi Nehri kıyısında 6 Aralık 2026 tarihinde ziyarete açılıyor.",
+      "content": "Mimarlık firması Herzog & de Meuron ve yerel mimar Archimania iş birliğiyle tasarlanan Memphis Sanat Müzesi, 6 Aralık 2026 tarihinde kapılarını açıyor. Mississippi Nehri kıyısında yer alan yapı, kentin tarihi taş sahiline bakıyor. Daha önce Overton Park'ta bulunan eski binanın yetersiz kalması üzerine tasarlanan yeni tesis, sergi alanını yüzde 50 oranında artırıyor. Tasarım, Dothan, Alabama'dan çapraz lamine ahşap malzeme ile Fort Valley, Georgia'dan özel tuğla kaplamaları bir araya getiriyor. Ziyaretçileri samimi ve ev ortamını andıran bir yapıyla karşılamayı amaçlayan müzede, avlu etrafında şekillenen galeri devreleri yer alıyor. Açılış sergileri arasında Hooks Brothers stüdyosuna ait fotoğraflar, geometrik soyutlama örnekleri ve Mississippi Nehri'nden ilham alan eserler bulunuyor. Çatı katında ise Olin iş birliğiyle oluşturulan bahçe ve heykel alanları yer alıyor."
+    },
+    {
+      "id": "ed9d8959e3623186f25a",
+      "category": "Art & Exhibitions",
+      "source": "ArtReview",
+      "sourceDomain": "artreview.com",
+      "publishedAt": "2026-12-03T10:22:56.000Z",
+      "url": "https://artreview.com/artist/yinka-shonibare/?year=2026",
+      "image": "https://backend.artreview.com/wp-content/uploads/2023/11/WEB.JAMIESON_YinkaShonibare_HiRes04-copy-2-1230x1229.jpg",
+      "originalTitle": "Yinka Shonibare - ArtReview",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 80,
+      "technicalValue": 35,
+      "brandFit": 85,
+      "title": "Yinka Shonibare Çağdaş Sanat Dünyasında Önemli Bir Konumda Yer Alıyor",
+      "excerpt": "Yinka Shonibare, ArtReview Power 100 listesinde 22. sırada yer alırken Lagos ve Ogun Eyaleti'ndeki konuk sanatçı programıyla da dikkat çekiyor.",
+      "content": "Yinka Shonibare, ArtReview tarafından yayımlanan 2026 yılı Power 100 listesinde 22. sırada yer aldı. Boston Art Review ile yaptığı söyleşide, göç ve yerinden edilme meselelerini ele alan Sanctuary adlı sergisinin Şubat ayında Rose Art Museum'da açıldığını belirten sanatçı, sanatın çevreleyen olaylarla ilgili olduğunu ifade etti. İngiliz sanatının kıdemli isimlerinden biri olan Shonibare, Lagos ve kırsal Ogun Eyaleti'nde kurduğu Guest Artist Space konuk sanatçı programı aracılığıyla çok sayıda sanatçıyı ağırlıyor. Programın çalışmaları Koyo Kouoh’un küratörlüğünü üstlendiği Venedik Bienali'nde de yer buldu. Ayrıca kuruluş bünyesinde Afrika ve diasporik sanat kütüphaneleri ile arşivleri arasında iş birliğini teşvik etmek amacıyla kurulan African Arts Libraries Lab da faaliyet gösteriyor. Londra'da mimarlık firması Foster + Partners ile ortaklaşa merhum kraliçe için bir anıt tasarlama görevini de üstlenen sanatçı, kariyeri boyunca sömürge mirasları ve güç sorularını ele alan projelere imza attı."
+    },
+    {
+      "id": "713fdd5d96e3a9b9866c",
+      "category": "Art & Exhibitions",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "publishedAt": "2026-12-03T02:09:58.995Z",
+      "url": "https://www.theartnewspaper.com/2026/12/02/at-untitled-works-with-historical-slant-buck-this-years-trends",
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/de0cc632073751b01d14ccb8beff605055908e8b-6940x4957.jpg?rect=0,397,6940,4164&w=1200&h=720&q=85&fit=crop&auto=format",
+      "originalTitle": "At Untitled, works with historical slant buck this year’s trends - The Art Newspaper",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 60,
+      "brandFit": 80,
+      "title": "Miami'deki Untitled Art Fuarında Tarih ve Siyaset Odaklı Eserler Öne Çıkıyor",
+      "excerpt": "Miami Beach'teki Untitled Art fuarında, galeriler ticari ve pürüzsüz tablolar yerine tarihi ve siyasi temalı sıra dışı eserleri sergilemeyi tercih ediyor.",
+      "content": "Miami Beach'te düzenlenen Untitled Art fuarında, geleneksel ve ticari tablolardan kaçınan galerilerin sergilediği tarihi eğilimli ve siyasi mesajlar içeren eserler dikkat çekiyor. New York ve Los Angeles merkezli Danziger Galerisi, Andre de Dienes'in Marilyn Monroe'nun gençlik yıllarına ait monokrom fotoğraf portreleriyle fuarda yer alarak çağdaş sanat dışına çıktı. Beş tam setten ikisi 36 bin dolardan alıcı buldu. Nest bölümünde ise Queue Gallery, Diego Gabaldon'un nükleer bombalar ve kazalı araçları konu alan fotoğrafları ile makine parçalarından oluşan heykellerini sergiledi. Gabaldon'un kapitalizm eleştirisi içeren işleri NSU Sanat Müzesi Satın Alma Ödülü'ne layık bulundu. Paris merkezli DS Galerie standında Meksikalı sanatçı Marek Wolfryd, solcu politikacı ve ünlülere yer veren Eski Usta tarzı portrelerini sergilerken, Tokyo merkezli Kaikai Kiki Gallery ise Japon gençliğinin amaçsızlığını ele alan politik alt metinli bir eseri izleyiciyle buluşturdu. Eserler fuarda geniş yankı uyandırırken, bazı parçalar kısa sürede alıcı buldu veya rezerve edildi."
+    },
     {
       "id": "2f8f01140165f37d89eb",
       "category": "Art & Exhibitions",
@@ -186,42 +258,6 @@
       "content": "İlki düzenlenen Fendi Tasarım Ödülü'nün sahibi olan İsveçli tasarımcı Gustav Craft, Roma'nın iki bin yıllık sampietrino taş sokaklarından esinlenerek tasarladığı beş parçalık Via koleksiyonunu Design Miami fuarında vitrine çıkardı. Milano'da yaşayan 26 yaşındaki tasarımcı, çocukluk yıllarında Roma sokaklarında yaptığı yürüyüşlerden ve bu taşların zamanla aşınarak kazandığı görünümden etkilendiğini belirtiyor. Fendi Casa iş birliğiyle hayata geçirilen koleksiyonda halı, sandalye, masa, ayna ve kanepe yer alıyor. Parçalarda kullanılan tütün rengi deri Fendi'nin köklü deri işçiliğine gönderme yaparken, ince paslanmaz çelik detaylar ise yapıyı çerçeveleyen modern bir unsur olarak öne çıkıyor. Volkanik taş sokakların dokusunu ve renk geçişlerini taklit eden ızgara biçimli dokumalar, şehir sakinlerinin günlük hayatta sıklıkla göz ardı ettiği kentsel detayları ev ortamına taşımayı amaçlıyor. Koleksiyon, Miami Tasarım Haftası süresince sergileniyor ve Fendi Casa üzerinden satışa sunuluyor."
     },
     {
-      "id": "ff6ab1be5d88333260eb",
-      "category": "Art & Exhibitions",
-      "source": "ARTnews.com",
-      "sourceDomain": "artnews.com",
-      "publishedAt": "2026-12-01T21:52:35.000Z",
-      "url": "https://www.artnews.com/art-news/news/dorothee-kurt-von-storch-private-museum-cologne-1234808525/",
-      "image": "https://www.artnews.com/wp-content/uploads/2026/12/92d225ab-b5e8-4d96-b775-f8068bf1e7d0.jpeg?w=1024",
-      "originalTitle": "Collectors Dorothee and Kurt von Storch Plan $108.5 M. Private Museum in Cologne - ARTnews.com",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 60,
-      "brandFit": 90,
-      "title": "Koleksiyonerler Köln'de 108,5 Milyon Dolarlık Özel Müze Kuruyor",
-      "excerpt": "Koleksiyonerler Dorothee ve Kurt von Storch, Köln'de tamamen özel fonlarla finanse edilecek ve 108,5 milyon dolara mal olacak yeni bir müze inşa etmeye hazırlanıyor.",
-      "content": "Almanya'nın sanat kurumları ağı, koleksiyonerler Dorothee ve Kurt von Storch'un Köln'de hayata geçireceği yeni bir özel müzeyle genişliyor. Kölner Stadt-Anzeiger gazetesinin haberine göre, 108,5 milyon dolara mal olacak ve yaklaşık 150 bin fitkareden fazla galeri alanına sahip olacak Storch Koleksiyonu, ülkenin en büyük özel müzelerinden biri olmayı hedefliyor. Tamamen özel fonlarla inşa edilecek projede vergi mükelleflerinin parası kullanılmayacak ve müze Deutz limanı yakınında konumlandırılacak. Flossbach von Storch varlık yönetimi şirketinin kurucu ortağı Kurt von Storch, müzenin şehre hiçbir yük getirmeyeceğini belirtti. Tasarımı seçecek mimarı bir jüri belirleyecek. Müzenin, kurucusunun 70inci doğum günü olan 7 Ocak 2031 tarihinde açılması planlanıyor. Çiftin 1960'tan günümüze uzanan yaklaşık 2 bin 500 eserden oluşan koleksiyonu bugüne kadar kamuoyunda çok az yer buldu. Müzenin sanatsal yönünü Dorothee von Storch yönetecek. Museum Ludwig'in direktörü Yilmaz Dziewior, koleksiyonda Cosima von Bonin, Ed Ruscha ve John Baldessari gibi isimlerin eserlerinin yer aldığını ifade etti."
-    },
-    {
-      "id": "ea1f018602668c09d1b7",
-      "category": "Art & Exhibitions",
-      "source": "ARTnews.com",
-      "sourceDomain": "artnews.com",
-      "publishedAt": "2026-12-01T18:25:57.000Z",
-      "url": "https://www.artnews.com/art-news/news/after-17-years-of-shopping-the-guggenheim-abu-dhabi-unveils-its-collection-1234808447/",
-      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Murakami.jpeg?w=1024",
-      "originalTitle": "After 17 Years of Shopping, the Guggenheim Abu Dhabi Unveils Its Collection - ARTnews.com",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 70,
-      "brandFit": 92,
-      "title": "Guggenheim Abu Dhabi, 17 Yıllık Bekleyişin Ardından Koleksiyonunu Açıkladı",
-      "excerpt": "Açılışına iki haftadan kısa bir süre kalan Guggenheim Abu Dhabi, 80'den fazla ülkeden 500'den fazla sanatçının eserini barındıran koleksiyonunun detaylarını paylaştı. Müze, Saadiyat Adası'nda 11 Aralık'ta kapılarını açacak.",
-      "content": "Açılış tarihine iki haftadan kısa bir süre kala Guggenheim Abu Dhabi, 80'den fazla ülkeden 500'ü aşkın sanatçının eserinden oluşan koleksiyonunu kamuoyuyla paylaştı. Department of Culture and Tourism–Abu Dhabi ve Solomon R. Guggenheim Foundation tarafından yapılan duyuruya göre koleksiyonda Nam June Paik, Jean-Michel Basquiat, Louise Bourgeois ve Takashi Murakami gibi isimlerin yanı sıra MENASA bölgesinden sanatçıların eserleri de yer alıyor. Solomon R. Guggenheim Foundation Direktörü ve CEO'su Mariët Westermann, koleksiyonun kapsamının modern sanatın dünya genelindeki karmaşık hikayelerini yansıttığını belirtti. Saadiyat Adası'nda 11 Aralık'ta kapılarını açacak olan müze, Frank Gehry tasarımı binasında 30 galeri ve 11.600 metrekarelik kapalı sergi alanına ev sahipliği yapıyor. Tahmini maliyeti 1 milyar dolar civarında olan kurumun açılış direktörlüğünü Valerie Hillings yürütüyor. Koleksiyonda ayrıca 1980'ler ve 90'larda ortaya çıkan Emirlik avangardına özel bir ağırlık veriliyor."
-    },
-    {
       "id": "b89a0330ee82604b8724",
       "category": "Galleries & Museums",
       "source": "The National Gallery, London",
@@ -256,6 +292,24 @@
       "title": "Diller Scofidio + Renfro, Los Angeles'taki The Broad Müzesi İçin Ek Bina Tasarlıyor",
       "excerpt": "Diller Scofidio + Renfro, Los Angeles'taki The Broad müzesi için orijinal yapının DNA'sını paylaşan 100 milyon dolar değerinde 50 bin metrekarelik bir ek bina tasarlıyor.",
       "content": "Los Angeles'ta bulunan The Broad müzesi, ziyaretçi sayısının öngörülen rakamları aşması üzerine kapasitesini artırmak amacıyla bir ek bina projesi başlattı. 2015 yılında orijinal müzeyi tasarlayan Diller Scofidio + Renfro firması, mevcut yapının \"kardeşi\" niteliğinde 50 bin metrekarelik bir ek yapı tasarladı. Yaklaşık 100 milyon dolar değerindeki proje, orijinal yapının beton çekirdek ve GFRC panelli örtü konseptini sürdürmezken, gri beton formunu doğrudan sergileyen ve dramatik kavisli pencerelere sahip çelik iskeletli bir yapı olarak kurgulandı. Yapım aşamasındaki ek bina, müzenin sergi alanını yüzde 70 oranında artırmayı hedefliyor. Deprem güvenliği ve yük transferleri gibi mühendislik zorluklarının aşılması için orijinal yapıdan sismik olarak ayrı tutulan yeni hacim, mevcut otopark üzerindeki temel güçlendirmeleri ve çapraz kirişli kafes sistemlerini içeren mühendislik çözümleriyle destekleniyor."
+    },
+    {
+      "id": "9fce648fc660b3eeca7d",
+      "category": "Architecture & Design",
+      "source": "ArchDaily",
+      "sourceDomain": "archdaily.com",
+      "publishedAt": "2026-12-01T01:30:00.000Z",
+      "url": "https://www.archdaily.com/1188398/how-wood-changes-across-a-building",
+      "image": "https://images.adsttc.com/media/images/6af3/0a99/c23f/1f01/895a/ecf5/large_jpg/how-wood-changes-across-a-building_12.jpg?1794312862",
+      "originalTitle": "How Wood Changes Across a Building - ArchDaily",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 90,
+      "brandFit": 90,
+      "title": "Ahşap Malzemenin Bina Cephelerinden İç Mekanlara ve Zeminlere Kullanımı",
+      "excerpt": "Ahşap, bina cephelerinden iç mekanlara ve zeminlere kadar farklı alanlarda kullanılırken hava koşulları, yaya trafiği ve nem gibi etkenlere karşı farklı teknik çözümler gerektiriyor.",
+      "content": "Ahşap malzemeler; Aspen Sanat Müzesi cephesinde, Moody Center giriş saçaklarında ve Guggenheim Müzesi Bilbao zemininde farklı mimari roller üstlenmektedir. Her kullanım alanı; yağmur, güneş ışığı, sıcaklık değişimleri ve yaya trafiği gibi kendine has koşullarla karşı karşıyadır. Bu farklı yüzeylerde tutarlı bir malzeme dili yakalamak, yüzeylerin maruz kaldığı etkilerin dikkatle incelenmesini gerektirir. Shigeru Ban Architects tarafından tasarlanan Aspen Art Museum binasında NATURCLAD-W panelleri kullanılırken, Harry Parker Community Boathouse yapısında da benzer cephe panellerine yer verilmiştir. Texas Üniversitesi Moody Center projesinde ise Gensler tasarımı kavisli ahşap tavan kaplamaları, ziyaretçileri ana giriş alanına yönlendirmektedir. İç mekanlarda ise malzeme seçimi insan etkileşimi, yoğun yaya trafiği, çizilme riski ve nem gibi faktörlere göre şekillenmektedir. Parklex tarafından geliştirilen NATURPANEL-W ve NATURHARDPANEL-W gibi sistemler, banyo, spor salonu ve havuz gibi farklı iç mekan koşullarına uyum sağlamaktadır. Bilbao'daki Guggenheim Müzesi zeminlerinde ise aşınma ile neme dayanıklı zemin sistemleri tercih edilmiştir. Mimari projelerde ahşap sürekliliğini sağlamak, her uygulama için doğru malzeme kompozisyonu ile yüzey özelliklerinin seçilmesine bağlıdır."
     },
     {
       "id": "ccc28c2d99bf3e441a5c",
@@ -306,10 +360,10 @@
       "contentMode": "full-source",
       "editorialScore": 90,
       "technicalValue": 80,
-      "brandFit": 95,
-      "title": "Tasarım Miami Fuarı El Sanatları ve Malzeme İnovasyonunu Odak Aldı",
-      "excerpt": "Yirmi ikincisi düzenlenen Tasarım Miami, Miami Beach Kongre Merkezi'nde zanaatkarlık, malzeme deneyleri ve küratöryel temalar etrafında şekillenen yüzden fazla katılımcıyı bir araya getiriyor.",
-      "content": "Jeopolitik gerilimler seyahatleri zorlaştırırken, koleksiyonluk tasarım etkinliği Design Miami yirmi ikinci kez Miami Beach Kongre Merkezi'nde kapılarını açtı. \"Unveiling\" temasıyla düzenlenen etkinlikte, zanaatkarlık ve malzeme deneyimini ön plana çıkaran yetmişten fazla katılımcı yer alıyor. Hollandalı modacı Iris Van Herpen, sekiz yüz saatlik el işçiliği gerektiren yeni bir heykel çalışmasını sergilerken, İtalyan tasarım markası Giorgetti aile arşivine ait mobilya ve dekorasyon parçalarını ilk kez kamuoyuyla buluşturuyor. Charlene Prempeh ortaklığında belirlenen \"Process as Aesthetic\", \"Subverting Archetypes\", \"Material Poetry\" ve \"Mirrors of Society and Place\" başlıklı dört küratöryel tema, tasarımcıların kültürel anlatılarını yansıtıyor. Objects of Common Interest stüdyosu, Miami Tasarım Bölgesi'ndeki sergisinin devamı niteliğindeki enstalasyonunu sunarken, Charles Zana ise Ettore Sottsass ve Pablo Picasso'nun eserlerini bir araya getiren koleksiyoner dairesi konseptini sergiliyor. Nijeryalı tasarımcı Myles Igwebuike, Güneydoğu Nijerya'nın yerli dokuma geleneklerine dayanan yün tekstil çalışmalarını tanıtırken, Venedikli cam sanatçısı Irene Cattaneo bronz ve taş unsurlarla desteklenen su altı dünyası temalı enstalasyonunu sunuyor. Tasarım stüdyoları ve sanatçılar, geleneksel zanaat teknikleri ile çağdaş malzeme arayışlarını bir araya getiren çalışmalarını fuar süresince ziyaretçilerin beğenisine sunuyor."
+      "brandFit": 90,
+      "title": "Tasarım Miami Fuarı 22. Edisiyonunda Zanaat ve Malzeme Deneyimine Odaklanıyor",
+      "excerpt": "Tasarım Miami, 75'ten fazla katılımcıyla Florida'da kapılarını açıyor. Fuar, zanaat ve malzeme deneyimini ele alan 'Unveiling' teması altında arşivsel mobilyaları, heykelleri ve sürdürülebilir yerleştirmeleri izleyicilerle buluşturuyor.",
+      "content": "Tasarım Miami, Miami Beach Kongre Merkezi'nde 75'in üzerinde katılımcının yer aldığı 22. edisyonuyla ziyaretçileri ağırlamaya başladı. Charlene Prempeh küratörlüğünde belirlenen 'Unveiling' teması; süreç, arketip sorgulama, malzeme şiirselliği ve toplumsal yansımalar olmak üzere dört ana başlık etrafında şekilleniyor. Etkinlikte Hollandalı modacı Iris Van Herpen 800 saatlik el işçiliğiyle hazırlanan yeni heykelini sergilerken, İtalyan marka Giorgetti aile arşivine ait parçaları ilk kez kamuoyuna sunuyor. Objects of Common Interest stüdyosu, Miami Tasarım Bölgesi'ndeki açık hava yerleştirmesinin yanı sıra fuar içinde ikincil bir enstalasyon sahneliyor. Charles Zana, Ettore Sottsass ve Pablo Picasso'nun eserlerini bir araya getiren mekânsal yerleştirmeyle fuarda yer alırken, Myles Igwebuike Nijerya dokuma geleneklerine dayanan tekstil araştırmalarını paylaşıyor. Irene Cattaneo su altı dünyasını yansıtan cam enstalasyonuyla, Helle Mardahl ise Hasbro iş birliğiyle tasarlanan oyun hamuru temalı programla etkinlikte yer alıyor. Sten Studio minerallerin jeolojik oluşumlarından ilham alan Mineraxis koleksiyonunu sunarken, Achille Salvagni parşömen ve bronz detaylı sınırlı üretim heykellerini sergiliyor."
     },
     {
       "id": "66257a9e6428be401bb2",
@@ -328,24 +382,6 @@
       "title": "Devon Kırsalında Tasarım Odaklı Yeni Bir Konaklama Noktası",
       "excerpt": "Devon kırsalında yer alan Fowlescombe Farm, tarihi dokusu ve sürdürülebilir tarım felsefesiyle şekillendirilen on süiti ve Refectory restoranıyla misafirlerini ağırlıyor.",
       "content": "Devon'ın güney sahilinin gerisindeki vadide yer alan Fowlescombe Farm, tarihi yapıları ve tarım arazilerini koruma amacı güden Owens ailesi tarafından işletiliyor. 2019 yılında nadir ve yerli İngiliz hayvancılığı ile rejeneratif tarım için ayrılan mülk, 2025 yılının başlarında on süitlik bir konaklama yeri olarak kapılarını açtı. Çiftlik bünyesindeki Viktorya döneminden kalma çiftlik evi ve restore edilmiş taş ahırlarda yer alan süitler, Sophia Gomm ve Paul Glade iş birliğiyle doğal malzemeler ve yerel zanaatkarlıkla tasarlandı. Bristol merkezli Art & People tarafından küratörlüğü yapılan çağdaş sanat eserleri odaları süslerken, mobilyalar Konk tarafından özel olarak üretildi. London mimarlık stüdyosundan Ryan Cook tarafından tasarlanan 18 kişilik Refectory restoranı ise Elly Wentworth yönetiminde çiftlikte üretilen malzemelerle dört aşamalı akşam yemekleri sunuyor. Ziyaretçiler bölgede yürüyüş yapabiliyor, bahçelerden ürün toplayabiliyor ve tesise 15 dakika mesafedeki Totnes kasabasına veya kıyıya ulaşabiliyor."
-    },
-    {
-      "id": "7e34ebdc972b8ec6f34a",
-      "category": "Galleries & Museums",
-      "source": "Victoria and Albert Museum",
-      "sourceDomain": "vam.ac.uk",
-      "publishedAt": "2026-11-30T14:04:02.000Z",
-      "url": "https://www.vam.ac.uk/info/constantinople-to-istanbul-one-city-two-empires-large-print-guide",
-      "image": "https://assets-cdn.vam.ac.uk/2026/11/06/10/03/20/1eb735f7-67fc-46a2-b33c-7aa5591314be/640.jpg",
-      "originalTitle": "Constantinople to Istanbul: One City, Two Empires – exhibition large print guide - Victoria and Albert Museum",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 60,
-      "brandFit": 95,
-      "title": "Victoria and Albert Museum, İstanbul'un Tarihini İki İmparatorluk Bağlamında Ele Alıyor",
-      "excerpt": "Victoria and Albert Museum, Roma ve Osmanlı dönemlerini kapsayan ve kentin zengin mimari ve sanatsal mirasını inceleyen bir sergi rehberi yayımladı.",
-      "content": "Konstantinopolis'ten İstanbul'a: Bir Şehir, İki İmparatorluk başlıklı sergi rehberi, kentin 324 yılında Roma İmparatoru I. Constantinus tarafından yeniden kurulmasından 1922 yılına kadar uzanan tarihini ele alıyor. Asya ve Avrupa'nın kesişim noktasında yer alan kent, ticaret, vergi ve ganimetlerden elde edilen gelirlerle finanse edilen anıtsal mimarisi ve kamusal yapılarıyla öne çıkıyor. Sergi, Bizans dönemindeki dinsel görseller ve Hıristiyanlık odaklı sanat gelenekleri ile Osmanlı dönemindeki kaligrafi ve metin temelli estetik anlayış arasındaki etkileşimi inceliyor. Theodosian Surları ve Valens Su Kemeri gibi mühendislik başarılarının yanı sıra kentin savunma sistemleri, kutsal emanetler ve kişisel adanma objeleri serginin odak noktaları arasında yer alıyor. Çeşitli müze ve koleksiyonlardan derlenen fildişi plaketler, el yazmaları, mermer yazıtlar ve değerli taşlardan oluşan kameralar, kentin çok kültürlü yapısını ve zanaatkarlık geleneğini belgeliyor."
     },
     {
       "id": "d6afda3799eb20f5c05b",
@@ -384,24 +420,6 @@
       "content": "Endüstri Devrimi ile birlikte şehir kenarlarında kurulan devasa imalathaneler, fabrikalar ve depolar, yirminci yüzyıldaki deindustrializasyon süreciyle birlikte atıl duruma geldi. Ancak şehir merkezlerine yakın konumda bulunan bu endüstriyel alanlar, zamanla mimari dönüşüm projeleri için elverişli bir zemin oluşturdu. Tarihi yapılar, günümüzde çağdaş sanat müzeleri, sergi salonları ve kültürel destinasyonlar olarak yeniden işlevlendiriliyor. Çin'in Şanghay kentindeki Huangpu Nehri kıyısında yer alan ve eski bir termik santralden dönüştürülen Power Station of Art ile Prag'daki eski bir makine fabrikasında kurulan DOX Merkezleri, bu dönüşümün önde gelen örnekleri arasında yer alıyor. Milano'daki eski bir lokomotif fabrikasında faaliyet gösteren Pirelli HangarBicocca, yaklaşık 30 metrelik tavan yüksekliği ve geniş salonlarıyla sanatçılara devasa sergi alanları sunuyor. Güney Afrika'daki Zeitz MOCAA ise beton tahıl silosunun çağdaş Afrika sanatına ev sahipliği yapacak şekilde yeniden tasarlanmasıyla dikkat çekiyor. Almanya'daki Ruhr Bölgesi'nde bulunan eski Zollverein Kömür Madeni ve Kok Tesisi, Rem Koolhaas'ın ofisi tarafından geliştirilen planlar doğrultusunda kültürel faaliyet alanlarına dönüştürülerek UNESCO Dünya Mirası Listesi'ne dahil edildi. Fransa'nın Bordeaux bölgesinde yer alan ve İkinci Dünya Savaşı döneminden kalma eski bir denizaltı üssü olan Les Bassins des Lumières ise günümüzde dijital sanat sergilerine ev sahipliği yapıyor."
     },
     {
-      "id": "64b0e9551e1c9168197e",
-      "category": "Architecture & Design",
-      "source": "ArchDaily",
-      "sourceDomain": "archdaily.com",
-      "publishedAt": "2026-11-29T07:30:00.000Z",
-      "url": "https://www.archdaily.com/1188668/palace-of-the-parliament-in-bucharest-the-contested-authorship-of-the-worlds-heaviest-building",
-      "image": "https://images.adsttc.com/media/images/6afb/4fb2/8074/f464/a9f9/33e9/large_jpg/arsenal-hill-the-many-authors-of-bucharests-palace-of-the-parliament_2.jpg?1794854858",
-      "originalTitle": "Palace of the Parliament in Bucharest: The Contested Authorship of the World's Heaviest Building - ArchDaily",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 85,
-      "brandFit": 80,
-      "title": "Bükreş'teki Parlamento Sarayı'nın İnşa Süreci ve Tartışmalı Mimari Geçmişi",
-      "excerpt": "Bükreş'in merkezinde yer alan ve dünyanın en ağır binası olarak bilinen Parlamento Sarayı'nın kökenleri, 1977 depreminin ardından başlatılan projeye dayanmaktadır.",
-      "content": "Bükreş'in merkezinde, Eski Şehir'e yaklaşık bir buçuk kilometre mesafede bulunan Parlamento Sarayı, dünyanın en ağır binası olma özelliğini taşımaktadır. Romanya yasama organının merkezi olan yapı, Bulevardul Unirii'nin batı ucundaki Dealul Arsenalului tepesinde yer almaktadır. Saray, 1977 depreminin ardından Nicolae Ceaușescu tarafından Sosyalizm Zaferi adı altında başlatılan sivil merkezin ana merkezi olan Cumhuriyet Evi olarak tasarlanmıştır. Proje için tepede yer alan mahalle de dahil olmak üzere çevredeki birkaç kilometrekarelik alan temizlenmiştir. İnşaat çalışmalarına 25 Haziran 1984 tarihinde başlanmış, gıda karneleri ve elektrik kesintilerinin yaşandığı bu dönemde yaklaşık 20 bin işçi üç vardiya halinde görev yapmıştır. Baş mimarlığını Anca Petrescu'nun üstlendiği bina, rejimin Aralık 1989'da devrilmesi sırasında yaklaşık yüzde 60 oranında tamamlanmıştı. Parlamento binaya sonraki on yıl içinde taşınmıştır. Saray günümüzde ayrıca Anayasa Mahkemesini, Yasama Konseyini ve 2004 yılından bu yana Ulusal Çağdaş Sanat Müzesini barındırmaktadır."
-    },
-    {
       "id": "64a03870fd054e1d6452",
       "category": "Exhibitions",
       "source": "Art Basel",
@@ -438,24 +456,6 @@
       "content": "Victoria and Albert Museum bünyesindeki V&A Akademisi, Pre-Raphaelite, Estetik ve Arts and Crafts akımlarının kökenlerini ve fikirlerini konu alan çevrim içi bir kurs sunuyor. 21 Ocak 2027 ile 18 Şubat 2027 tarihleri arasında gerçekleştirilecek program, her perşembe günü düzenlenecek beş oturumdan oluşuyor. Kurs katılımcıları, ders kayıtlarına ders bitiminden sonra ek beş hafta boyunca erişebilecek. Eğitimin ücreti 125 sterlin olarak belirlenirken, biletler 2 Aralık 2026 tarihinde satışa sunulacak. Serbest yazar, araştırmacı ve küratör Jo Banham tarafından liderlik edilecek program, Dante Gabriel Rossetti, William Morris, J.M.W. Whistler ve May Morris gibi figürlerin eserleri üzerinden dönemin devrim niteliğindeki yaklaşımlarını ele alacak. Endüstrileşmenin doğurduğu sonuçlara karşı çıkan bu akımların sürdürülebilir üretim ve çevre koruma konularında günümüzde de geçerliliğini koruyan sorularına odaklanılacak. Eğitime katılım için alt yaş sınırı 18 olarak belirlendi. Program detaylarına ilişkin bilet satış işlemleri ve kayıt yardımı için müzenin ilgili birimleriyle iletişime geçilebiliyor."
     },
     {
-      "id": "032580c1218db76d535f",
-      "category": "Architecture & Design",
-      "source": "Dezeen",
-      "sourceDomain": "dezeen.com",
-      "publishedAt": "2026-11-27T06:00:00.000Z",
-      "url": "https://www.dezeen.com/2026/11/27/geoffrey-bawa-exhibition-vitra-design-museum/",
-      "image": "https://static-2026.dezeen.com/uploads/2026/11/geoffrey-bawa_2364_sq_0.jpg",
-      "originalTitle": "“We wanted to avoid the idea of tropical modernism” says curator of Geoffrey Bawa exhibition at Vitra Design Museum - Dezeen",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 88,
-      "technicalValue": 75,
-      "brandFit": 92,
-      "title": "Vitra Tasarım Müzesi Sri Lankalı Mimar Geoffrey Bawa'yı Ağırlıyor",
-      "excerpt": "Vitra Tasarım Müzesi, 20 yılı aşkın süredir düzenlenen ilk büyük Geoffrey Bawa retrospektifinde, küratörlerin Batılı sömürgecilikle ilişkilendirilen tropikal modernizm etiketinden kaçındığını belirtiyor.",
-      "content": "Vitra Tasarım Müzesi, 20 yılı aşkın süredir Geoffrey Bawa'nın işlerine odaklanan ilk büyük retrospektif niteliğindeki Geoffrey Bawa: Architecture for the Senses sergisine ev sahipliği yapıyor. Sergi küratörlerinden Johan Deurell, Batılı mimarlar tarafından türetilen ve sömürgecilik geçmişi taşıyan tropikal modernizm etiketini bilerek tercih etmediklerini ifade etti. Müzede M+ kurumundan Ikko Yokoyama ve Geoffrey Bawa Trust'tan Shayari de Silva ile birlikte hazırlanan sergi, mimarın doğayla uyumlu yapı yaklaşımını ve çevre koşullarını gözeten tasarım anlayışını öne çıkarıyor. Kandalama Hotel ve Number 11 gibi projelerin yer aldığı sergide, Lina Ghotmeh tarafından tasarlanan senografi eşliğinde 250'den fazla çizim, model, arşiv fotoğrafı ve mobilya sergileniyor. Mimarın yerel zanaatkarlar ve malzemelerle kurduğu sosyoekonomik bağlar, Ena de Silva ve Barbara Sansoni gibi sanatçılarla yaptığı iş birlikleri de serginin odak noktaları arasında bulunuyor. Sergi, Almanya'daki duruşunun ardından 2027 yılı Haziran ayında Hong Kong'daki M+ kurumuna taşınacak."
-    },
-    {
       "id": "addbc6d8a1f3cf76d738",
       "category": "Exhibitions",
       "source": "La Biennale di Venezia",
@@ -466,12 +466,12 @@
       "originalTitle": "Hoor Al-Qasimi appointed Curator of the Biennale Arte 2028 - La Biennale di Venezia",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 88,
+      "editorialScore": 85,
       "technicalValue": 60,
-      "brandFit": 95,
-      "title": "Hoor Al-Qasimi 2028 Venedik Bienali Görsel Sanatlar Bölümü Küratörlüğüne Atandı",
-      "excerpt": "Venedik Bienali Yönetim Kurulu, Pietrangelo Buttafuoco'nun önerisiyle Hoor Al-Qasimi'yi 2028 yılında düzenlenecek 62. Uluslararası Sanat Sergisi'nin küratörlüğüne getirdi.",
-      "content": "Venedik Bienali Yönetim Kurulu, Başkan Pietrangelo Buttafuoco'nun tavsiyesi üzerine 20 Kasım'da yaptığı toplantıda Hoor Al-Qasimi'yi Görsel Sanatlar Departmanı Direktörlüğüne atadı. Al-Qasimi, 8 Nisan - 26 Kasım 2028 tarihleri arasında gerçekleştirilecek olan 62. Uluslararası Sanat Sergisi'nin küratörlüğünü üstlenecek. Sharjah Art Foundation'ın kurucusu olan Al-Qasimi, 2009 yılından bu yana kurumun başkanlığını ve direktörlüğünü yürütüyor. Başkan Buttafuoco yaptığı açıklamada, Al-Qasimi'nin derin köklü hafıza mirası ile bugünün karmaşık yapısı arasında bağ kurma yeteneğine dikkat çekti. Al-Qasimi ise ilk olarak 2003 yılında 50. Venedik Bienali'ni ziyaret ettiğini belirterek serginin önemine değindi. Sharjah Bienali direktörlüğünü 2003'ten beri yürüten Al-Qasimi, aralarında 15. Sharjah Bienali, Lahore Bienali ve Aichi Triennale'nin de bulunduğu birçok uluslararası serginin küratörlüğünü üstlendi. 2028 yılındaki serginin ön izleme günleri 5, 6 ve 7 Nisan tarihlerinde yapılacak."
+      "brandFit": 90,
+      "title": "Hoor Al-Qasimi, 2028 Venedik Bienali Görsel Sanatlar Direktörü Atandı",
+      "excerpt": "Venedik Bienali Yönetim Kurulu, Pietrangelo Buttafuoco'nun önerisiyle Hoor Al-Qasimi'yi 2028 yılında gerçekleştirilecek 62. Uluslararası Sanat Sergisi'nin küratörlüğüne getirdi.",
+      "content": "Venedik Bienali Yönetim Kurulu, 20 Kasım tarihinde gerçekleştirdiği toplantıda, Başkan Pietrangelo Buttafuoco'nun tavsiyesi üzerine Hoor Al-Qasimi'yi Görsel Sanatlar Departmanı Direktörlüğüne atadı. Al-Qasimi, 8 Nisan - 26 November 2028 tarihleri arasında düzenlenecek olan 62. Uluslararası Sanat Sergisi'nin küratörlüğünü üstlenecek. 2009 yılında Sharjah Sanat Vakfı'nı kuran ve o tarihten bu yana vakfın başkanlığını yürüten Al-Qasimi, uluslararası sanat camiasında tanınan bir isim olarak öne çıkıyor. Başkan Pietrangelo Buttafuoco, Al-Qasimi'nin coğrafyaları bir araya getiren yaklaşımına ve köklü hafıza ile günümüz karmaşasını buluşturan duyarlılığına dikkat çekerek kendisiyle çalışmaktan duydukları güveni belirtti. Al-Qasimi ise 2003 yılından bu yana takip ettiği bienalin kendisi için kritik bir platform olduğunu ifade ederek, bienal ekibiyle çalışmayı ve katılımcıları ağırlamayı sabırsızlıkla beklediğini kaydetti. Sanatçı ve küratör kariyeri boyunca Sharjah Bienali'nin yanı sıra Lahore Bienali, Aichi Triennale ve Sidney Bienali gibi uluslararası birçok önemli etkinlikte de görev yapmıştır."
     },
     {
       "id": "47ba8fd0a15f225c4cbe",
@@ -508,24 +508,6 @@
       "title": "Burberry ve Sanatçı Ann Carrington Londra Victoria ve Albert Müzesi İçin Yılbaşı Ağacı Tasarladı",
       "excerpt": "Burberry yaratıcı direktörü Daniel Lee ve heykeltıraş Ann Carrington, Londra'daki Victoria ve Albert Müzesi'nin grand giriş salonu için sıradan nesnelerden oluşan 16 feet yüksekliğinde bir yılbaşı heykeli tasarladı.",
       "content": "Londra'daki Victoria ve Albert Müzesi, Burberry iş birliğiyle hazırlanan yeni yılbaşı ağacını müzenin grand giriş salonunda sergiliyor. Proje, Burberry yaratıcı direktörü Daniel Lee ile Margate merkezli sanatçı Ann Carrington ortaklığıyla hayata geçirildi. Carrington, buluntu nesneleri ve atık malzemeleri kullanarak karmaşık heykeller üretmesiyle tanınıyor. Victoria ve Albert Müzesi'nin sergileme alanı için hazırlanan 16 feet uzunluğundaki heykel, rozetlerden kurdelelere kadar günlük eşyalardan dönüştürülen süslemeler barındırıyor. Eserin yapımında madeni paralar, tabaklar, gümüş tepsiler ve bisküvi kutuları gibi geleneksel British yılbaşı kutlamalarına gönderme yapan objeler kullanıldı. Daniel Lee, sanatçının el işçiliğiyle sıradan nesnelerden güzellik çıkaran ustalığına dikkat çekti. Müze direktörü Tristram Hunt ise bu şenlikli yerleştirmeyi konuklarla buluşturmaktan duydukları memnuniyeti dile getirdi. Öte yandan müzenin Prince Consort Gallery bölümünde yer alan The Burberry Trench: Crafting an Icon sergisi 3 Ocak 2027 tarihine kadar ziyaretçilerini ağırlamaya devam edecek. Bu sergi, markanın köklü geçmişini ve ikonik giysisinin evrimini gözler önüne seriyor."
-    },
-    {
-      "id": "63251dd34364c0b8b611",
-      "category": "Construction",
-      "source": "Engineering News-Record",
-      "sourceDomain": "enr.com",
-      "publishedAt": "2026-11-18T15:00:00.000Z",
-      "url": "https://www.enr.com/articles/64333-aom-higher-education-research-utah-state-university-kem-and-carolyn-gardner-learning-and-leadership-building",
-      "image": "https://www.enr.com/ext/resources/Issues/MSSW/2026/November/BP/Utah-State-University.jpg?height=635&t=1794933050&width=1200",
-      "originalTitle": "AOM Higher Education/Research: Utah State University Kem & Carolyn Gardner Learning & Leadership Building - Engineering News-Record",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 75,
-      "technicalValue": 80,
-      "brandFit": 70,
-      "title": "Utah Eyalet Üniversitesi Kem ve Carolyn Gardner Öğrenme ve Liderlik Binası Ödül Aldı",
-      "excerpt": "Utah Eyalet Üniversitesi bünyesindeki yeni akademik tesis, hibrit çelik ve masif ahşap sistemiyle Mountain States En İyi Projeler Ödülü'ne layık görüldü.",
-      "content": "Utah Eyalet Üniversitesi'nin Logan kampüsünde yer alan Kem ve Carolyn Gardner Öğrenme ve Liderlik Binası, Jon M. Huntsman İşletme Okulu bünyesindeki beş akademik merkezi tek çatı altında topluyor. Toplam 44 bin 658 metrekarelik alana sahip üç katlı akademik tesis, MHTN Architects tarafından tasarlandı. Projenin genel yükleniciliğini Jacobsen Construction üstlendi. Yakınlardaki Logan Kanyonu'ndan ilham alan tasarım ekibi, binada hibrit çelik ve masif ahşap sistemi kullandı. Bu özellik, yapıyı üniversitenin ilk masif ahşap binası haline getirdi. Açıkta kalan glulam kolonlar ve çapraz lamine ahşap kaplamalar, ışık dolu bir iç mekan yarattı. Masif ahşap yapı, aynı zamanda üniversitenin 2040 yılına kadar karbon nötr olma hedefini destekliyor. Proje sahasına ulaşım, Otoyol 89 yakınındaki iki aktif inşaat sahasından geçilerek sağlandı; bu durum ekipler arasında koordinasyonu zorunlu kıldı. Tasarım geliştirme aşamasında, yapısal, mekanik ve elektrik sistemleri boşluklara yerleştirilerek kanal ve boru hatları gizlendi ve ahşap dokunun görsel sürekliliği korundu."
     }
   ]
 }

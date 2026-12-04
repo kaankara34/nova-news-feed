@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "en",
-  "generatedAt": "2026-12-03T03:38:57.888Z",
+  "generatedAt": "2026-12-04T03:32:55.518Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -22,7 +22,7 @@
     "Exhibitions": 5,
     "Galleries & Museums": 5,
     "Architecture & Design": 6,
-    "Construction": 1,
+    "Construction": 0,
     "Urban Transformation": 0,
     "Kadıköy": 0,
     "Technical & Legal": 0,
@@ -50,7 +50,7 @@
       "targetMet": true
     },
     "Construction": {
-      "count": 1,
+      "count": 0,
       "target": 5,
       "targetMet": false
     },
@@ -75,8 +75,80 @@
       "targetMet": true
     }
   },
-  "total": 25,
+  "total": 24,
   "articles": [
+    {
+      "id": "7e34ebdc972b8ec6f34a",
+      "category": "Galleries & Museums",
+      "source": "Victoria and Albert Museum",
+      "sourceDomain": "vam.ac.uk",
+      "publishedAt": "2026-12-03T10:57:51.000Z",
+      "url": "https://www.vam.ac.uk/info/constantinople-to-istanbul-one-city-two-empires-large-print-guide",
+      "image": "https://assets-cdn.vam.ac.uk/2026/11/06/10/03/20/1eb735f7-67fc-46a2-b33c-7aa5591314be/640.jpg",
+      "originalTitle": "Constantinople to Istanbul: One City, Two Empires – exhibition large print guide - Victoria and Albert Museum",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 70,
+      "brandFit": 90,
+      "title": "Exhibition Explores the Legacy of Two Empires from Constantinople to Istanbul",
+      "excerpt": "The Victoria and Albert Museum presents an exhibition guide examining the 16-century history, artistic traditions, and civic infrastructure of the city that served as capital to two empires.",
+      "content": "Established by Roman Emperor Constantine I in 330 CE as Nova Roma and later known as Constantinople, the city served as the capital of the Byzantine Empire until its fall in 1453, after which it became Istanbul, the Ottoman capital until 1922. Situated at the crossroads of Europe and Asia, the metropolis flourished through trade, taxation, and imperial wealth, giving rise to outstanding architecture and public works. Exhibition materials provided by the Victoria and Albert Museum highlight the city's dual artistic heritage, encompassing both the Christian Byzantine era and the Islamic Ottoman period. The exhibits feature ivories, manuscripts, metalwork, and precious cameos that reflect contrasting views on religious imagery, ranging from sacred icons and mosaics to sophisticated Arabic calligraphy. Furthermore, the documentation explores the city's defensive land walls and water systems, illustrating how diverse populations, shifting religious beliefs, and engineering feats sustained the cosmopolitan capital across sixteen centuries."
+    },
+    {
+      "id": "c1c190ed348453ab4935",
+      "category": "Architecture & Design",
+      "source": "Wallpaper*",
+      "sourceDomain": "wallpaper.com",
+      "publishedAt": "2026-12-03T10:45:50.000Z",
+      "url": "https://www.wallpaper.com/architecture/public-buildings/memphis-art-museum-herzog-de-meuron",
+      "image": "https://cdn.mos.cms.futurecdn.net/2mYmTAgHRW3wB6wfKkUwyf-2000-80.jpg",
+      "originalTitle": "'We wouldn’t do a Bilbao-style building': Jacques Herzog on Memphis' humble new art museum - Wallpaper*",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 70,
+      "brandFit": 90,
+      "title": "Herzog and de Meuron Designed Memphis Art Museum Opens on Riverfront",
+      "excerpt": "Designed by Herzog & de Meuron alongside local architects Archimania, the new Memphis Art Museum opens along the Mississippi riverfront on December 6, 2026.",
+      "content": "Designed by the architectural practice Herzog & de Meuron with local architect of record Archimania, the Memphis Art Museum opens on December 6, 2026. Situated along the Memphis riverfront overlooking the historic cobblestone landing, the new facility replaces a structurally constrained and outdated 1916 location in Overton Park. The sustainable structure utilizes cross-laminated timber from Alabama and custom calcium silicate bricks from Georgia, offering a 50 per cent increase in exhibition space. Designed to feel intimate and welcoming rather than monumental, the building features public galleries arranged around a top-floor courtyard and Hyde Square. Initial exhibitions include a historic survey of the African-American photography studio Hooks Brothers, thematic groupings of geometric abstraction, jazz-influenced works, and regional pieces by artists such as William Eggleston. The roof accommodates a generous garden designed in collaboration with Olin, incorporating sculptures and mural installations."
+    },
+    {
+      "id": "ed9d8959e3623186f25a",
+      "category": "Art & Exhibitions",
+      "source": "ArtReview",
+      "sourceDomain": "artreview.com",
+      "publishedAt": "2026-12-03T10:22:56.000Z",
+      "url": "https://artreview.com/artist/yinka-shonibare/?year=2026",
+      "image": "https://backend.artreview.com/wp-content/uploads/2023/11/WEB.JAMIESON_YinkaShonibare_HiRes04-copy-2-1230x1229.jpg",
+      "originalTitle": "Yinka Shonibare - ArtReview",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 80,
+      "technicalValue": 35,
+      "brandFit": 85,
+      "title": "Yinka Shonibare Features Prominently in Contemporary Art Landscape",
+      "excerpt": "Ranked 22nd on the ArtReview Power 100 list, Yinka Shonibare continues his artistic practice alongside residency programmes in Nigeria.",
+      "content": "Yinka Shonibare has been ranked 22nd in the 2026 ArtReview Power 100 list of influential figures in the contemporary art world. Speaking to the Boston Art Review around the opening of his exhibition Sanctuary at the Rose Art Museum in February, which reflects on contemporary immigration and displacement, the artist noted that art engages with surrounding events. Operating as a patron and host to numerous practitioners through Guest Artist Space, his residency programme located in Lagos and rural Ogun State, Shonibare welcomed 20 artists over the past year. The initiative's work gained recognition through its inclusion in the Venice Biennale curated by Koyo Kouoh. Furthermore, the organisation houses the African Arts Libraries Lab, established to encourage collaboration among African and diasporic art libraries and archives. In Britain, Shonibare was commissioned to collaborate with architects Foster + Partners on a memorial for the late queen in London, continuing an engagement with colonial legacies and questions of power."
+    },
+    {
+      "id": "713fdd5d96e3a9b9866c",
+      "category": "Art & Exhibitions",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "publishedAt": "2026-12-03T02:09:58.995Z",
+      "url": "https://www.theartnewspaper.com/2026/12/02/at-untitled-works-with-historical-slant-buck-this-years-trends",
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/de0cc632073751b01d14ccb8beff605055908e8b-6940x4957.jpg?rect=0,397,6940,4164&w=1200&h=720&q=85&fit=crop&auto=format",
+      "originalTitle": "At Untitled, works with historical slant buck this year’s trends - The Art Newspaper",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 60,
+      "brandFit": 80,
+      "title": "Historical and Political Works Stand Out at Untitled Art Fair in Miami",
+      "excerpt": "At the Untitled Art fair in Miami Beach, galleries are opting to showcase unusual historical and political works rather than commercial paintings.",
+      "content": "At the Untitled Art fair in Miami Beach, galleries avoiding traditional and commercial paintings are drawing attention with historical and politically charged works. New York and Los Angeles-based Danziger Gallery stepped outside contemporary art by displaying monochrome photo portraits of a young Marilyn Monroe by Andre de Dienes. Two of five complete sets sold for $36,000 each. In the Nest section, Queue Gallery exhibited works by Diego Gabaldon, including photographs depicting nuclear bombs and crashed cars alongside sculptures made from machine parts. Gabaldon's pieces, offering a critique of capitalism, earned the NSU Art Museum Acquisition Prize. At the DS Galerie stand, Mexican artist Marek Wolfryd showcased Old Master-style portraits of leftist politicians and celebrities, while Tokyo-based Kaikai Kiki Gallery presented a subtly political work addressing the aimlessness of Japanese youth. The presentations generated significant interest, with several pieces placed on hold or sold during the fair."
+    },
     {
       "id": "2f8f01140165f37d89eb",
       "category": "Art & Exhibitions",
@@ -186,42 +258,6 @@
       "content": "Following his win of the inaugural Fendi Design Prize, Swedish designer Gustav Craft presents a five-piece collection titled Via at Design Miami, inspired by Rome's 2,000-year-old sampietrino stone streets. Based in Milan, the 26-year-old designer drew inspiration from childhood memories of walking through Rome and observing the gradual wear and repair marks on the paving stones. Developed in close collaboration with the Fendi Casa team, the collection comprises a rug, chair, table, mirror, and sofa. The pieces feature tobacco-colored leather paying homage to the maison's leather craftsmanship, framed by thin stainless steel structures. The grid-like weaving on the items emulates the volcanic stone streets and the visual transition of worn pavement surfaces. The collection is currently exhibited during Miami Design Week and is available for purchase through Fendi Casa."
     },
     {
-      "id": "ff6ab1be5d88333260eb",
-      "category": "Art & Exhibitions",
-      "source": "ARTnews.com",
-      "sourceDomain": "artnews.com",
-      "publishedAt": "2026-12-01T21:52:35.000Z",
-      "url": "https://www.artnews.com/art-news/news/dorothee-kurt-von-storch-private-museum-cologne-1234808525/",
-      "image": "https://www.artnews.com/wp-content/uploads/2026/12/92d225ab-b5e8-4d96-b775-f8068bf1e7d0.jpeg?w=1024",
-      "originalTitle": "Collectors Dorothee and Kurt von Storch Plan $108.5 M. Private Museum in Cologne - ARTnews.com",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 60,
-      "brandFit": 90,
-      "title": "Collectors Plan 108.5 Million Dollar Private Museum in Cologne",
-      "excerpt": "Collectors Dorothee and Kurt von Storch are preparing to build a new privately funded museum in Cologne costing 108.5 million dollars.",
-      "content": "Germany's network of art institutions is expanding with a new private museum in Cologne planned by collectors Dorothee and Kurt von Storch. According to reports from Kölner Stadt-Anzeiger, the Storch Collection will cost 108.5 million dollars, feature over 150,000 square feet of gallery space, and rank among the largest private museums in Germany. The project is entirely privately funded without taxpayer money and will be situated along the Deutz harbor. Kurt von Storch, cofounder of the asset management firm Flossbach von Storch, stated that the museum will not be a burden to the city. A jury will select the architect. The museum is currently scheduled to open on January 7, 2031, which marks his 70th birthday. Little has been publicly reported about the couple's collection of roughly 2,500 artworks dating from 1960 to the present. Dorothee von Storch will direct the artistic vision of the museum. Yilmaz Dziewior, director of Cologne's Museum Ludwig, noted that the collection includes works by artists such as Cosima von Bonin, Ed Ruscha, and John Baldessari."
-    },
-    {
-      "id": "ea1f018602668c09d1b7",
-      "category": "Art & Exhibitions",
-      "source": "ARTnews.com",
-      "sourceDomain": "artnews.com",
-      "publishedAt": "2026-12-01T18:25:57.000Z",
-      "url": "https://www.artnews.com/art-news/news/after-17-years-of-shopping-the-guggenheim-abu-dhabi-unveils-its-collection-1234808447/",
-      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Murakami.jpeg?w=1024",
-      "originalTitle": "After 17 Years of Shopping, the Guggenheim Abu Dhabi Unveils Its Collection - ARTnews.com",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 70,
-      "brandFit": 92,
-      "title": "Guggenheim Abu Dhabi Unveils Collection After 17 Years of Waiting",
-      "excerpt": "With less than two weeks until its opening, the Guggenheim Abu Dhabi has revealed details of its collection featuring works by over 500 artists from more than 80 countries. The museum opens on Saadiyat Island on December 11.",
-      "content": "With less than two weeks before its public opening, the Guggenheim Abu Dhabi has revealed its collection contents, featuring works by more than 500 artists from over 80 countries. Announced by the Department of Culture and Tourism–Abu Dhabi and the Solomon R. Guggenheim Foundation, the collection includes pieces by Nam June Paik, Jean-Michel Basquiat, Louise Bourgeois, and Takashi Murakami, alongside a prominent focus on artists from the MENASA region. Mariët Westermann, director and CEO of the Solomon R. Guggenheim Foundation, stated that the collection reflects the complex narratives shaping modern art globally. Opening on December 11 on Saadiyat Island, the institution spans 30 galleries across 11,600 square meters of indoor exhibition space within its Frank Gehry-designed building. Estimated to cost around $1 billion, the museum is overseen by inaugural director Valerie Hillings. The displays place special emphasis on the Emirati avant-garde of the 1980s and 1990s, featuring multiple works by Hassan Sharif, Mohamed Ahmed Ibrahim, Mohammed Kazem, and Abdullah Al Saadi."
-    },
-    {
       "id": "b89a0330ee82604b8724",
       "category": "Galleries & Museums",
       "source": "The National Gallery, London",
@@ -256,6 +292,24 @@
       "title": "Diller Scofidio + Renfro Designs an Addition to The Broad Museum in Los Angeles",
       "excerpt": "Diller Scofidio + Renfro is designing a 50,000-square-foot, $100 million addition to The Broad museum in Los Angeles that shares the original building's DNA.",
       "content": "The Broad museum in Los Angeles initiated an expansion project to increase capacity after visitor numbers significantly surpassed expectations. Diller Scofidio + Renfro, the architectural firm that completed the original museum in 2015, designed a 50,000-square-foot addition acting as a fraternal twin to the existing structure. Valued at approximately $100 million, the new steel-framed volume foregoes the original veil concept to bare its gray concrete form with dramatic curved windows. Currently under construction, the addition aims to increase the museum's exhibition space by 70 percent. To resolve critical seismic and structural challenges, the new volume is structurally separated from the original building, utilizing modified garage shear walls, upgraded columns, and story-high cross-braced trusses to safely manage gravity and earthquake loads."
+    },
+    {
+      "id": "9fce648fc660b3eeca7d",
+      "category": "Architecture & Design",
+      "source": "ArchDaily",
+      "sourceDomain": "archdaily.com",
+      "publishedAt": "2026-12-01T01:30:00.000Z",
+      "url": "https://www.archdaily.com/1188398/how-wood-changes-across-a-building",
+      "image": "https://images.adsttc.com/media/images/6af3/0a99/c23f/1f01/895a/ecf5/large_jpg/how-wood-changes-across-a-building_12.jpg?1794312862",
+      "originalTitle": "How Wood Changes Across a Building - ArchDaily",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 90,
+      "brandFit": 90,
+      "title": "How Wood Is Applied Across Building Facades, Interiors, and Floors",
+      "excerpt": "Wood serves diverse roles across building envelopes, requiring specific technical solutions to withstand weather exposure, foot traffic, and humidity conditions.",
+      "content": "Timber takes on diverse roles across buildings, from the woven timber facade of the Aspen Art Museum and the curved soffit of the Moody Center to the flooring of the Guggenheim Museum Bilbao. Each application contends with distinct conditions, including rain, sunlight, temperature shifts, and constant foot traffic. Maintaining a consistent material language requires accounting for how every surface is exposed and maintained. At the Aspen Art Museum, designed by Shigeru Ban Architects, NATURCLAD-W panels form a layered envelope that filters daylight. The Harry Parker Community Boathouse by AW-ARCH also incorporates these panels for natural light and ventilation. In transitional areas, such as the Moody Center designed by Gensler, a curved timber soffit guides visitors while reducing direct solar incidence. St. Mary's Calne School Library by Woods Bagot features faceted triangular ceiling panels with acoustic properties. Inside buildings, high-traffic areas and high-humidity spaces like pools or gyms require specific solutions such as Parklex's NATURPANEL-W and NATURHARDPANEL-W systems. For floors, NATURFLOOR-W provides abrasion, moisture, and slip resistance, maintaining performance since 1997 at the Guggenheim Museum Bilbao as noted by Parklex. Ultimately, achieving material continuity relies on selecting appropriate compositions and installation methods for each specific setting."
     },
     {
       "id": "ccc28c2d99bf3e441a5c",
@@ -306,10 +360,10 @@
       "contentMode": "full-source",
       "editorialScore": 90,
       "technicalValue": 80,
-      "brandFit": 95,
-      "title": "Design Miami Explores Craft and Material Innovation for 22nd Edition",
-      "excerpt": "The 22nd edition of Design Miami gathers over seventy-five exhibitors at the Miami Beach Convention Center, focusing on craftsmanship, material experimentation, and curatorial themes.",
-      "content": "As geopolitical tensions impact international travel, the collectible design event Design Miami has returned to the Miami Beach Convention Center for its 22nd edition. Operating under the theme \"Unveiling,\" the event features more than 75 exhibitors exploring craft and material experimentation. Dutch couturier Iris Van Herpen presents a new sculpture requiring 800 hours of hand craftsmanship, while Italian brand Giorgetti unveils private family archive pieces to the public for the first time. Four curatorial themes shaped by Charlene Prempeh—Process as Aesthetic, Subverting Archetypes, Material Poetry, and Mirrors of Society and Place—highlight diverse cultural narratives. Studio Objects of Common Interest presents a companion installation to its urban exhibition in Miami's Design District, and Charles Zana curates an intimate Parisian collector apartment featuring works by Ettore Sottsass and Pablo Picasso. Designer Myles Igwebuike showcases textile research based on Indigenous weaving traditions from southeastern Nigeria, and Venetian glass artist Irene Cattaneo presents an immersive installation combining glass, bronze, and stone. Participating designers and studios utilize traditional techniques and experimental approaches to materiality throughout the six-day event."
+      "brandFit": 90,
+      "title": "Design Miami Focuses on Craft and Material Innovation for Its 22nd Edition",
+      "excerpt": "Design Miami returns to the Miami Beach Convention Center for its 22nd edition, featuring over 75 exhibitors exploring the theme 'Unveiling' through material experimentation, archival furniture, and immersive sculptural installations.",
+      "content": "Design Miami returns to the Miami Beach Convention Center for its 22nd edition, bringing together over 75 exhibitors under the curatorial theme 'Unveiling.' Curated by Charlene Prempeh, the six-day event explores craft and material innovation through four thematic pillars: Process as Aesthetic, Subverting Archetypes, Material Poetry, and Mirrors of Society and Place. Notable presentations include a hand-crafted sculpture by Iris Van Herpen requiring 800 hours of work, and Giorgetti's public debut of private family archival furniture, featuring the Move armchair's tenth anniversary edition. Objects of Common Interest presents an enclosed companion to its district-wide urban installation. Charles Zana debuts a solo presentation merging postmodern design with works by Ettore Sottsass and Pablo Picasso. Additional highlights feature Myles Igwebuike's Indigenous Nigerian textile research, Irene Cattaneo's immersive glass and bronze aquatic installation, Helle Mardahl's Play-Doh-inspired collaborative workspace, Sten Studio's geological Mineraxis collection, and Achille Salvagni's parchment-clad sculptural works."
     },
     {
       "id": "66257a9e6428be401bb2",
@@ -328,24 +382,6 @@
       "title": "A Design-Led Rural Hospitality Destination Opens in Devon",
       "excerpt": "Fowlescombe Farm in Devon offers ten individually designed suites and a refectory restaurant, blending regenerative farming with a thoughtful hospitality experience.",
       "content": "Situated in a tranquil valley behind Devon's southern coastline, Fowlescombe Farm is operated by the Owens family, who dedicated the property to regenerative farming and the ethical rearing of rare British livestock in 2019. Opened in early 2025, the destination features ten individually designed suites housed within a Victorian farmhouse and restored stone barns. Interior designer Sophia Gomm and creative director Paul Glade collaborated on accommodations finished in natural materials, featuring custom oak furniture by Konk and contemporary art curated by Art & People. At the heart of the property is the Refectory, an 18-seat dining area designed by Ryan Cook of Channel architecture studio. Overseen by chef Elly Wentworth, the restaurant utilizes ingredients grown in the kitchen gardens and livestock raised on the 450-acre site for its nightly four-course menus. Guests can explore waymarked walking routes, visit the cider orchard, or travel to nearby Totnes and the Salcombe estuary."
-    },
-    {
-      "id": "7e34ebdc972b8ec6f34a",
-      "category": "Galleries & Museums",
-      "source": "Victoria and Albert Museum",
-      "sourceDomain": "vam.ac.uk",
-      "publishedAt": "2026-11-30T14:04:02.000Z",
-      "url": "https://www.vam.ac.uk/info/constantinople-to-istanbul-one-city-two-empires-large-print-guide",
-      "image": "https://assets-cdn.vam.ac.uk/2026/11/06/10/03/20/1eb735f7-67fc-46a2-b33c-7aa5591314be/640.jpg",
-      "originalTitle": "Constantinople to Istanbul: One City, Two Empires – exhibition large print guide - Victoria and Albert Museum",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 60,
-      "brandFit": 95,
-      "title": "Victoria and Albert Museum Explores Istanbul's Dual Imperial History",
-      "excerpt": "The Victoria and Albert Museum has published an exhibition guide examining the city's architectural and artistic legacy across the Roman and Ottoman periods.",
-      "content": "The exhibition guide titled Constantinople to Istanbul: One City, Two Empires examines the history of the city from its establishment as Nova Roma by Roman Emperor Constantine I in 330 CE until the end of the Ottoman period in 1922. Positioned at the intersection of Europe and Asia, the metropolis developed advanced public works and architecture sustained by trade, taxation, and imperial resources. The presentation compares two distinct artistic traditions, contrasting the widespread use of sacred figural imagery in Byzantine Constantinople with the text-based aesthetic expressions characteristic of the Ottoman era. Engineering feats such as the Theodosian Walls and the Valens Aqueduct are presented alongside sacred relics, inscriptions, and personal devotional items including cameos and pectoral crosses. Drawing on international museum loans and institutional collections, the exhibition documents the cosmopolitan population, diverse craftsmanship, and the layered cultural fabric that defined the city across sixteen centuries."
     },
     {
       "id": "d6afda3799eb20f5c05b",
@@ -384,24 +420,6 @@
       "content": "Massive manufacturing plants, factories, and warehouses that emerged along urban edges during the Industrial Revolution fell into disuse as deindustrialization progressed through the twentieth century. Positioned close to city centers, these former industrial districts gradually became fertile ground for adaptive architectural reuse. Historic structures now function as contemporary art museums, exhibition halls, and cultural destinations. Noteworthy examples include the Power Station of Art along Shanghai's Huangpu River, housed in a former thermal power plant, and the DOX Centre for Contemporary Art in Prague, situated in a former machine factory. In Milan, Pirelli HangarBicocca operates within a former locomotive manufacturing facility, offering artists expansive spaces with ceilings nearly 30 meters high. In South Africa, Zeitz MOCAA repurposed a concrete grain silo to display contemporary African art through a design intervention by Heatherwick Studio. Located in Germany's Ruhr Area, the former Zollverein Coal Mine and Coking Plant was adapted for cultural activities following plans developed by Rem Koolhaas's office, earning UNESCO World Heritage status. In France, a former Second World War submarine base in Bordeaux now operates as Les Bassins des Lumières, utilizing its massive water basins for digital art exhibitions."
     },
     {
-      "id": "64b0e9551e1c9168197e",
-      "category": "Architecture & Design",
-      "source": "ArchDaily",
-      "sourceDomain": "archdaily.com",
-      "publishedAt": "2026-11-29T07:30:00.000Z",
-      "url": "https://www.archdaily.com/1188668/palace-of-the-parliament-in-bucharest-the-contested-authorship-of-the-worlds-heaviest-building",
-      "image": "https://images.adsttc.com/media/images/6afb/4fb2/8074/f464/a9f9/33e9/large_jpg/arsenal-hill-the-many-authors-of-bucharests-palace-of-the-parliament_2.jpg?1794854858",
-      "originalTitle": "Palace of the Parliament in Bucharest: The Contested Authorship of the World's Heaviest Building - ArchDaily",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 85,
-      "brandFit": 80,
-      "title": "The Construction Process and Contested Architectural History of Bucharest's Palace of Parliament",
-      "excerpt": "Located in central Bucharest and recognized as the world's heaviest building, the Palace of Parliament traces its origins to a civic center project initiated after the 1977 earthquake.",
-      "content": "Situated in central Bucharest roughly a kilometer and a half from the Old Town, the Palace of Parliament stands as the world's heaviest building. Serving as the seat of Romania's legislature, the structure occupies a hill at the western end of Bulevardul Unirii. The palace began as the House of the Republic, conceived as the centerpiece of a civic center project initiated by Nicolae Ceaușescu after the 1977 earthquake under the name Victory of Socialism. Several square kilometers of the existing city, including a local neighborhood, were cleared for the project. Construction commenced on June 25, 1984, amid food rationing and power cuts, utilizing nearly 20,000 workers operating in three shifts under chief architect Anca Petrescu. The building reached roughly 60 percent completion when the regime fell in December 1989. Parliament relocated into the structure during the following decade. Today, the palace also houses the Constitutional Court, the Legislative Council, and, as of 2004, the National Museum of Contemporary Art."
-    },
-    {
       "id": "64a03870fd054e1d6452",
       "category": "Exhibitions",
       "source": "Art Basel",
@@ -438,24 +456,6 @@
       "content": "The V&A Academy at the Victoria and Albert Museum is offering an online course examining the origins and concepts of the Pre-Raphaelite, Aesthetic, and Arts and Crafts movements. Scheduled to run every Thursday from 21 January 2027 to 18 February 2027, the five-week program includes an additional five-week catch-up period for lecture recordings after completion. Priced at 125 pounds, tickets become available starting 2 December 2026. Led by freelance writer, lecturer, and curator Jo Banham, the course explores revolutionary approaches through works by figures such as Dante Gabriel Rossetti, William Morris, J.M.W. Whistler, and May Morris. The curriculum addresses how these movements rejected the consequences of industrialization and raised questions about sustainable production and environmental protection that continue to resonate today. Participants must be aged 18 or over. Admissions and program details are handled through the museum's dedicated channels."
     },
     {
-      "id": "032580c1218db76d535f",
-      "category": "Architecture & Design",
-      "source": "Dezeen",
-      "sourceDomain": "dezeen.com",
-      "publishedAt": "2026-11-27T06:00:00.000Z",
-      "url": "https://www.dezeen.com/2026/11/27/geoffrey-bawa-exhibition-vitra-design-museum/",
-      "image": "https://static-2026.dezeen.com/uploads/2026/11/geoffrey-bawa_2364_sq_0.jpg",
-      "originalTitle": "“We wanted to avoid the idea of tropical modernism” says curator of Geoffrey Bawa exhibition at Vitra Design Museum - Dezeen",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 88,
-      "technicalValue": 75,
-      "brandFit": 92,
-      "title": "Vitra Design Museum Hosts Major Retrospective on Architect Geoffrey Bawa",
-      "excerpt": "The Vitra Design Museum hosts the first major Geoffrey Bawa retrospective in over two years, with curators explaining their deliberate avoidance of the tropical modernist label.",
-      "content": "The Vitra Design Museum is currently hosting Geoffrey Bawa: Architecture for the Senses, marking the first major retrospective of the Sri Lankan architect in over two decades. Co-curator Johan Deurell explained that he and his team deliberately avoided using the label tropical modernist due to its historical associations with Western colonialism. Curated alongside Shayari de Silva and Ikko Yokoyama, the exhibition highlights Bawa's holistic approach to architecture, demonstrating how his buildings integrated with natural landscapes rather than disrupting them. Featuring iconic projects like the Kandalama Hotel and his residence Number 11, the exhibition presents over 250 items including drawings, models, archive photographs, and furniture with scenography by Lina Ghotmeh. The selection emphasizes local material use, climate-conscious strategies, and long-standing collaborations with local artists such as Barbara Sansoni and Ena de Silva. Following its run in Germany, the exhibition will travel to M+ in Hong Kong in June 2027."
-    },
-    {
       "id": "addbc6d8a1f3cf76d738",
       "category": "Exhibitions",
       "source": "La Biennale di Venezia",
@@ -466,12 +466,12 @@
       "originalTitle": "Hoor Al-Qasimi appointed Curator of the Biennale Arte 2028 - La Biennale di Venezia",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 88,
+      "editorialScore": 85,
       "technicalValue": 60,
-      "brandFit": 95,
-      "title": "Hoor Al-Qasimi Appointed Curator of the 2028 Venice Biennale Visual Arts Department",
-      "excerpt": "The Board of La Biennale di Venezia has appointed Hoor Al-Qasimi as Director of the Visual Arts Department to curate the 2028 exhibition upon recommendation.",
-      "content": "The Board of La Biennale di Venezia met on November 20 and, upon the recommendation of President Pietrangelo Buttafuoco, appointed Hoor Al-Qasimi as Director of the Visual Arts Department to curate the 62nd International Art Exhibition. The exhibition is scheduled to take place from April 8 to November 26, 2028, with pre-opening dates on April 5, 6, and 7. Al-Qasimi has led the Sharjah Art Foundation since founding it in 2009 to promote contemporary art and cultural exchange. President Buttafuoco stated that Al-Qasimi brings an attentiveness to deep-rooted memory and a perspective on the present. Al-Qasimi noted that she first visited the Venice Biennale during its 50th edition in 2003. Serving as Director of the Sharjah Biennial since 2003, Al-Qasimi has curated major exhibitions including Sharjah Biennial 15, the second Lahore Biennial, and the sixth Aichi Triennale."
+      "brandFit": 90,
+      "title": "Hoor Al-Qasimi Appointed Director of Visual Arts for the 2028 Venice Biennale",
+      "excerpt": "The Board of La Biennale di Venezia has appointed Hoor Al-Qasimi to curate the 62nd International Art Exhibition in 2028, following a recommendation by President Pietrangelo Buttafuoco.",
+      "content": "The Board of La Biennale di Venezia met on 20 November and appointed Hoor Al-Qasimi as Director of the Visual Arts Department upon the recommendation of President Pietrangelo Buttafuoco. Al-Qasimi will curate the 62nd International Art Exhibition, scheduled to run from 8 April to 26 November 2028. Since 2009, she has led the Sharjah Art Foundation, which she established to foster contemporary art and cultural exchange locally and globally. President Buttafuoco praised her ability to connect diverse geographies, listen to people and places, and bridge deep-rooted memory with the complexities of the present. Expressing her gratitude, Al-Qasimi recalled her first visit to the exhibition in 2003 and stated that she looks forward to collaborating with the team and welcoming audiences to the upcoming edition. Throughout her career, Al-Qasimi has directed the Sharjah Biennial and curated major international exhibitions, including the Lahore Biennial, Aichi Triennale, and Biennale of Sydney, receiving numerous cultural honors for her contributions."
     },
     {
       "id": "47ba8fd0a15f225c4cbe",
@@ -508,24 +508,6 @@
       "title": "Burberry and Artist Ann Carrington Design Christmas Tree for London V&A Museum",
       "excerpt": "Burberry creative director Daniel Lee and sculptor Ann Carrington have created a 16-foot Christmas sculpture made from everyday objects for the grand entrance hall of London's Victoria and Albert Museum.",
       "content": "London's Victoria and Albert Museum is displaying a new Christmas tree created in collaboration with Burberry in its grand entrance hall. The project was conceived by Burberry creative director Daniel Lee in partnership with Margate-based artist Ann Carrington, who is known for intricate sculptures using found and discarded objects. Standing 16 feet tall, the sculpture features decorations transformed from everyday items, including money boxes, plates, silver trays, and biscuit tins that reference traditional festive celebrations. Daniel Lee noted that Carrington is a master of craft who finds beauty in familiar objects made by hand. V&A director Tristram Hunt expressed delight in bringing the festive installation to the South Kensington institution. Meanwhile, the exhibition titled The Burberry Trench: Crafting an Icon remains on view in the museum's Prince Consort Gallery until January 3, 2027. The display charts the heritage of the fashion house and the evolution of its signature garment from battlefield origins to contemporary iterations."
-    },
-    {
-      "id": "63251dd34364c0b8b611",
-      "category": "Construction",
-      "source": "Engineering News-Record",
-      "sourceDomain": "enr.com",
-      "publishedAt": "2026-11-18T15:00:00.000Z",
-      "url": "https://www.enr.com/articles/64333-aom-higher-education-research-utah-state-university-kem-and-carolyn-gardner-learning-and-leadership-building",
-      "image": "https://www.enr.com/ext/resources/Issues/MSSW/2026/November/BP/Utah-State-University.jpg?height=635&t=1794933050&width=1200",
-      "originalTitle": "AOM Higher Education/Research: Utah State University Kem & Carolyn Gardner Learning & Leadership Building - Engineering News-Record",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 75,
-      "technicalValue": 80,
-      "brandFit": 70,
-      "title": "Utah State University Kem and Carolyn Gardner Learning and Leadership Building Wins Award",
-      "excerpt": "A new academic facility at Utah State University featuring a hybrid steel and mass timber system has received a Mountain States Best Projects Award.",
-      "content": "Located on the Logan campus of Utah State University, the Kem and Carolyn Gardner Learning and Leadership Building consolidates five academic centers from the Jon M. Huntsman School of Business under one roof. The 44,658-square-foot, three-story academic facility was designed by MHTN Architects, with Jacobsen Construction serving as the general contractor. Inspired by nearby Logan Canyon, the design team incorporated a hybrid steel and mass timber system, making it the university's first mass timber building. Exposed glulam columns and cross-laminated timber decking created a light-filled interior. The mass timber structure also supports the university's goal of achieving carbon neutrality by 2040. Reaching the project site required navigating through two active construction sites near Highway 89, demanding close coordination among all teams. During design development, structural, mechanical, and electrical systems were integrated into cavities to conceal conduits and ductwork while preserving the visual continuity of the timber."
     }
   ]
 }
