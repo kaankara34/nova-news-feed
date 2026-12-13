@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "en",
-  "generatedAt": "2026-12-12T03:35:19.041Z",
+  "generatedAt": "2026-12-13T03:37:04.031Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -19,14 +19,14 @@
   ],
   "categoryCounts": {
     "Art & Exhibitions": 5,
-    "Exhibitions": 5,
+    "Exhibitions": 4,
     "Galleries & Museums": 5,
     "Architecture & Design": 6,
     "Construction": 1,
     "Urban Transformation": 0,
     "Kadıköy": 0,
     "Technical & Legal": 0,
-    "Fashion & Luxury": 2
+    "Fashion & Luxury": 3
   },
   "coverage": {
     "Art & Exhibitions": {
@@ -35,7 +35,7 @@
       "targetMet": true
     },
     "Exhibitions": {
-      "count": 5,
+      "count": 4,
       "target": 4,
       "targetMet": true
     },
@@ -70,13 +70,49 @@
       "targetMet": false
     },
     "Fashion & Luxury": {
-      "count": 2,
+      "count": 3,
       "target": 3,
-      "targetMet": false
+      "targetMet": true
     }
   },
   "total": 24,
   "articles": [
+    {
+      "id": "cd0a4a9b8499de17299d",
+      "category": "Galleries & Museums",
+      "source": "The National Gallery, London",
+      "sourceDomain": "nationalgallery.org.uk",
+      "publishedAt": "2026-12-13T01:04:16.000Z",
+      "url": "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/mohammed-sami-is-the-national-gallery-s-2027-artist-in-residence",
+      "image": "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/mohammed-sami-is-the-national-gallery-s-2027-artist-in-residence",
+      "originalTitle": "Mohammed Sami is the National Gallery’s 2027 Artist in Residence - The National Gallery, London",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 40,
+      "brandFit": 80,
+      "title": "Mohammed Sami Named National Gallery Artist in Residence for 2027",
+      "excerpt": "The National Gallery in London has selected painter Mohammed Sami as its Artist in Residence for 2027. He will develop new works in dialogue with the museum collection.",
+      "content": "The National Gallery in London announced Mohammed Sami as its Artist in Residence for 2027. Celebrated for his paintings depicting psychologically charged interiors and conflict-marked sites, Sami will develop his practice in dialogue with the institution's collection and archives. Having begun his residency in August 2026 within the gallery's on-site studio, the programme will culminate in a publication and presentation of new work in July 2027. A partner institution, the Lightbox Gallery & Museum in Woking, will acquire an artwork produced during the programme, marking its first acquisition as a Contemporary Art Society Museum Member. The selection panel was chaired by Daniel F. Herrmann alongside Anne Barlow, Sarah Brown, Caroline Douglas, Lisa Milroy, and Melanie Pocock. The jury praised Sami's distinctive engagement with painting and history. Born in Baghdad in 1984 and based in London, Sami is the sixth artist chosen under the gallery's modern and contemporary programme. Gallery representatives noted that Sami's complex works arrive as the institution begins expanding its historical narrative into the 20th and 21st centuries."
+    },
+    {
+      "id": "34b58fe2b43a31dffc66",
+      "category": "Galleries & Museums",
+      "source": "Victoria and Albert Museum",
+      "sourceDomain": "vam.ac.uk",
+      "publishedAt": "2026-12-12T23:50:56.000Z",
+      "url": "https://www.vam.ac.uk/event/LPpg2WzoY7/poster-for-peace-dec-2026",
+      "image": "https://assets-cdn.vam.ac.uk/2026/11/10/11/52/41/56ec8d01-e0b2-4a15-ad3a-71ded13fd1c5/poster-for-peace_640.jpg",
+      "originalTitle": "Poster for Peace - Victoria and Albert Museum",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 80,
+      "technicalValue": 40,
+      "brandFit": 75,
+      "title": "V&A East Storehouse Hosts Performance Installation Dedicated to Peace",
+      "excerpt": "Choreographer Dam Van Huynh presents a three-hour durational performance installation focused on peace at V&A East Storehouse, exploring themes of displacement and community.",
+      "content": "Choreographer Dam Van Huynh presents Poster for Peace, a three-hour durational performance installation staged at V&A East Storehouse. Bringing together contemporary dance, visual arts, and sound, the work establishes a space for reflection on peace. Drawing on the creator's personal history of displacement and research from a 2025 residency, the piece features a large-scale physical installation incorporating a real parachute. The performance investigates themes of community, dialogue, and human connection. Developed through the Van Huynh Company, the project includes contributions from sound artists Lucia H Chung and Michael Picknett alongside vocalist Elaine Mitchener. Public funding support was provided by Arts Council England through the National Lottery, with additional backing from the Robert Rauschenberg Foundation, Wan Sha Performing Arts Center, Certain Blacks, and Centre 151."
+    },
     {
       "id": "72241a2c62631db621d4",
       "category": "Art & Exhibitions",
@@ -90,10 +126,10 @@
       "contentMode": "full-source",
       "editorialScore": 85,
       "technicalValue": 50,
-      "brandFit": 85,
-      "title": "After Twenty Years of Waiting, Guggenheim Abu Dhabi Opens to the Public",
-      "excerpt": "Designed by Frank Gehry, Guggenheim Abu Dhabi has opened on Saadiyat Island. Featuring a collection amassed since 2009 with over 1,300 works, the museum welcomes its first visitors.",
-      "content": "Designed by the late architect Frank Gehry, the Guggenheim Abu Dhabi has officially opened on Saadiyat Island. Spanning approximately 900,000 square feet, the institution is the largest museum within the foundation's four-museum network. According to inaugural director Valerie Hillings, the museum's collection numbers over 1,300 works dating from the 1960s onward, with roughly 500 pieces currently on view across thematic galleries. Mohamed Khalifa Al Mubarak noted that 98 percent of the displayed works are owned by the Guggenheim Abu Dhabi, which operates under the Department of Culture and Tourism. The building's exterior features ten distinct cones modeled after traditional Gulf wind towers known as barjeels, highlighted by a central onyx cone quarried in Mexico. The opening exhibition, titled \"Al-Qurm (The Mangroves)\" and developed by Carolin Köchling alongside seven other curators, utilizes the mangrove ecosystem as an analytical framework to explore themes of migration, resilience, and belonging. Stephanie Rosenthal, director of the Guggenheim Abu Dhabi Project, stated that the collection remains deeply rooted in the region while maintaining international connections. The venue joins neighboring institutions on Saadiyat Island, establishing a major cultural presence in the Gulf."
+      "brandFit": 90,
+      "title": "Frank Gehry-Designed Guggenheim Abu Dhabi Opens on Saadiyat Island",
+      "excerpt": "After a twenty-year process, the Frank Gehry-designed Guggenheim Abu Dhabi has opened on Saadiyat Island. As the foundation's largest museum, the building houses over 1,300 works collected since the 1960s.",
+      "content": "Designed by Frank Gehry, the Guggenheim Abu Dhabi has opened to the public on Saadiyat Island. Spanning approximately 900,000 square feet with about 125,000 square feet of interior exhibition space, it is the largest museum in the foundation's four-museum network. The opening marks the final major project of architect Frank Gehry, who passed away last December. Inaugural director Valerie Hillings stated that the collection, assembled since 2009, focuses on art from the 1960s onward and numbers more than 1,300 works, with about 500 on view in thematic galleries. The inaugural exhibition, \"Al-Qurm (The Mangroves),\" was developed by Carolin Köchling and seven other curators, utilizing the mangrove as an analytical framework around themes of migration, resilience, and belonging. Architectural features include ten cones modeled on traditional Gulf wind towers, constructed from stainless steel mesh, onyx, and glass. Ninety-eight percent of the exhibited work is owned by the Guggenheim Abu Dhabi, which is owned by the Department of Culture and Tourism."
     },
     {
       "id": "7038bd80c0c511570405",
@@ -124,12 +160,12 @@
       "originalTitle": "Frank Gehry's Last Major Building: Guggenheim Abu Dhabi Opens to the Public - ArchDaily",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 80,
+      "editorialScore": 95,
+      "technicalValue": 90,
       "brandFit": 95,
       "title": "Frank Gehry-Designed Guggenheim Abu Dhabi Opens on Saadiyat Island",
-      "excerpt": "Following a twenty-year development process, Frank Gehry's final major building, Guggenheim Abu Dhabi, has opened on Saadiyat Island as the global network's largest institution.",
-      "content": "Guggenheim Abu Dhabi has opened to the public on Saadiyat Island, two decades after its initial announcement. Designed by the late architect Frank Gehry, the museum becomes the fourth and largest institution in the Guggenheim network, following New York, Venice, and Bilbao. Announced in 2006 and initiated in 2011, construction faced suspensions due to economic strains and contract changes before resuming in 2019. The museum features a skyline defined by ten sculptural cones rising up to 88 meters. Spanning 84,000 square meters, the facility includes 28 galleries of varying heights, an art and technology center, archives, a library, and children's facilities. According to Abu Dhabi's Department of Culture and Tourism, the cones function as climate devices that shade public spaces and facilitate natural ventilation. The museum holds over 1,000 works from 85 countries dating from the 1960s onward."
+      "excerpt": "Opening on Saadiyat Island after a twenty-year process, Guggenheim Abu Dhabi features ten sculptural cones and a collection exceeding 1,000 works, becoming the network's largest.",
+      "content": "Guggenheim Abu Dhabi opened to the public on Saadiyat Island twenty years after its initial announcement. Inaugurated by Crown Prince Sheikh Khaled bin Mohamed bin Zayed Al Nahyan, the museum is the fourth and largest institution in the global network, joining New York, Venice, and Bilbao. Announced in 2006, construction began in 2011, experienced suspensions due to economic strain and contract revisions, and resumed in 2019. Designed by Frank Gehry, who passed away in December 2025 at age 96, the building spans 84,000 square meters. The structure features ten sculptural cones rising up to 88 meters that double as climate devices, shading public spaces and facilitating air circulation. Encompassing 28 galleries, the museum houses a collection of more than 1,000 works from 85 countries, focusing on art from the 1960s onward with an emphasis on West Asia, North Africa, and South Asia. The inaugural exhibition program includes surveys of South Korean artist Lee Bul and coastal landscapes, alongside a dedicated retrospective tracing Gehry's design process."
     },
     {
       "id": "575c5d800192eab58be4",
@@ -160,12 +196,12 @@
       "originalTitle": "How This Sculptor Materializes the Effects of Finance and Real Estate - ARTnews.com",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 80,
-      "brandFit": 95,
-      "title": "Brianna Leatherbury Materializes the Physical Effects of Finance and Real Estate",
-      "excerpt": "Artist Brianna Leatherbury renders the intangible effects of financial markets and real estate visible through soil-reclaiming sculptures, copper-plated grave goods, and industrial humidifiers.",
-      "content": "Amsterdam-based artist Brianna Leatherbury installed phosphate-based sculptures in St. Louis during the Counterpublic Triennial to absorb lead and cleanse the soil. Titled Appreciate and created from agritech wastewater byproducts, the works in The Ville neighborhood will remain underground until the land is sold, after which the Land Reutilization Authority will reuse them to reclaim other sites. For the Insiders Grave project, Leatherbury borrowed objects that stock market investors wished to take to their graves, transforming them into copper-plated talismans displayed in cold storage environments. At the Gwangju Biennale and a former courthouse in Amsterdam, the artist used industrial humidifiers to pump artificial sweat through buildings undergoing privatization by the Dutch government. Leatherbury's works address the abstract mechanisms of capitalism on a tangible scale, highlighting the physical consequences of real estate development and financial markets."
+      "editorialScore": 85,
+      "technicalValue": 65,
+      "brandFit": 90,
+      "title": "Artist Brianna Leatherbury Materializes Finance and Real Estate Effects",
+      "excerpt": "Artist Brianna Leatherbury examines the material effects of finance and real estate markets through sculptures and installations. Exhibited in locations such as St. Louis and Amsterdam, the works question concepts of waste, value, and property.",
+      "content": "Artist Brianna Leatherbury addresses the invisible mechanisms and material effects of finance and real estate markets through her sculptures. For the \"Appreciate\" project in St. Louis as part of the Counterpublic Triennial, Leatherbury placed sculptures made from phosphate reclaimed from wastewater by an agritech company into local lots to absorb lead and cleanse the soil. These sculptures will remain underground until the land is sold and then transferred to the St. Louis Land Reutilization Authority for site reclamation. Amsterdam-based Leatherbury also created \"Insiders Grave,\" transforming objects that stock market investors would most like to take to their graves into copper-plated sculptures. In another work titled \"Liquidation,\" the artist installed an industrial-scale humidifier to pump artificial sweat used for testing sports gear into buildings being privatized by the Dutch government. Leatherbury's practices engage with financial metaphors and urban gentrification processes through a critical lens."
     },
     {
       "id": "53f8cc6100a61150174e",
@@ -178,12 +214,12 @@
       "originalTitle": "a floating ceramic-lined roof crowns JKMM’s national museum of finland extension - Designboom",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 86,
-      "technicalValue": 85,
-      "brandFit": 88,
-      "title": "National Museum of Finland Prepares to Reopen Following Major Expansion",
-      "excerpt": "The National Museum of Finland in Helsinki is scheduled to reopen on April 3, 2027, following a three-year renovation and expansion featuring a circular glass pavilion by JKMM Architects.",
-      "content": "The National Museum of Finland in Helsinki will reopen on April 3, 2027, following a three-year renovation and expansion introducing a circular glass pavilion by JKMM Architects. Seven years after winning the international design competition, the new pavilion stands beside the historic museum building. While around 90 percent of the new architecture lies beneath the historic garden, the 6,000-square-meter extension spans two subterranean levels. A key feature of the design is the saucer-shaped roof, measuring 43 meters in diameter and weighing 1,400 metric tons, supported by twelve radial steel trusses. The underside of the roof features over 5,000 handcrafted ceramic tiles arranged in intricate patterns. Following the renovation, the historic Fresco Hall will be accessible to the public free of charge. The underground galleries will debut with the exhibition 'DAWN,' exploring origins of the universe, while 35 rooms in the historic building will trace over 10,000 years of Finnish history."
+      "editorialScore": 90,
+      "technicalValue": 87,
+      "brandFit": 94,
+      "title": "National Museum of Finland in Helsinki Reopens with New Glass Pavilion",
+      "excerpt": "The National Museum of Finland in Helsinki reopens in April 2027 following a three-year renovation and the addition of a circular glass pavilion designed by JKMM Architects.",
+      "content": "The National Museum of Finland in Helsinki is set to reopen on April 3, 2027, following a three-year renovation and the addition of a circular glass pavilion designed by JKMM Architects. Seven years after winning the Atlas design competition, the Finnish studio has positioned the new pavilion alongside the historic National Museum building, which originally opened in 1916 as a prominent example of National Romantic architecture. Approximately 90 percent of the new architecture is situated beneath the historic garden, spanning nearly 6,000 square meters across two subterranean levels. A key engineering feature is the saucer-shaped roof, which measures 43 meters in diameter and weighs 1,400 metric tons. Twelve radial steel trusses cantilever from a central reinforced concrete cylinder, transferring the load to the bedrock and allowing five-meter-high, frameless curved glass walls to enclose the 600-square-meter pavilion. The underside of the roof features over 5,000 handcrafted ceramic tiles, each weighing nearly 20 kilograms, arranged in an interlocking pattern. Subterranean galleries will open with the exhibition DAWN, while the historic building's thirty-five rooms will feature an updated permanent exhibition tracing over 10,000 years of Finnish history."
     },
     {
       "id": "bbfd3bc396d9a8f40d4f",
@@ -202,6 +238,24 @@
       "title": "Frank Miller, Comic Book Artist Who Shaped Dark Superheroes, Dies at 69",
       "excerpt": "Frank Miller, the influential comic book artist, writer, and director known for his work on Batman, Daredevil, and Sin City, has died at the age of 69.",
       "content": "Frank Miller, the comic book artist, writer, screenwriter, and director known for his work on Batman, Daredevil, and Sin City, has died at the age of 69. Born in Maryland and raised in Vermont, Miller began drawing comics as a teenager before moving to New York. He contributed to Marvel on the Daredevil series from 1979 to 1986, initially on the art team and later as a writer, during which he created the assassin Elektra and the ninja clan The Hand. In the 1980s, he created The Dark Knight Returns for DC Comics, introducing an older version of Batman that inspired later film adaptations. In the early 1990s, he co-authored the scripts for RoboCop 2 and RoboCop 3, and throughout the decade, he created Sin City and 300 for Dark Horse Comics. Later in his career, his work drew controversy due to its depiction of women and Muslims in his 2011 graphic novel Holy Terror, as well as critical comments regarding Occupy Wall Street protestors. In a 2018 interview, Miller expressed regret regarding Holy Terror, describing it as extremely bloodthirsty."
+    },
+    {
+      "id": "906ebfdb4b87c5e4a133",
+      "category": "Architecture & Design",
+      "source": "Dezeen",
+      "sourceDomain": "dezeen.com",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "url": "https://www.dezeen.com/2026/12/09/dialog-the-hive-vancouver-mass-timber-exoskeleton/",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/dialog-the-hive-vancouver-mass-timber-office_dezeen_2364_sq.jpg",
+      "originalTitle": "Dialog wraps Vancouver building in mass-timber exoskeleton - Dezeen",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 88,
+      "technicalValue": 92,
+      "brandFit": 90,
+      "title": "Vancouver Building Wrapped in Mass-Timber Honeycomb Exoskeleton",
+      "excerpt": "The 10-storey office building named The Hive in Vancouver features a perimeter-braced structural system resembling a honeycomb. The structure relies on a mass-timber framework designed to withstand seismic forces.",
+      "content": "The 10-storey office building named The Hive in Vancouver, Canada, is described by its architectural studio as the tallest timber seismic-force-resisting building in North America. Situated near a light rail station, the structure was constructed using mass timber for its ability to sequester carbon. The design team created a honeycomb-shaped perimeter-braced structural system that pushes seismic loads to the exterior, freeing up the interior floor plate for office use. The project incorporates glued-laminated timber braces, cross-laminated timber shear walls, and a concrete base. Due to heavy local rainfall, exterior timber elements were encased in aluminum composite panels, while balcony soffits remained as exposed timber. Balconies feature planters and gutters that allow rainwater to flow down the bracing for filtration before reentering municipal systems. Equipped with seismic damper connections, the building is designed to self-center after an earthquake. These dampers and structural timber elements remain visible inside the open office space. The all-electric building also features a top-floor amenity space opening into a planted ceiling."
     },
     {
       "id": "2c1eb050344d20ef0ab9",
@@ -276,24 +330,6 @@
       "content": "Historian, author and broadcaster Bettany Hughes will lead an online historical journey through Istanbul in an upcoming digital talk. The event will take place on Thursday, 11 February 2027, from 19.00 to 20.00. Tickets cost eight pounds and are available for members and the general public, with general booking opening on 14 December subject to availability. As the longest-lived political entity in Europe, Istanbul has served as the capital of the Roman, Byzantine, Latin and Ottoman Empires over the last 6,000 years. Archaeologists have identified forty-two human habitation layers within the city, reflecting societies ranging from Phoenicians and Genoese to Venetians and Vikings. Hughes, a specialist in ancient and medieval history and culture, authored the bestselling book Istanbul: A Tale of Three Cities. Drawing on meticulous research, archaeological evidence, and objects featured in the museum exhibition Constantinople to Istanbul, the speaker will present a portrait of the city's history."
     },
     {
-      "id": "e6bc118e9dd6d3dadad5",
-      "category": "Architecture & Design",
-      "source": "Architectural Record",
-      "sourceDomain": "architecturalrecord.com",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "url": "https://www.architecturalrecord.com/articles/18574-the-colburn-schools-new-gehrydesigned-building-adds-a-pop-of-color-and-finely-tuned-acoustics-to-bunker-hill",
-      "image": "https://www.architecturalrecord.com/ext/resources/Issues/2026/12-December/2612-CEU-Los-Angeles-Coluburn-Campus_F.jpg?height=635&t=1796746667&width=1200",
-      "originalTitle": "The Colburn School’s New Gehry–Designed Building Adds a Pop of Color and Finely Tuned Acoustics to Bunker Hill - Architectural Record",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 91,
-      "technicalValue": 90,
-      "brandFit": 94,
-      "title": "Frank Gehry-Designed Colburn School Expansion Nears Completion in Los Angeles",
-      "excerpt": "Designed by Gehry Partners, the 105,000-square-foot Colburn Campus Expansion in Los Angeles features a distinctive pink metal facade and advanced acoustic engineering ahead of its September opening.",
-      "content": "Located in the Bunker Hill cultural precinct of Los Angeles, the Colburn Campus Expansion is slated to open in September. Designed by Gehry Partners, the 105,000-square-foot, five-story building features a pink insulated-metal-panel facade. The expansion houses the Trudl Zipper Dance Institute, including a 100-seat studio-style theater and several rehearsal spaces. The centerpiece is the 1,000-seat Terri and Jerry Kohl Hall, engineered in collaboration with Nagata Acoustics to support both acoustic and amplified performances, as well as dance and theater. To optimize sound clarity and reverberation, the design incorporates suspended white steel reflectors known as clouds, while keeping the upper attic open to expand room volume. The building is divided into two main volumes to accommodate the steeply sloping site between Olive and Hill streets, featuring a pink-clad concert hall and a glazed dance school volume. Built by McCarthy Building Companies, the construction cost totaled $337 million."
-    },
-    {
       "id": "ef0db48594290171b0ce",
       "category": "Architecture & Design",
       "source": "ArchDaily",
@@ -304,12 +340,12 @@
       "originalTitle": "What Mattered in Architecture in 2026? 8 Defining Shifts as Seen by ArchDaily - ArchDaily",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 88,
-      "technicalValue": 82,
-      "brandFit": 90,
-      "title": "Eight Defining Shifts That Shaped Architectural Discourse in 2026",
-      "excerpt": "Year-long editorial evaluations of the architectural discipline highlighted eight fundamental shifts, ranging from new construction to reuse and ecological responsibility.",
-      "content": "Architecture in 2026 was examined through an overarching editorial focus on care, prompting a reassessment across the discipline. Reviews of projects and global conversations identified eight shifts altering architectural priorities. First, the assumption that progress equals new construction was challenged as reuse, restoration, and heritage gained prominence in editorial headlines. Second, ecological responsibility extended beyond individual building performance to include climate adaptation and ecosystem regeneration. Third, conversations centered on collective life, public space, and housing rights emphasized social infrastructure. Fourth, the gap between ambition and built reality highlighted how political, financial, and regulatory conditions influence what gets built. Fifth, local knowledge and regional materials offered alternatives to standardized solutions. Sixth, the integration of automation and artificial intelligence brought the environmental cost of supporting data centers into focus. Seventh, conflicts and climate disruptions made designing for uncertainty a recurring condition requiring long-term recovery planning. Finally, architectural awards evolved to evaluate projects based on their response to existing conditions and contributions to local communities."
+      "editorialScore": 90,
+      "technicalValue": 85,
+      "brandFit": 95,
+      "title": "Eight Defining Shifts Shaping Architectural Discourse in 2026",
+      "excerpt": "Throughout 2026, architectural discourse underwent a significant reassessment, shifting priorities toward reuse, ecological responsibility, and a deeper awareness of political and economic conditions.",
+      "content": "Editorial work throughout 2026 highlighted eight fundamental shifts challenging established assumptions within the architectural discipline. Progress was increasingly measured through reuse, restoration, and the transformation of existing heritage rather than new construction. Sustainability efforts extended beyond individual building performance to embrace ecosystem regeneration and climate adaptation. Discussions surrounding land ownership, public space, and social infrastructure emphasized the importance of collective life. The gap between design ambitions and built reality brought political and economic conditions into sharper focus, demonstrating how financial and regulatory frameworks shape outcomes. Local knowledge and material behavior offered alternatives to standardized design practices, while the integration of automation prompted scrutiny of the environmental infrastructure behind data centers. Furthermore, climate disruptions and conflicts established uncertainty as a recurring condition, prompting long-term planning for resilience. Finally, architectural evaluation criteria evolved to recognize projects based on community contribution and responsiveness to existing conditions."
     },
     {
       "id": "aee070a6b65e041fe325",
@@ -340,12 +376,30 @@
       "originalTitle": "Art Basel Miami Beach 2026 - White Cube",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 75,
-      "technicalValue": 60,
-      "brandFit": 85,
+      "editorialScore": 80,
+      "technicalValue": 40,
+      "brandFit": 90,
       "title": "White Cube Presents Award-Winning Artists at Art Basel Miami Beach",
-      "excerpt": "White Cube presents works by Art Basel award winners Theaster Gates, Julie Mehretu, and Howardena Pindell at its Miami Beach Convention Center stand, alongside international museum exhibition announcements.",
-      "content": "White Cube is participating in Art Basel Miami Beach at Stand C8 in the Miami Beach Convention Center from December 2 to 6, 2026. The gallery presentation features works by 2026 Art Basel Awards medallists Theaster Gates, Julie Mehretu, and Howardena Pindell, alongside artists such as Mark Bradford, Carroll Dunham, Cai Guo-Qiang, Julie Curtiss, Gilbert and George, David Hammons, Richard Hunt, Liu Wei, Doris Salcedo, and Danh Vo. Alongside the fair presentation, the gallery highlights several ongoing and upcoming exhibitions across its global spaces, including a solo exhibition by Theaster Gates at White Cube Seoul through December 18, 2026, and a major exhibition by Doris Salcedo at White Cube New York on view until February 6, 2027. Additionally, a year-long installation of works by Isamu Noguchi remains on view at Lever House in New York until August 31, 2027. Upcoming international museum presentations include Howardena Pindell at Dia Beacon opening on January 30, 2027, and Ibrahim Mahama at Fondation Cartier running through February 28, 2027."
+      "excerpt": "White Cube returns to Art Basel Miami Beach at Stand C8 in the Miami Beach Convention Center, showcasing works by 2026 Art Basel Awards medalists alongside other prominent artists.",
+      "content": "White Cube participates in Art Basel Miami Beach from December 2 through December 6, 2026. Located at Stand C8 in the Miami Beach Convention Center, the gallery presents works by 2026 Art Basel Awards medalists Theaster Gates, Julie Mehretu, and Howardena Pindell. The presentation also includes pieces by artists such as Mark Bradford, Carroll Dunham, Cai Guo-Qiang, Julie Curtiss, Gilbert & George, David Hammons, Richard Hunt, Liu Wei, Doris Salcedo, and Danh Vo. Alongside the fair presentation, the gallery maintains an active international exhibition schedule. Theaster Gates features in his first solo exhibition in South Korea at White Cube Seoul through December 18, 2026. A major exhibition by Doris Salcedo is on view at White Cube New York until February 6, 2027. Following her presentation at the Peru Pavilion, Sara Flores opens a solo exhibition at White Cube Hong Kong on January 13, 2027. Additional museum collaborations across the global program involve venues such as Dia Beacon, Fondation Cartier, Palazzo Grassi, Kunst Museum Winterthur, and the Louisiana Museum."
+    },
+    {
+      "id": "067e9c194943c9f7170b",
+      "category": "Fashion & Luxury",
+      "source": "WWD",
+      "sourceDomain": "wwd.com",
+      "publishedAt": "2026-12-04T21:00:00.000Z",
+      "url": "https://wwd.com/business-news/business-features/british-solaro-fabric-italian-craftsmanship-1239475892/",
+      "image": "https://wwd.com/wp-content/uploads/2026/12/Mark-Dunsford-Francesco-Barberis-Canonico.jpg?w=1000&h=563&crop=1",
+      "originalTitle": "British Style Meets Italian Craftsmanship - WWD",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 82,
+      "technicalValue": 70,
+      "brandFit": 85,
+      "title": "Vitale Barberis Canonico and Harrisons Reinterpret the Classic Solaro Fabric",
+      "excerpt": "Blending British textile heritage with Italian craftsmanship, Vitale Barberis Canonico has reinterpreted Harrison’s The Original Solaro fabric in two distinct versions.",
+      "content": "British textile heritage is being reexamined through the lens of Italian craftsmanship and weaving culture. Vitale Barberis Canonico is bringing Italian sensibilities to Harrison’s The Original Solaro fabric. Francesco Barberis Canonico, creative director of the project, highlights the history of the cloth, which was originally conceived in early 20th-century Britain to protect soldiers serving in tropical climates from the sun. Over time, Solaro evolved into an icon of classic menswear, known for its unique construction and iridescent appearance created by contrasting yarn colors. Under the partnership, the fabric is produced in two versions: a fuller body that aligns with tradition and a lighter alternative offering a contemporary feel. Tailoring experts note that today, the fabric works well as a relaxed suit or a separate jacket. With a color depth that subtly shifts under the light, Solaro pairs best with understated accessories and suits both daytime outdoor settings and urban environments. This union of two textile cultures aims to preserve the fabric's distinctive character and history while enhancing modern wearability and elegance."
     },
     {
       "id": "0f9db974d996e9336157",
@@ -366,42 +420,6 @@
       "content": "Presented in partnership with BOSS at the Frank Gehry-designed New World Center, the second annual Art Basel Awards Night announced the 2026 Gold Awardees. Hosted by Grammy Award-winning producer Kasseem “Swizz Beatz” Dean and featuring a performance by musician 070 Shake, the ceremony recognized 11 Gold Awardees representing artists, organizations, and cultural practitioners across nine categories. The 2026 Gold Awardees include Farah Al Qasimi and Precious Okoyomon in the Emerging Artists category, Apichatpong Weerasethakul and Julie Mehretu in Established Artists, and Howardena Pindell as the Icon Artist. Additional recipients include Sumayya Vally as Cross-Disciplinary Creator, The Brick, Los Angeles as Museum and Institution, Siddhartha Mitter as Media and Storyteller, Teiger Foundation as Patron, Independent Curators International as Allies, and Azu Nwagbogu as Curator. Gold Awards in the artist categories provide a total of USD 250,000 annually in honorariums and philanthropic gifts. The ceremony also marked the presentation of the second BOSS Award for Outstanding Achievement to Diego Marcon, recognizing work that has made a significant impact beyond contemporary art. Honorees received handmade blown-glass trophies designed by Swiss architect Jacques Herzog."
     },
     {
-      "id": "7e34ebdc972b8ec6f34a",
-      "category": "Galleries & Museums",
-      "source": "Victoria and Albert Museum",
-      "sourceDomain": "vam.ac.uk",
-      "publishedAt": "2026-12-03T10:57:51.000Z",
-      "url": "https://www.vam.ac.uk/info/constantinople-to-istanbul-one-city-two-empires-large-print-guide",
-      "image": "https://assets-cdn.vam.ac.uk/2026/11/06/10/03/20/1eb735f7-67fc-46a2-b33c-7aa5591314be/640.jpg",
-      "originalTitle": "Constantinople to Istanbul: One City, Two Empires – exhibition large print guide - Victoria and Albert Museum",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 60,
-      "brandFit": 90,
-      "title": "From Constantinople to Istanbul: Two Empires Explored at the V&A",
-      "excerpt": "The Victoria and Albert Museum exhibition examines the rich artistic traditions, fortifications, and religious transitions of the city that served as capital to two mighty empires.",
-      "content": "Founded in 324 CE by Roman Emperor Constantine I as New Rome, the city served as the capital of the Byzantine Empire and later, following the 1453 conquest, as the Ottoman capital until 1922. Positioned at the crossroads of Europe and Asia, the metropolis witnessed religious transitions spanning from Roman paganism to Christianity and Islam. According to the Victoria and Albert Museum exhibition materials, its strategic location and trade routes attracted merchants, artists, and pilgrims. Engineering feats such as the Theodosian Walls and the Valens Aqueduct secured the metropolis, while artifacts ranging from Byzantine ivory plaques to Ottoman calligraphy illustrate the city's dual artistic traditions. Unlike Byzantine art, which prominently featured sacred figurative images in public spaces and churches, the Ottomans often expressed reverence through calligraphy and text. The exhibition includes rare items such as an ivory plaque depicting the arrival of Saint Stephen's relics in 421, along with gemstone cameos worn by elites for protection and healing. City defenses, particularly the land walls, were maintained by emperors against earthquakes and attacks, forming an enduring symbol of imperial authority and urban resilience."
-    },
-    {
-      "id": "3820dc118bf2a8e830f7",
-      "category": "Galleries & Museums",
-      "source": "post - notes on art in a global context",
-      "sourceDomain": "moma.org",
-      "publishedAt": "2026-12-02T15:53:56.000Z",
-      "url": "https://post.moma.org/what-the-album-came-to-say-rereading-yong-soon-mins-talking-herstory/",
-      "image": "https://post.moma.org/wp-content/uploads/2026/12/Fig.-2-scaled.jpg",
-      "originalTitle": "What the Album Came to Say: Rereading Yong Soon Min’s Talking Herstory - post - notes on art in a global context",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 75,
-      "technicalValue": 40,
-      "brandFit": 80,
-      "title": "Rereading Yong Soon Min’s Talking Herstory Print in MoMA Collection",
-      "excerpt": "Artist Yong Soon Min’s 1990 photolithograph and collage print Talking Herstory examines Korea’s division, family archives, and the geopolitical negotiations of the Cold War era.",
-      "content": "Born in South Korea in 1953 and relocating to California in 1960, artist and cultural organizer Yong Soon Min created the photolithograph and collage print Talking Herstory in 1990, now held in the Museum of Modern Art collection. Published by the Rutgers Center for Innovative Printmaking with master printer Eileen M. Foti, the work integrates a self-portrait profile, family photographs, and statesmen portraits from Allied wartime conferences such as Yalta and Potsdam. The statesmen in the margins represent political negotiations that shaped the postwar world and affected the artist's family history. Cartographic elements and maps of the Korean peninsula woven into the composition reflect Min's engagement with Korean history, shaped through her involvement with Young Koreans United and her mother's accounts of the Korean War. Historical records indicate that the division along the 38th parallel was proposed by Dean Rusk and Charles Bonesteel after the Potsdam Conference using a National Geographic map. Min's print juxtaposes official diplomatic history with personal archives, bridging the gap between state-level decisions and domestic remembrance."
-    },
-    {
       "id": "09ae72e9d37e9a92d111",
       "category": "Fashion & Luxury",
       "source": "WWD",
@@ -413,11 +431,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 90,
-      "technicalValue": 85,
-      "brandFit": 95,
-      "title": "Gustav Craft Presents Rome-Inspired Collection at Design Miami 2026",
-      "excerpt": "Fendi Design Prize winner Gustav Craft unveils a five-piece collection titled Via by Gustav Craft at Design Miami, drawing inspiration from Rome's historic streets.",
-      "content": "Following his win of the inaugural Fendi Design Prize, Swedish designer Gustav Craft created a five-piece collection named Via by Gustav Craft for Design Miami. The collection draws inspiration from the architectural identity of Rome, specifically the traditional sampietrino stone streets that have paved the city for over 2,000 years. Based in Milan, the 26-year-old designer developed the project utilizing his childhood travel memories in Rome and focused on details often overlooked in daily life. Comprising a rug, chair, table, mirror, and sofa, the Via series features grid-like weaving that emulates the volcanic stone streets. Craft utilized tobacco-colored leather on the seating to establish a distinct tone for the maison and the city. He collaborated closely with the Fendi Casa team for material selection and execution. Thin stainless steel framing showcases the craftsmanship, while the carpet represents the urban landscape of Rome. The collection is currently on view at Miami Design Week and is available for purchase."
+      "technicalValue": 80,
+      "brandFit": 92,
+      "title": "Designer Gustav Craft Presents Rome-Inspired Collection for Fendi at Design Miami",
+      "excerpt": "Swedish designer Gustav Craft debuts a five-piece collection at Design Miami inspired by the architectural identity and volcanic stone streets of Rome.",
+      "content": "Swedish designer Gustav Craft has introduced a five-piece collection titled Via by Gustav Craft at Design Miami, drawing inspiration from the architectural identity of Rome. The collection focuses on the worn textures of the sampietrino volcanic stone streets that have paved Rome for over 2,000 years. Comprising a rug, chair, table, mirror, and sofa, the series features grid-like weaving that emulates the paving stones. The Milan-based designer incorporated memories and architectural details observed during childhood travels to Rome into the pieces. Tobacco-colored leather was selected in collaboration with the brand to highlight traditional leather craftsmanship, while thin stainless steel frames provide structural support. The gradual color dissipation found on worn city stones is represented in the carpet design. The collection is currently exhibited during Miami Design Week."
     },
     {
       "id": "ccc28c2d99bf3e441a5c",
@@ -490,24 +508,6 @@
       "title": "Dubai Advances Major Structural Work in $35B Al Maktoum Airport Expansion",
       "excerpt": "Dubai has announced nearly $15.4 billion in new construction contracts for the $35-billion Al Maktoum International Airport expansion, bringing total awarded work to about $21.8 billion.",
       "content": "The latest contracts announced by Dubai Aviation Engineering Projects cover West Terminal and Concourse 1 substructures, Concourses 2 and 3 superstructures, Concourse 4 underground works, and two electrical substations. According to industry reports, participating contractors include Binladin Contracting Group and an Innovo-China Harbour joint venture. For Concourses 2 and 3, workers have placed more than 1.15 million cubic yards of concrete and installed approximately 249,400 tons of reinforcing steel across packages employing about 14,000 personnel. The initial airport phase is designed to accommodate about 150 million passengers annually. An automated people mover spanning roughly 31 miles is scheduled for completion in December 2031, ahead of the targeted 2032 opening. Airport executives noted that the new terminal will undergo at least a year of operational testing covering baggage handling and passenger processing before welcoming travelers. The infrastructure milestone integrates underground baggage corridors, metro interfaces, and transit systems with the expanding airfield foundations."
-    },
-    {
-      "id": "64a03870fd054e1d6452",
-      "category": "Exhibitions",
-      "source": "Art Basel",
-      "sourceDomain": "artbasel.com",
-      "publishedAt": "2026-11-27T12:34:39.000Z",
-      "url": "https://www.artbasel.com/stories/koo-jeong-a-sculpture-berlin-seoul-memory-matter",
-      "image": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_500/https://d2u3kfwd92fzu7.cloudfront.net/asset/news/Koo_Jeong_A_THMB-1.png",
-      "originalTitle": "Koo Jeong A and the smell of elsewhere - Art Basel",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 60,
-      "brandFit": 90,
-      "title": "Koo Jeong A Returns to Aspen Art Museum With Works Combining Scent and Space",
-      "excerpt": "Artist Koo Jeong A, who has worked with scent, sculpture, and installations since the 1990s, is bringing a reimagined version of the 2007 sculpture [SNOWMASS] to the Aspen Art Museum.",
-      "content": "Working across drawing, sculpture, film, and scent since the early 1990s, Koo Jeong A has maintained an international exhibition schedule including presentations at the Venice Biennale and the KW Institute for Contemporary Art. At the KW exhibition, the artist collaborated with a high-end perfumer for [GALACTIC STENCH], a work referencing the brown coal scent of former East Berlin, treating scent as a malleable material carrying collective memory. Maintaining modest studios in London and near Lake Greifensee, and framing their itinerant practice under the term 'OUSSS', the artist is preparing for an upcoming presentation in Aspen. Having been an artist in residence at the Aspen Art Museum in 2007, Koo is remaking the sculpture [SNOWMASS], colloquially known as 'The Snowman', in a more horizontal format. The new iteration will use marble sourced from the quarry in Marble, Colorado, which is owned by an Italian company from Carrara and has cut deeper into the mountain over time. Titled 'VACUUMOUSSS', the exhibition is scheduled to run at the Aspen Art Museum from December 11, 2026, to April 4, 2027."
     }
   ]
 }
