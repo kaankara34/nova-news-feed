@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "tr",
-  "generatedAt": "2026-12-13T03:37:04.030Z",
+  "generatedAt": "2026-12-14T03:39:06.473Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -78,6 +78,24 @@
   "total": 24,
   "articles": [
     {
+      "id": "941dbc79439cef82c924",
+      "category": "Galleries & Museums",
+      "source": "The National Gallery, London",
+      "sourceDomain": "nationalgallery.org.uk",
+      "publishedAt": "2026-12-13T22:18:25.000Z",
+      "url": "https://www.nationalgallery.org.uk/paintings/camillo-procaccini-descent-into-limbo",
+      "image": "https://www.nationalgallery.org.uk/paintings/camillo-procaccini-descent-into-limbo",
+      "originalTitle": "Camillo Procaccini | Descent into Limbo | NG6714 - The National Gallery, London",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 82,
+      "technicalValue": 60,
+      "brandFit": 85,
+      "title": "Camillo Procaccini'nin Kayıp Eseri Ulusal Galeri Koleksiyonuna Katıldı",
+      "excerpt": "Camillo Procaccini'nin 1598-1599 yıllarında yaptığı ve uzun süre kayıp olan Araf'a İniş adlı tablosu, Kültür Hediyeleri Programı aracılığıyla Londra'daki Ulusal Galeri koleksiyonuna dahil edildi.",
+      "content": "İtalyan ressam Camillo Procaccini'nin 1598 ile 1599 yılları arasında ahşap panel üzerine yağlıboya olarak yaptığı Araf'a İniş isimli lunet biçimindeki eser, Kültür Hediyeleri Programı çerçevesinde Londra Ulusal Galeri koleksiyonuna katıldı. 55.2 çarpı 111.6 santimetre ölçülerindeki tablo, 2017 yılında İtalyan sanat piyasasında yeniden ortaya çıkmasının ardından Pavia'daki Certosa charterhouse manastırındaki özgün yerine atfedildi. Napolyon dönemindeki manastır mülklerine el konulmasından önce Yeni Sakristi'deki kapının üzerindeki lambri panellerde yer aldığı bilinen eser, İsa'nın çarmıha gerilmesinden sonra dirilişinden önce ölüler diyarından ataları kurtarışını tasvir ediyor. Kompozisyon, Milano Başpiskoposu Carlo Borromeo'nun savunduğu titiz maneviyat anlayışını ve karşı reformasyon ideallerini yansıtıyor. Eser, Correggio'nun Bahçede Istırap tablosuyla kurduğu diyalogla dikkat çekiyor. Halihazırda Galeri'nin 6 numaralı odasında sergilenen tablonun çerçevesi, Pavia'daki manastırda bulunan özgün ahşap oymanın desenleri ve tonları esas alınarak yeniden üretildi."
+    },
+    {
       "id": "cd0a4a9b8499de17299d",
       "category": "Galleries & Museums",
       "source": "The National Gallery, London",
@@ -89,11 +107,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 40,
-      "brandFit": 80,
-      "title": "Mohammed Sami, National Gallery'nin 2027 Yılı Sanatçısı Seçildi",
-      "excerpt": "Londra'daki National Gallery, 2027 yılı Artist in Residence programı için ressam Mohammed Sami'yi seçti. Sanatçı, müzenin koleksiyonuyla diyalog halinde yeni eserler üretecek.",
-      "content": "Londra'daki National Gallery, 2027 yılı Artist in Residency programı kapsamında Mohammed Sami'yi konuk sanatçı olarak duyurdu. Çatışma izlerini ve psikolojik ağırlıklı iç mekanları işleyen resimleriyle tanınan sanatçı, müzenin koleksiyonu ve arşivleriyle diyalog kurarak çalışmalarını yürütecek. Ağustos 2026'da kurumun stüdyosunda çalışmaya başlayan Sami'nin bu süreci, Temmuz 2027'de bir yayın ve sergiyle taçlandırılacak. Program ortağı Woking'deki Lightbox Gallery & Museum, bu süreçte üretilen bir eseri koleksiyonuna katacak. Çağdaş Sanat Topluluğu iş birliğiyle ve Suling Mead'in desteğiyle yürütülen ödülün seçici kurulunda Daniel F. Herrmann, Anne Barlow, Sarah Brown, Caroline Douglas, Lisa Milroy ve Melanie Pocock yer aldı. Kurul, sanatçının tarih ve resim sanatıyla kurduğu özgün bağı vurguladı. 1984 Bağdat doğumlu olan ve Londra'da yaşayan Sami, müzenin modern ve çağdaş programı kapsamında bu unvanı alan altıncı sanatçı konumunda bulunuyor. National Gallery, 19. yüzyıldan günümüze uzanan tarihi gelenek ile sanatçıların etkileşimini inceleyen projelerini sürdürürken, sanatçının bu süreçteki katkılarının kurum koleksiyonunun 20. ve 21. yüzyıllara uzanan hikayesini genişletmesi hedefleniyor."
+      "technicalValue": 65,
+      "brandFit": 88,
+      "title": "National Gallery, 2027 Yılı Rezidans Sanatçısını Açıkladı",
+      "excerpt": "Londra'daki National Gallery, psikolojik açıdan yoğun iç mekan ve peyzaj resimleriyle tanınan Mohammed Sami'yi 2027 yılı Rezidans Sanatçısı olarak duyurdu.",
+      "content": "Londra'daki National Gallery, 2027 yılı için Rezidans Sanatçısı olarak Mohammed Sami'yi seçtiğini açıkladı. Çatışma izleri taşıyan ancak şiddet sahnelerini doğrudan tasvir etmeyen resimleriyle bilinen sanatçı, Ağustos 2026'da başlayan program kapsamında müzenin bünyesindeki stüdyoda çalışmalarını sürdürüyor. Sami, koleksiyon ve arşivlere erişim sağlayarak galeri koleksiyonuyla diyalog içinde yeni eserler üretiyor. Program, temmuz 2027'de bir yayın ve sergiyle sonuçlanacak. Ayrıca programın ortak kuruluşu olan Woking'deki Lightbox Gallery & Museum, Contemporary Art Society Museum Üyesi sıfatıyla bu süreçte üretilen bir eseri koleksiyonuna dâhil edecek. Seçici kurulda Tate St Ives Direktörü Anne Barlow, The Lightbox Direktörü Sarah Brown, Contemporary Art Society Direktörü Caroline Douglas, sanatçı Lisa Milroy ve Ikon Gallery Sanat Direktörü Melanie Pocock yer alırken, heyetin başkanlığını Daniel F. Herrmann üstlendi. Suling Mead tarafından desteklenen rezidans, galeri bünyesinde daha önce yer alan Rosalind Nashashibi, Ali Cherri, Céline Condorelli, Katrina Palmer ve Ming Wong'un ardından altıncı sanatçı programı olarak hayata geçiriliyor."
     },
     {
       "id": "34b58fe2b43a31dffc66",
@@ -124,12 +142,30 @@
       "originalTitle": "Finally Open After 20 Years, the Guggenheim Abu Dhabi Leaves Art to Visitors ‘On Their Own Terms’ - ARTnews.com",
       "originalLanguage": "en",
       "contentMode": "full-source",
+      "editorialScore": 90,
+      "technicalValue": 75,
+      "brandFit": 95,
+      "title": "Frank Gehry Tasarımlı Guggenheim Abu Dhabi Saadiyat Adası'nda Kapılarını Açtı",
+      "excerpt": "Yirmi yıllık bir hazırlık sürecinin ardından Frank Gehry imzalı Guggenheim Abu Dhabi, Saadiyat Adası'nda ziyaretçi kabul etmeye başladı. Yaklaşık 900 bin metrekarelik alana kurulan müze, ağdan ve onikten oluşan koni biçimli mimari unsurlarıyla dikkat çekiyor.",
+      "content": "Mimar Frank Gehry'nin son büyük projesi olan Guggenheim Abu Dhabi, Saadiyat Adası'nda ziyarete açıldı. Yaklaşık 290 feet yükseklikte konumlanan müze binası, Körfez bölgesi evlerini soğutmakta kullanılan geleneksel rüzgar kuleleri olan barjeellerden ilin alan on adet koniden oluşuyor. Yapının merkezinde yer alan Meksika'dan getirilen onik koni ise binanın en dikkat çekici mimari unsurları arasında bulunuyor. Guggenheim Vakfı'nın dört müze ağındaki en büyük yapı olma özelliğini taşıyan müze, yaklaşık 900 bin metrekarelik toplam alanın 125 bin kilometrekarelik iç sergi alanına ev sahipliği yapıyor. Müze direktörü Valerie Hillings, 2009 yılından bu yana oluşturulan koleksiyonun 1960'lardan günümüze uzanan 1.300'den fazla eser barındırdığını ve bunların yaklaşık 500'ünün tematik galerilerde sergilendiğini belirtti. Kültür ve Turizm Departmanına ait olan koleksiyonun yüzde 98'i doğrudan müzenin mülkiyetinde yer alıyor. Açılış sergisi olan ve Carolin Köchling ile yedi küratör tarafından geliştirilen \"Al-Qurm (The Mangroves)\", ekoloji ve göç temalarını merkezine alıyor. Sergide Daniel Boyd ve Cecilia Vicuña gibi uluslararası sanatçıların eserleri ziyaretçilerle buluşuyor."
+    },
+    {
+      "id": "0b881b019fd32bc2156a",
+      "category": "Architecture & Design",
+      "source": "Designboom",
+      "sourceDomain": "designboom.com",
+      "publishedAt": "2026-12-11T19:10:56.000Z",
+      "url": "https://www.designboom.com/architecture/sprayed-cork-envelope-catalan-brick-vaults-rural-residence-spain-casa-vereda-laura-ortin-arquitectura/",
+      "image": "https://www.designboom.com/twitterimages/uploads/2026/12/laura-ortin-arquitectura-murcia-spain-casa-vereda-catalan-brick-vaults-cork-aluminum-designboom-1200-1.jpg",
+      "originalTitle": "sprayed cork envelope and catalan brick vaults shape rural residence in spain - Designboom",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 50,
-      "brandFit": 90,
-      "title": "Frank Gehry Tasarımlı Guggenheim Abu Dhabi Saadiyat Adası'nda Ziyarete Açıldı",
-      "excerpt": "Yirmi yıllık sürecin ardından Frank Gehry tasarımı Guggenheim Abu Dhabi, Saadiyat Adası'nda kapılarını açtı. Vakfın en büyük müzesi olan yapı, 1960'lardan bu yana toplanan 1.300'den fazla esere ev sahipliği yapıyor.",
-      "content": "Frank Gehry tarafından tasarlanan Guggenheim Abu Dhabi, Saadiyat Adası'nda halkın ziyaretine açıldı. Yaklaşık 900.000 metrekare alan üzerine kurulan müze, yaklaşık 125.000 metrekarelik iç sergi alanıyla Guggenheim ağındaki dört müzenin en büyüğü konumunda bulunuyor. Müzenin açılışı, geçen aralık ayında hayatını kaybeden mimar Frank Gehry'nin son büyük projesi olma özelliğini taşıyor. Müze direktörü Valerie Hillings, 2009'dan bu yana oluşturulan koleksiyonun 1960'lardan sonrasına odaklandığını ve 1.300'den fazla eser barındırdığını belirtti. Bu eserlerin yaklaşık 500'ü tematik galerilerde sergileniyor. Açılış sergisi \"Al-Qurm (The Mangroves)\", Carolin Köchling ve yedi küratör tarafından hazırlandı. Serginin ve müzenin temel çerçevesini oluşturan mangrov bitkisi, göç, dayanıklılık ve aidiyet kavramları etrafında şekilleniyor. Yapının mimari detayları arasında yer alan ve Körfez'deki geleneksel rüzgar kulelerinden esinlenen on adet koni, çelik ağ, oniks ve camdan oluşuyor. Koleksiyonun yüzde 98'i Abu Dhabi Kültür ve Turizm Departmanı'na ait olan Guggenheim Abu Dhabi tarafından sahipleniliyor."
+      "technicalValue": 88,
+      "brandFit": 84,
+      "title": "İspanya'nın Murcia Bölgesinde Geleneksel Yöntemlerle Tasarlanan Kırsal Konut",
+      "excerpt": "L'AURA ORTÍN Arquitectura tarafından İspanya'nın Murcia bölgesinde tasarlanan Casa Vereda, geleneksel tuğla tonozları ve püskürtme mantar kaplamasıyla kırsal dokuya uyum sağlıyor.",
+      "content": "İspanya'nın Murcia bölgesindeki tarımsal peyzaj içinde yer alan Casa Vereda, yerel mimari tipolojilerden ve geleneksel yapım yöntemlerinden esinlenerek tasarlandı. L'AURA ORTİN Arquitectura imzası taşıyan konut, güneş yönelimi, çapraz havalandırma ve termal kütle gibi pasif iklimlendirme stratejilerinden yararlanıyor. Yapının tavanlarında, işlevsel gereksinimlere göre yükseklikleri ayarlanan geleneksel Katalan tuğla tonozları kullanıldı. Yatak odalarındaki alçak tonozlar daha verimli iklimlendirme sağlarken, ortak yaşam alanlarındaki yüksek tavanlar gün ışığından yararlanmayı kolaylaştırıyor. Binanın dış cephesi ve kavisli çatısı, ısı yalıtımını artırmak amacıyla kalibre edilmiş tane boyutuna sahip püskürtme mantarla kaplandı. İç mekandaki terrazzo zeminler kış aylarında güneş ısısını depolarken yaz aylarında serin kalıyor. Projede ayrıca el yapımı terakota detaylar ve çam ağacından üretilen doğramalar tercih edildi."
     },
     {
       "id": "7038bd80c0c511570405",
@@ -160,12 +196,12 @@
       "originalTitle": "Frank Gehry's Last Major Building: Guggenheim Abu Dhabi Opens to the Public - ArchDaily",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 95,
-      "technicalValue": 90,
+      "editorialScore": 90,
+      "technicalValue": 85,
       "brandFit": 95,
-      "title": "Frank Gehry'nin Tasarladığı Guggenheim Abu Dhabi Saadiyat Adası'nda Açıldı",
-      "excerpt": "Yirmi yıllık bir sürecin ardından Saadiyat Adası'nda kapılarını açan Guggenheim Abu Dhabi, on heykelsi konisi ve 1.000'den fazla eserlik koleksiyonuyla küresel ağın en büyük üyesi oldu.",
-      "content": "Guggenheim Abu Dhabi, ilk duyuruluşundan yirmi yıl sonra Saadiyat Island'da ziyaretçgilerini ağırlamaya başladı. Abu Dhabi Veliaht Prensi Şeyh Halid bin Muhammed bin Zayid El Nahyan tarafından açılışı yapılan müze, New York, Venedik ve Bilbao'daki kurumların ardından küresel ağın dördüncü ve en büyük üyesi konumundadır. 2006'da duyurulan projenin inşasına 2011'de başlanmış, ekonomik sıkıntılar ve sözleşme değişiklikleri nedeniyle askıya alınan çalışmalar 2019'da yeniden başlamıştır. Aralık 2025'te 96 yaşında hayatını kaybeden Frank Gehry'nin son büyük binası olan yapının inşası toplam 84.000 metrekarelik bir alanda gerçekleştirilmiştir. Müzenin mimarisinde yer alan on adet heykelsi koni, 88 metreye varan yükseklikleriyle tavan boşluğunun üzerinde düzensiz bir siluet oluştururken, kamusal alanları gölgelendiren ve hava akışı sağlayan iklimlendirme araçları olarak da işlev görmektedir. Abu Dhabi hükümetinin finansman sağladığı projede, 1960'lardan bu yana üretilen 85 ülkeden 1.000'i aşkın eser yer almaktadır. Açılış programında Lee Bul ve al-qurm sergilerinin yanı sıra Frank Gehry'nin tasarım sürecini inceleyen odak bir galeri de yer almaktadır."
+      "title": "Frank Gehry'nin Son Büyük Yapısı Guggenheim Abu Dhabi Ziyarete Açıldı",
+      "excerpt": "Yirmi yıllık sürecin ardından Saadiyat Adası'nda kapılarını açan Guggenheim Abu Dhabi, mimar Frank Gehry'nin son büyük yapısı olma özelliğini taşıyor. Müze, 84 bin metrekarelik alanda yer alıyor.",
+      "content": "Guggenheim Abu Dhabi, yirmi yıllık bir hazırlık sürecinin ardından 11 Aralık 2026 tarihinde Saadiyat Adası'nda kapılarını ziyaretçilere açtı. Merhum mimar Frank Gehry imzasını taşıyan yapı, New York, Venedik ve Bilbao'nun ardından ağın dördüncü ve en büyük kurumu konumunda yer alıyor. Müzenin açılışı, bu hafta başında Abu Dhabi Veliaht Prensi Şeyh Halid bin Muhammed bin Zayid Al Nahyan tarafından gerçekleştirildi. 2006 yılında duyurulan ve 2011'de başlayan inşaat süreci, ekonomik sıkıntılar ve sözleşme değişiklikleri nedeniyle sekteye uğramış, 2019 yılında yeniden başlamıştı. Aralık 2025'te 96 yaşında hayatını kaybeden Gehry'nin son büyük projesi olan bina, 84 bin metrekarelik toplam alanda yükseliyor. Yapı, merkezi bir atriyumu çevreleyen ve 88 metreye varan yüksekliğe sahip on adet heykelsi koniden oluşuyor. Bu koniler aynı zamanda iklimlendirme işlevi görerek kamusal alanları gölgelendiriyor ve hava sirkülasyonu sağlıyor. Müzenin iç mekânında 28 galeri, sanat ve teknoloji merkezi, çocuk alanları, arşivler, kütüphane ve koruma laboratuvarı bulunuyor. Açılış programı kapsamında Haziran 2027'ye kadar sürecek sergiler yer alırken, kurumun koleksiyonunda 1960'lardan bu yana toplanan binden fazla eser barınıyor."
     },
     {
       "id": "575c5d800192eab58be4",
@@ -197,11 +233,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 65,
+      "technicalValue": 80,
       "brandFit": 90,
-      "title": "Sanatçı Brianna Leatherbury Finans ve Gayrimenkul Etikalarını Heykelleştiriyor",
-      "excerpt": "Sanatçı Brianna Leatherbury, finans ve gayrimenkul piyasalarının maddi etkilerini heykeller ve yerleştirmeler aracılığıyla inceliyor. St. Louis ve Amsterdam gibi farklı lokasyonlarda sergilenen eserler, atık, değer ve mülkiyet kavramlarını sorguluyor.",
-      "content": "Sanatçı Brianna Leatherbury, finans ve gayrimenkul piyasalarının görünmeyen mekanizmalarını ve maddi etkilerini heykelleriyle ele alıyor. Counterpublic Triennial kapsamında St. Louis'de gerçekleştirilen \"Appreciate\" projesinde Leatherbury, bir agritech şirketi tarafından atık sulardan geri kazanılan fosfatla üretilen ve kurşunu emerek toprağı temizleyen heykellerini yerel arazilere yerleştirdi. Bu heykeller, arazi satılana kadar toprak altında kalacak ve ardından diğer alanların ıslahında kullanılmak üzere St. Louis Land Reutilization Authority'ye devredilecek. Amsterdam'da yaşayan sanatçı, \"Insiders Grave\" projesinde borsa yatırımcılarının mezarlarında yanlarında götürmek istedikleri nesneleri bakır kaplı heykellere dönüştürdü. Ayrıca \"Liquidation\" adlı yerleştirmede, Hollanda hükümeti tarafından özelleştirilen binalara spor ekipmanlarını test etmek için kullanılan yapay teri pompalayan endüstriyel ölçekte bir nemlendirici yerleştirdi. Leatherbury'nin çalışmaları, finansal metaforları ve kentsel dönüşüm süreçlerini eleştirel bir yaklaşımla ele alıyor."
+      "title": "Sanatçı Brianna Leatherbury Eserlerinde Finans ve Gayrimenkulün Etkilerini İşliyor",
+      "excerpt": "Amsterdam merkezli sanatçı Brianna Leatherbury, finansal piyasaların ve gayrimenkul sektörünün maddi etkilerini heykelleri aracılığıyla ele alıyor. Sanatçının St. Louis'de toprak kirliliğini temizlemek amacıyla toprağa gömdüğü heykeller, atık ve değer kavramlarını yeniden sorgulatıyor.",
+      "content": "Amsterdam'da yaşayan sanatçı Brianna Leatherbury, finans piyasalarının ve gayrimenkul sektörünün soyut görünen etkilerini somut heykellere dönüştürüyor. Counterpublic Triennial kapsamında St. Louis'de \"Appreciate\" başlıklı çalışmasını hayata geçiren sanatçı, agritech şirketleri tarafından atık sulardan geri kazanılan fosfatlardan üretilen heykelleri kentin ihmal edilmiş mahallelerine ve nehir kenarlarına yerleştirdi. Kurşun emerek toprağı temizleyen bu eserler, arsa değerleri ve soylulaştırma dinamiklerine dikkat çekiyor. Eserlerin, araziler satılana kadar toprak altında kalacağı ve ardından St. Louis Arazi Değerlendirme Kurumu tarafından başka alanların ıslahında yeniden kullanılacağı bildirildi. Leatherbury, \"Insiders Grave\" projesinde ise borsa yatırımcılarının mezarlarına götürmek istedikleri kişisel objeleri bakır kaplı heykellere dönüştürdü. Sanatçı, Gwangju Bienali ve Amsterdam'daki eski bir adliye binasındaki sergilerinde de soğutma sistemleri ve yapay ter pompaları gibi endüstriyel unsurlar kullanarak mülkiyet, piyasa değerleri ve özelleştirme süreçleri etrafındaki temaları irdeledi."
     },
     {
       "id": "53f8cc6100a61150174e",
@@ -232,12 +268,30 @@
       "originalTitle": "Frank Miller, comic book artist who gave superheroes a dark edge, 1957–2026 - ArtReview",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 80,
+      "editorialScore": 85,
       "technicalValue": 40,
       "brandFit": 75,
-      "title": "Karanlık Çizgi Roman Karakterleriyle Tanınan Frank Miller Yaşamını Yitirdi",
-      "excerpt": "Batman, Daredevil ve Sin City gibi yapımlarla tanınan çizgi roman sanatçısı, yazar ve yönetmen Frank Miller 69 yaşında hayatını kaybetti.",
-      "content": "Batman, Daredevil ve Sin City gibi yapımlardaki çalışmalarıyla tanınan çizgi roman sanatçısı, yazar, senarist ve yönetmen Frank Miller 69 yaşında hayatını kaybetti. Maryland'de doğup Vermont'ta büyüyen Miller, çizgi roman çizmeye genç bir yaşta başladı. New York'a taşındıktan sonra Marvel bünyesinde çalışmaya başlayan sanatçı, 1979 ile 1986 yılları arasında Daredevil serisinde önce çizim ekibinde yer aldı, ardından yazar olarak görev yaptı. Bu süreçte Elektra karakterini ve The Hand adlı ninja klanını yarattı. 1980'lerde DC Comics için hazırladığı dört sayılık The Dark Knight Returns serisi, Batman'in daha yaşlı ve sert bir versiyonunu sunarak sinema uyarlamalarına ilham kaynağı oldu. 1990'lı yıllarda RoboCop 2 ve RoboCop 3 filmlerinin senaryolarını ortaklaşa kaleme alan sanatçı, Sin City ve 300 serilerini Dark Horse Comics için yarattı. Kariyerinin ilerleyen dönemlerinde, 2011 yılında yayımlanan Holy Terror adlı grafik romanı ve Occupy Wall Street eylemcilerine yönelik eleştirileri tartışmalara yol açtı. Sanatçı 2018 yılında yaptığı bir açıklamada Holy Terror için pişmanlık duyduğunu ifade etmişti."
+      "title": "Karanlık Çizgi Roman Tarzıyla Tanınan Frank Miller 69 Yaşında Hayatını Kaybetti",
+      "excerpt": "Batman, Daredevil ve Sin City gibi yapımlardaki karanlık tonuyla tanınan çizgi roman sanatçısı, yazar ve yönetmen Frank Miller 69 yaşında vefat etti.",
+      "content": "Batman, Daredevil ve Sin City gibi yapımlardaki karanlık tonuyla tanınan çizgi roman sanatçısı, yazar ve yönetmen Frank Miller 69 yaşında hayatını kaybetti. Maryland'de doğup Vermont'ta büyüyen Miller, genç yaşta çizgi roman çizmeye başladı ve New York'a taşındıktan sonra Marvel bünyesinde Daredevil serisinde çalıştı. 1979 ile 1986 yılları arasında seride hem çizer hem de yazar olarak görev yapan sanatçı; suikastçı karakter Elektra'yı ve The Hand adlı ninja klanını yarattı. 1980'lerde DC Comics için hazırladığı dört sayılık The Dark Knight Returns serisi, Batman'in daha yaşlı ve sert bir versiyonunu tanıttı. 1990'larda sinema sektörüne adım atarak RoboCop 2 ve RoboCop 3 filmlerinin senaryolarına katkıda bulunan sanatçı, aynı dönemde Dark Horse Comics için Sin City ve 300 çizgi roman serilerini yarattı. Kariyerinin ilerleyen dönemlerinde kadın tasvirleri ve Holy Terror adlı grafik romanı nedeniyle eleştirilere hedef olan Miller, 2018 yılında The Guardian'a verdiği söyleşide bu eseriyle ilgili pişmanlığını dile getirmişti."
+    },
+    {
+      "id": "87ee350e6af459576863",
+      "category": "Art & Exhibitions",
+      "source": "ArtReview",
+      "sourceDomain": "artreview.com",
+      "publishedAt": "2026-12-09T21:31:56.000Z",
+      "url": "https://artreview.com/gili-tal-light-and-airy-kunsthalle-basel-review-lydia-eliza-trail/",
+      "image": "https://backend.artreview.com/wp-content/uploads/2026/12/F.Gili-Tal_KunsthalleBasel_2026_05-copy.jpg",
+      "originalTitle": "Gili Tal: How to Find Beauty in a Corner Shop Fridge - ArtReview",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 75,
+      "technicalValue": 50,
+      "brandFit": 80,
+      "title": "Gili Tal'in Light and Airy Sergisi Kent Yaşamını ve Tüketim Kültürünü İnceleyor",
+      "excerpt": "Londra merkezli sanatçı Gili Tal, Kunsthalle Basel'de gerçekleşen sergisinde bakkal dolapları ve kentsel dönüşüm temaları üzerinden kent yaşamını ele alıyor.",
+      "content": "Londra merkezli sanatçı Gili Tal, Kunsthalle Basel'de açılan Light and Airy adlı sergisinde, kentsel dönüşüm ve tüketim kültürünün görsel yapılarını ele alıyor. Sanatçının şimdiye kadarki en kapsamlı sergisi, bakkal ve marketlerde sıklıkla görülen cam kapaklı ticari dolapları merkeze alıyor. Sergide yer alan 17 eser arasında, bakkal dolaplarını farklı yüzeyler üzerinde gösteren sekiz mürekkep püskürtmeli baskı ve market broşürlerinden esinlenen dokuz kurşun kalem çizimi bulunuyor. Boş bırakılan veya ticari nesne görselleriyle kaplanan dolap baskıları, ticari teşhir mantığını tersine çeviriyor. Sergi kapsamında yer alan daha küçük ölçekli çizimler ise banliyöleşme ve yeni konut projeleri temalarını işliyor. Tal'in eserleri kapitalist yapıların bir eleştirisi olarak okunabileceği gibi, kentsel dönüşümün estetiğini ve kentin sürekli değişimini kutlayan bir nitelik de taşıyor."
     },
     {
       "id": "906ebfdb4b87c5e4a133",
@@ -256,24 +310,6 @@
       "title": "Vancouver'de Petek Desenli Ahşap Ofis Binası Tamamlandı",
       "excerpt": "Kanada'nın Vancouver şehrinde inşa edilen 10 katlı The Hive adlı ofis binası, dış cephesindeki petek görünümlü ahşap iskelet sistemiyle dikkat çekiyor. Yapı, deprem direnci sağlayan ahşap strüktürüyle öne çıkıyor.",
       "content": "Kanada'nın Vancouver şehrinde konumlanan 10 katlı The Hive ofis binası, mimarlık stüdyosu tarafından Kuzey Amerika'nın en yüksek ahşap sismik dirençli binası olarak tanımlanıyor. Hafif raylı sistem istasyonunun yanında yer alan yapı, karbon tutma özelliği nedeniyle tercih edilen kütlesel ahşap malzemelerle inşa edildi. Mimarlık ekibi, sismik yükleri binanın çevre duvarlarına taşıyarak iç mekandaki kat planını ofis kullanımı için serbest bırakan petek formunda bir dış iskelet tasarladı. Projede lamine edilmiş ahşap kirişler, çapraz lamine ahşap paneller ve beton bir temel kullanıldı. Bölgedeki yoğun yağışlar nedeniyle dış kısımdaki ahşap elemanlar alüminyum kompozit panellerle kaplanırken, balkonların alt kısımları ahşap olarak bırakıldı. Balkonlara yerleştirilen bitkilendirme alanları ve oluklar, yağmur suyunu süzerek yeniden belediye sistemine aktarıyor. Sismik sönümleyici bağlantılar sayesinde yapının deprem sonrasında kendini merkezleyebildiği belirtiliyor. İç mekanlarda ise bu damperler ve yapısal ahşap unsurlar açık ofis alanında sergileniyor. Tüm elektrikli sistemlerle çalışan yapının en üst katındaki ortak alan, bitkilendirilmiş bir tavanla tamamlanıyor."
-    },
-    {
-      "id": "2c1eb050344d20ef0ab9",
-      "category": "Art & Exhibitions",
-      "source": "The Art Newspaper",
-      "sourceDomain": "theartnewspaper.com",
-      "publishedAt": "2026-12-09T11:55:23.761Z",
-      "url": "https://www.theartnewspaper.com/2026/12/09/mark-leckey-to-represent-britain-at-2028-venice-biennale",
-      "image": "https://cdn.sanity.io/images/cxgd3urn/production/aa293aff647245ce0b01613af24c19a1f06273d3-4800x3200.jpg?rect=0,160,4800,2880&w=1200&h=720&q=85&fit=crop&auto=format",
-      "originalTitle": "Mark Leckey to represent Britain at the 2028 Venice Biennale - The Art Newspaper",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 40,
-      "brandFit": 85,
-      "title": "Mark Leckey 2028 Venedik Bienali'nde Birleşik Krallık'ı Temsil Edecek",
-      "excerpt": "Turner Ödüllü İngiliz sanatçı Mark Leckey, 2028 yılında düzenlenecek 62. Venedik Bienali'nde Birleşik Krallık pavyonunda eserlerini sergileyecek. Açıklama British Council tarafından Londra'da yapıldı.",
-      "content": "Video ve enstalasyon çalışmalarıyla tanınan 62 yaşındaki İngiliz sanatçı Mark Leckey, 2028 yılında gerçekleştirilecek 62. Venedik Bienali'nde Birleşik Krallık'ı temsil edecek. Görevlendirmeyi yapan British Council tarafından yapılan açıklamada, Leckey'nin çağdaş teknolojik evreni yeni dünyalara açılan bir portal olarak kullanan en önemli sanatçılardan biri olduğu belirtildi. 1964 yılında kuzeybatı İngiltere'de işçi sınıfı bir ailenin çocuğu olarak dünyaya gelen Leckey, Newcastle Polytechnic'te güzel sanatlar eğitimi aldı ve 2008 yılında endüstriyel hareketli görüntü ve sinema çalışmalarıyla Turner Ödülü'ne layık görüldü. Londra'daki Çağdaş Sanat Enstitüsü'nde düzenlenen duyuruda konuşan sanatçı, sergisinde müziğin belirleyici bir rol oynamasını beklediğini ifade etti. Öte yandan Art Fund hayır kurumunun desteğiyle, bienalde sergilenecek yapıtların turneye çıkarılması ve Birleşik Krallık'taki müze ve galerilerde izleyiciyle buluşması planlanıyor."
     },
     {
       "id": "96ecf72a32768def86a9",
@@ -305,11 +341,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 80,
-      "brandFit": 90,
-      "title": "Nîmes Kentinde Tarihi Dokuyu Buluşturan Yeni Kongre Merkezi Tamamlandı",
-      "excerpt": "Danimarkalı 3XN GXN ve Fransa merkezli Chabanne Architecte stüdyoları, Aralık 2025'te açılan Nîmes Kongre Merkezi'ni tamamladı. Yapı, kentin tarihi dokusu içinde yer alıyor.",
-      "content": "Güney Fransa'nın tarihi kenti Nîmes'te inşa edilen kongre merkezi, Aralık 2025'te kapılarını açtı. Danimarkalı 3XN GXN ve Fransız Chabanne Architecte ortaklığıyla tasarlanan yapı, iki bin yıllık kentsel dokunun içinde yer alıyor. Mimarlar, yaya caddesi Rue Jean-Reboul'un kompleksin içinden geçmesini sağlamak için projeyi iki binaya ayırdı. Bu yerleşim sayesinde komşu arkeolojik bahçe yüzde 25 oranında genişletildi. İki binanın üst kat düzeyinde birbirine yaklaşması, mimarlar tarafından 'Öpücük' olarak adlandırılıyor. Cephelerde, iki bin yıl önce UNESCO listesindeki Maison Carrée tapınağının inşasında kullanılan taşlarla aynı ocaktan çıkarılan yerel Lens kireçtaşı kullanıldı. Tasarımda yer alan 20 jeotermal sondaj, kongre merkezinin ısıtma ve soğutma ihtiyacının yüzde 90'ını karşılıyor. Çatıda ayrıca fotovoltaik paneller ve yağmur suyu toplama sistemleri bulunuyor. Batı binasında yer alan ahşap kaplı ana oditoryum, 700 kişiye varan esnek bir oturma kapasitesi sunuyor. Yapının otopark alanı bulunmazken, proje Nîmes-Centre hızlı tren istasyonuna yürüme mesafesinde konumlanıyor."
+      "technicalValue": 82,
+      "brandFit": 88,
+      "title": "Nîmes Kent Merkezinde Tarihi Dokuyu Yansıtan Yeni Kongre Merkezi Açıldı",
+      "excerpt": "Danimarkalı 3XN GXN ve Fransa merkezli Chabanne Architecte stüdyoları, Fransa'nın Nîmes şehrinde tarihi sokaklar arasında yer alan yeni kongre merkezini Aralık 2025'te tamamladı. Proje, yerel kireç taşı cepheleri ve sürdürülebilir altyapısıyla dikkat çekiyor.",
+      "content": "Fransa'nın güneyindeki tarihi Nîmes kentinde, Danimarkalı mimarlık stüdyosu 3XN GXN ve Fransız ortaklık Chabanne Architecte tarafından tasarlanan Centre des Congrès de Nîmes, Aralık 2025'te açıldı. İki bin yıllık kentsel doku içinde yer alan yapı, yayalaştırılmış Rue Jean-Reboul sokağının her iki yanına konumlandırılan ve üst katta bir köprüyle birbirine bağlanan iki binadan oluşuyor. Proje, bitişikteki arkeolojik bahçenin yüzde 25 oranında genişletilmesine olanak tanıdı. Yapının cephelerinde, kentin 2023 yılında UNESCO Dünya Miras Listesi'ne giren Maison Carrée tapınagıyla aynı taş ocağından, Moulézan'dan çıkarılan Lens kireç taşı kullanıldı. Parametrik tasarım araçlarıyla şekillendirilen modüler taş yüzeyler, derin gölgeler oluşturuyor. İç mekanda yer alan heykelsi mavi spiral merdivenler kentin tekstil mirasına gönderme yaparken, ana oditoryum 700 kişilik esnek oturma kapasitesi sunuyor. Çevresel sürdürülebilirlik kapsamında yeraltındaki 20 jeotermal sondaj kuyusu binanın ısıtma ve soğutma ihtiyacının yüzde 90'ını karşılıyor. Ayrıca çatı yüzeylerinde 375 metrekarelik fotovoltaik panel yer alıyor. Kent merkezindeki TGV tren istasyonuna yürüme mesafesinde bulunan yapıda otopark alanına yer verilmedi."
     },
     {
       "id": "4381663272f10211172c",
@@ -330,42 +366,6 @@
       "content": "Tarihçi, yazar ve yayıncı Bettany Hughes, dünyanın en büyük şehirlerinden birinin tarihsel yolculuğunu konu alan bir çevrim içi konferans verecek. Konferans, 11 Şubat 2027 Perşembe günü saat 19.00 ile 20.00 arasında gerçekleştirilecek. Üyeler ve genel halkın katılımına açık olan biletler sekiz pound karşılığında satışa sunulacak. Genel bilet satışları 14 Aralık tarihinde başlayacak. En uzun ömürlü siyasi oluşum olan İstanbul, Roma, Bizans, Latin ve Osmanlı imparatorluklarına başkentlik yapmıştır. Son altı bin yıl içinde pek çok kültürü ve mikro şehri bünyesinde barındırmıştır. Arkeologlar şehirde kırk iki insan yerleşim katmanı ölçmüştür. Bu katmanlar Fenikelilerden Cenevizlilere, Venediklilerden Vikinglere kadar pek çok toplumun hikâyesini anlatmaktadır. Orta çağ ve antik tarih uzmanı olan Bettany Hughes, aynı zamanda çok satanlar arasında yer alan İstanbul: Üç Şehrin Hikâyesi kitabının da yazarıdır. Araştırmalarına ve arkeolojik kanıtlara dayanan konuşmasında, Konstantinopolis'ten İstanbul'a sergisinde yer alan nesnelere de değinecek."
     },
     {
-      "id": "ef0db48594290171b0ce",
-      "category": "Architecture & Design",
-      "source": "ArchDaily",
-      "sourceDomain": "archdaily.com",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "url": "https://www.archdaily.com/1189886/what-mattered-in-architecture-in-2026-8-defining-shifts-as-seen-by-archdaily",
-      "image": "https://images.adsttc.com/media/images/6b16/7a2e/1c72/c96d/fef3/b420/large_jpg/what-mattered-in-architecture-in-2026-8-defining-shifts-as-seen-by-archdaily_13.jpg?1796635189",
-      "originalTitle": "What Mattered in Architecture in 2026? 8 Defining Shifts as Seen by ArchDaily - ArchDaily",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 85,
-      "brandFit": 95,
-      "title": "2026 Mimarlık Gündeminde Öne Çıkan Sekiz Temel Dönüşüm",
-      "excerpt": "Mimarlık disiplini, 2026 yılında yeni yapılardan yeniden kullanım ve ekolojik sorumluluğa kadar uzanan sekiz temel eğilimle birlikte değer ve önceliklerini yeniden değerlendirdi.",
-      "content": "Mimarlık alanında 2026 yılı boyunca yürütülen editoryal çalışmalar, disiplinin önceliklerinde ve değerlerinde belirgin değişimlere işaret eden sekiz temel eğilimi ortaya koydu. Bunların başında yeni yapı üretmek yerine mevcut yapıların yeniden kullanımı, restorasyonu ve dönüşümü geldi. Sürdürülebilirlik söylemi bireysel binaların performansının ötesine geçerek ekosistemlerin yenilenmesi ve iklim adaptasyonunu kapsayacak şekilde genişledi. Konut hakkı, kamu alanı ve sosyal altyapı gibi konular kolektif yaşamın merkezinde yer aldı. Mimari tasarımların hayata geçirilmesinde ekonomik ve politik koşulların belirleyici rolü daha görünür hale geldi. Tasarım süreçlerinde yerel bilgi ve malzemelerin kullanımı standart çözümlere alternatif oluştururken yapay zeka otomasyonu ile birlikte veri merkezlerinin çevresel maliyetleri de tartışılmaya başlandı. Çatışmalar ve iklim olayları belirsizliği kalıcı bir koşul haline getirirken mimarlık ödüllerinde değerlendirme kriterleri de toplumsal katkı ve mevcut koşullara uyum ekseninde evrildi."
-    },
-    {
-      "id": "aee070a6b65e041fe325",
-      "category": "Galleries & Museums",
-      "source": "Victoria and Albert Museum",
-      "sourceDomain": "vam.ac.uk",
-      "publishedAt": "2026-12-07T17:18:07.000Z",
-      "url": "https://www.vam.ac.uk/blog/digital/sediment-nodes-a-new-acquisition-on-creativity-and-technology",
-      "image": "https://www.vam.ac.uk/blog/wp-content/uploads/entangled-others-_sediment-nodes_-still-preview-01-web.png",
-      "originalTitle": "Sediment Nodes: a new acquisition on creativity and technology - Victoria and Albert Museum",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 60,
-      "brandFit": 85,
-      "title": "Entangled Others İkilisinin Sediment Nodes Eseri V&A Koleksiyonuna Dahil Edildi",
-      "excerpt": "Feileacan Kirkbride McCormick ve Sofia Crespo'dan oluşan sanatçı ikilisi Entangled Others'ın Sediment Nodes adlı bilgisayar üretimi video eseri Victoria and Albert Museum koleksiyonuna katıldı ve 30 Mayıs 2027 tarihine kadar sergileniyor.",
-      "content": "Feileacan Kirkbride McCormick ve Sofia Crespo tarafından kurulan Lizbon merkezli sanatçı ikilisi Entangled Others'ın Sediment Nodes adlı eseri Victoria and Albert Museum koleksiyonuna dahil edildi. Bilgisayara dayalı sinir ağları ve üretken sistemler kullanılarak oluşturulan video, tortu açısından zengin sulardaki yapay mikroorganizmaları ve renkli dokuları sürekli şekil değiştiren bir yapıyla sunuyor. Sanatçılar, Güney Amerika'nın ucundaki Beagle Kanalı'nda gerçekleştirdikleri dalışlar sırasında topladıkları görsel verileri bu sistemleri eğitmek için kullandı. Eser, V&A'in ikinci Dijital Sanat Sezonu kapsamında düzenlenen Degrees of Disruption: Vera Molnar and Generative Art sergisinde izleyiciyle buluşuyor. Eserin üretim sürecinde yapay zeka eğitim veri tabanlarının doğayı temsil etme konusundaki eksiklikleri ve veri yanlılığı gibi zorluklarla karşılaşıldı. Sanatçılar, okyanusun karmaşıklığını ve gizli yönlerini yansıtarak insan merkezli bakış açısını sorgulamayı amaçlıyor. Müze koleksiyonuna katılan eser, 30 Mayıs 2027 tarihine kadar sergilenmeye devam edecek ve ayrıca V&A South Kensington'daki Prints and Drawings Study Room'da randevu ile incelenebilecek."
-    },
-    {
       "id": "8698de8efba53466ca84",
       "category": "Exhibitions",
       "source": "White Cube",
@@ -376,12 +376,12 @@
       "originalTitle": "Art Basel Miami Beach 2026 - White Cube",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 40,
-      "brandFit": 90,
-      "title": "White Cube, Art Basel Miami Beach Fuarında Ödüllü Sanatçıların Eserlerini Sergiliyor",
-      "excerpt": "White Cube, Miami Beach Kongre Merkezi'ndeki Stand C8'de düzenlenecek Art Basel Miami Beach fuarında, 2026 Art Basel Ödülü sahiplerinin aralarında bulunduğu sanatçıların eserlerini sanatseverlerle buluşturuyor.",
-      "content": "White Cube galerisi, 2 ile 6 Aralık 2026 tarihleri arasında gerçekleştirilecek Art Basel Miami Beach fuarında yerini alıyor. Stand C8'de konumlanacak olan galeri, 2026 Art Basel Ödülü sahipleri olan Theaster Gates, Julie Mehretu ve Howardena Pindell'in çalışmalarının yanı sıra Mark Bradford, Carroll Dunham, Cai Guo-Qiang, Julie Curtiss, Gilbert & George, David Hammons, Richard Hunt, Liu Wei, Doris Salcedo ve Danh Vo gibi isimlerin eserlerini sergileyecek. Fuar katılımının ötesinde, galeri uluslararası alanda çeşitli müze sergileri ve etkinlikler de yürütüyor. Bu kapsamda, Theaster Gates'in Güney Kore'deki ilk kişisel sergisi White Cube Seoul'de 18 Aralık 2026 tarihine kadar izleyiciyle buluşuyor. Doris Salcedo'nun yeni eserlerini bir araya getiren kapsamlı bir sergisi ise 6 Şubat 2027 tarihine kadar White Cube New York'ta sergileniyor. Ayrıca Sara Flores'in Peru Pavyonu'ndaki sunumunun ardından, White Cube Hong Kong 13 Ocak 2027 tarihinde sanatçının sergisine ev sahipliği yapmaya hazırlanıyor. Galerinin küresel programında ayrıca Dia Beacon, Fondation Cartier, Palazzo Grassi, Kunst Museum Winterthur ve Louisiana Museum gibi kurumlar bünyesindeki uluslararası sergi ortaklıkları da yer alıyor."
+      "editorialScore": 75,
+      "technicalValue": 60,
+      "brandFit": 85,
+      "title": "White Cube, Art Basel Miami Beach Fuarında Eserler Sergiliyor",
+      "excerpt": "White Cube galerisi, Miami Beach Kongre Merkezi'ndeki standında ödüllü sanatçıların ve uluslararası isimlerin eserlerini sanatseverlerle buluşturuyor.",
+      "content": "White Cube, Florida'daki Miami Beach Kongre Merkezi'nde yer alan C8 numaralı standında Art Basel Miami Beach kapsamında geniş bir seçki sunuyor. Sergi, 2026 Art Basel Ödülü sahipleri olan Theaster Gates, Julie Mehretu ve Howardena Pindell'in yanı sıra Mark Bradford, Carroll Dunham, Cai Guo-Qiang, Julie Curtiss, Gilbert & George, David Hammons, Richard Hunt, Liu Wei, Doris Salcedo ve Danh Vo gibi sanatçıların çalışmalarını bir araya getiriyor. Etkinlik, galeri tarafından global programın bir parçası olarak duyuruldu. Ayrıca White Cube, Seul'deki mekânında Theaster Gates'in Güney Kore'deki ilk kişisel sergisine ev sahipliği yapıyor ve New York'taki şubesinde Doris Salcedo'nun yeni eserlerini sergiliyor. Bununla birlikte, Isamu Noguchi'nin eserleri New York'taki Lever House'da yıl boyunca sürecek bir yerleştirmeyle izleyiciye sunuluyor. Sanatçılar arasında Sara Flores'in Venedik Bienali'ndeki Peru Pavyonu sunumunun ardından Hong Kong'da açılacak sergisi de yer alıyor. Müze sergileri programı kapsamında ise Howardena Pindell, Dia Beacon'da ve Ibrahim Mahama, Fondation Cartier'de izleyiciyle buluşuyor."
     },
     {
       "id": "067e9c194943c9f7170b",
@@ -395,11 +395,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 82,
-      "technicalValue": 70,
-      "brandFit": 85,
-      "title": "Vitale Barberis Canonico ve Harrisons Klasik Solaro Kumaşını Yeniden Yorumluyor",
-      "excerpt": "İngiliz tekstil mirası ile İtalyan zanaatkârlığını buluşturan Vitale Barberis Canonico, Harrison’s The Original Solaro kumaşını iki farklı versiyonla yeniden tasarlayarak modaseverlerin beğenisine sunuyor.",
-      "content": "İngiliz tekstil mirası, İtalyan zanaatkârlığı ve dokuma kültürüyle harmanlanarak yeniden ele alınıyor. Vitale Barberis Canonico, Harrison’s The Original Solaro kumaşına İtalyan dokunuşları katıyor. Projenin yaratıcı yönetmeni Francesco Barberis Canonico, 20. yüzyılın başlarında Britanya'da tropikal iklimlerde görev yapan askerleri güneşin zararlı etkilerinden korumak amacıyla tasarlanan kumaşın tarihine dikkat çekiyor. Zamanla klasik erkek giyiminin simgelerinden biri hâline gelen Solaro, iki taraflı yapısı ve iplik renklerinin kontrastı sayesinde kendine has iridesan bir görünüm sergiliyor. Yapılan ortaklık kapsamında kumaş, iki farklı versiyon olarak üretiliyor. Geleneksel çizgiyi takip eden daha dolgun gövdeli sürümün yanı sıra güncel bir kullanım sunan daha hafif bir alternatif de yer alıyor. Uzmanlar, günümüzde bu kumaşın rahat bir kesimle takım elbise veya tek ceket olarak değerlendirilebileceğini belirtiyor. Güneş ışığı altında renk derinliği değişen Solaro, sade aksesuarlarla kombinlenerek hem gündüz açık hava ortamlarında hem de şehir yaşamında tercih ediliyor. İki köklü kültürün birleşimi, kumaşın karakteristik kimliğini ve tarihini korurken giyilebilirliğini artırmayı hedefliyor."
+      "technicalValue": 85,
+      "brandFit": 88,
+      "title": "Vitale Barberis Canonico, Harrison’s Solaro Kumaşını İtalyan İşçiliğiyle Yeniden Yorumluyor",
+      "excerpt": "Vitale Barberis Canonico ve Harrisons, klasik erkek giyiminin ikonik kumaşı Solaro'yu İtalyan tekstil kültürü ve zanaatkarlığıyla yeniden yorumlayarak iki farklı versiyonunu tanıttı.",
+      "content": "Tekstil mükemmeliyetine duyulan ortak tutkuyla yola çıkan Vitale Barberis Canonico, Harrisons'ın The Original Solaro kumaşını İtalyan zanaatkarlığı ve zarafet odaklı bir yaklaşımla yeniden ele alıyor. Projenin yaratıcı yönetmeni Francesco Barberis Canonico, 20. yüzyılın başlarında Britanya'da tropikal iklimlerde görev yapan askerleri güneşten korumak amacıyla tasarlanan Solaro kumaşının kökenine dikkat çekti. Gelenekle uyumlu daha dolgun bir gövdeye sahip sürümün yanı sıra çağdaş bir his sunan daha hafif bir versiyon olmak üzere iki Solaro Made in Italy seçeneği geliştirildi. British tekstil mirasının özgünlüğünü İtalyan dokuma kültürüyle buluşturan bu iş birliği, kumaşın tuşe, renk ve bitiş özelliklerini modern bir estetikle günümüze taşıyor. Solaro kumaşının, hafif yapısı ve belirgin karakteriyle hem kentsel ortamlarda hem de açık hava etkinliklerinde rahatlıkla kullanılabileceği belirtiliyor."
     },
     {
       "id": "0f9db974d996e9336157",
@@ -431,11 +431,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 90,
-      "technicalValue": 80,
-      "brandFit": 92,
-      "title": "Tasarımcı Gustav Craft Fendi İçin Roma'dan İlham Alan Koleksiyon Hazırladı",
-      "excerpt": "İsveçli tasarımcı Gustav Craft, Design Miami'de Roma sokaklarının mimari kimliğinden esinlenen beş parçalık özel bir koleksiyon sergiliyor.",
-      "content": "İsveçli tasarımcı Gustav Craft, Design Miami etkinliğinde Roma sokaklarının mimari dokusundan ilham alan Via by Gustav Craft adlı beş parçalık koleksiyonunu tanıttı. Koleksiyon, Roma'da iki bin yıldan uzun süredir kullanılan sampietrino adı verilen taş sokakların aşınmış dokusuna odaklanıyor. Halı, sandalye, masa, ayna ve koltuktan oluşan seride, volkanik taş sokakları anıştıran ızgara biçimli dokumalar yer alıyor. Milan merkezli tasarımcı, çocukluk yıllarında Roma seyahatlerinde gözlemlediği detayları ve bu tarihi dokunun zamanla uğradığı aşınmaları tasarımlarına yansıttı. Koleksiyonda kullanılan tütün rengi deri, markanın deri işçiliği geleneğiyle uyumlu olarak seçilirken, çerçeve kısımlarında ince paslanmaz çelik malzeme tercih edildi. Roma sokaklarındaki taşların onarımlar sırasında gösterdiği renk tonu değişimleri halı tasarımında işlendi. Eserler, Miami Tasarım Haftası kapsamında sergileniyor."
+      "technicalValue": 92,
+      "brandFit": 95,
+      "title": "Gustav Craft, Fendi Tasarım Ödülü'nü Kazanan Koleksiyonunu Design Miami'de Sergiliyor",
+      "excerpt": "İlk Fendi Tasarım Ödülü'nü kazanan İsveçli tasarımcı Gustav Craft, Roma'nın tarihi sokaklarından ilham alan beş parçalık Via koleksiyonunu Design Miami'de tanıttı.",
+      "content": "İlk Fendi Tasarım Ödülü'nü kazanan 26 yaşındaki İsveçli tasarımcı Gustav Craft, Design Miami için Roma'nın mimari kimliğinden ve 2.000 yıldan uzun süredir sokakları kaplayan sampietrino taşlarından ilham alan beş parçalık Via koleksiyonunu hazırladı. Milano'da yaşayan ve ürün tasarımı eğitimi alan Craft, halı, sandalye, masa, ayna ve koltuktan oluşan koleksiyonunda volkanik taş sokakları taklit eden ızgara benzeri dokumalara yer verdi. Roma'ya çocukluğundan beri ilgi duyduğunu belirten tasarımcı, şehrin yapılarında ve sokaklarında yıllar içinde oluşan aşınma izlerini ve renk solmalarını incelediğini ifade etti. Fendi Casa ekibiyle yakın çalışarak tütün rengi deri ve ince paslanmaz çelik malzemeleri seçen Craft, koleksiyonun işçiliğini ön plana çıkarmayı amaçladı. Koleksiyon Miami Tasarım Haftası'nda sergilenirken Fendi Casa aracılığıyla satışa sunuluyor."
     },
     {
       "id": "ccc28c2d99bf3e441a5c",
