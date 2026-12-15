@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "tr",
-  "generatedAt": "2026-12-14T03:39:06.473Z",
+  "generatedAt": "2026-12-15T03:36:34.617Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -88,12 +88,30 @@
       "originalTitle": "Camillo Procaccini | Descent into Limbo | NG6714 - The National Gallery, London",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 60,
+      "editorialScore": 80,
+      "technicalValue": 35,
       "brandFit": 85,
-      "title": "Camillo Procaccini'nin Kayıp Eseri Ulusal Galeri Koleksiyonuna Katıldı",
-      "excerpt": "Camillo Procaccini'nin 1598-1599 yıllarında yaptığı ve uzun süre kayıp olan Araf'a İniş adlı tablosu, Kültür Hediyeleri Programı aracılığıyla Londra'daki Ulusal Galeri koleksiyonuna dahil edildi.",
-      "content": "İtalyan ressam Camillo Procaccini'nin 1598 ile 1599 yılları arasında ahşap panel üzerine yağlıboya olarak yaptığı Araf'a İniş isimli lunet biçimindeki eser, Kültür Hediyeleri Programı çerçevesinde Londra Ulusal Galeri koleksiyonuna katıldı. 55.2 çarpı 111.6 santimetre ölçülerindeki tablo, 2017 yılında İtalyan sanat piyasasında yeniden ortaya çıkmasının ardından Pavia'daki Certosa charterhouse manastırındaki özgün yerine atfedildi. Napolyon dönemindeki manastır mülklerine el konulmasından önce Yeni Sakristi'deki kapının üzerindeki lambri panellerde yer aldığı bilinen eser, İsa'nın çarmıha gerilmesinden sonra dirilişinden önce ölüler diyarından ataları kurtarışını tasvir ediyor. Kompozisyon, Milano Başpiskoposu Carlo Borromeo'nun savunduğu titiz maneviyat anlayışını ve karşı reformasyon ideallerini yansıtıyor. Eser, Correggio'nun Bahçede Istırap tablosuyla kurduğu diyalogla dikkat çekiyor. Halihazırda Galeri'nin 6 numaralı odasında sergilenen tablonun çerçevesi, Pavia'daki manastırda bulunan özgün ahşap oymanın desenleri ve tonları esas alınarak yeniden üretildi."
+      "title": "Camillo Procaccini'nin Kayıp Araf'tan İniş Tablosu Londra'daki National Gallery'de Sergileniyor",
+      "excerpt": "İtalya sanat piyasasında 2017 yılında yeniden ortaya çıkan ve Camillo Procaccini'ye ait olduğu belirlenen 1598 tarihli Araf'tan İniş tablosu, Londra'daki National Gallery koleksiyonuna katıldı.",
+      "content": "İtalyan sanatçı Camillo Procaccini'nin 1598-1599 yıllarında ahşap üzerine yağlı boya olarak yaptığı Araf'tan İniş isimli lunet biçimindeki tablosu Londra'daki National Gallery'de sergilenmeye başlandı. Pavia'daki bir kartoziye ait olan ve Napolyon dönemindeki manastır mülklerine el konulmasından önce kayıt altına alınan eser, 2017 yılında İtalyan sanat piyasasında yeniden gün yüzüne çıktı. Kültür Hediyeleri Programı kapsamında Hükümet aracılığıyla kabul edilerek mübadele edilen 55,2 x 111,6 santimetre boyutlarındaki eser, kurumun 6 numaralı odasında yer alıyor. İsa'nın çarmıha gerilişi ile dirilişi arasında ölüler diyarına inerek ataların ruhlarını özgürleştirmesini konu alan kompozisyon, dönemin Karşı Reformasyon ideallerine dayanıyor. Eserin yatay düzenlemesi, yapının orijinal mimari bağlamına uyum sağlarken, Correggio'nun geceleri işleyen tasvirleriyle diyalog kuruyor. Tablonun güncel çerçevesi, Pavia'daki manastırda bulunan orijinal ahşap oymaların ölçü ve desenleri kopyalanarak hazırlandı."
+    },
+    {
+      "id": "21c62fc7b51858809631",
+      "category": "Architecture & Design",
+      "source": "Designboom",
+      "sourceDomain": "designboom.com",
+      "publishedAt": "2026-12-13T08:45:39.000Z",
+      "url": "https://www.designboom.com/design/160-water-filled-terracotta-vessels-steel-frames-historic-doha-courtyard-cool-ing-pots-cruz-atelier/",
+      "image": "https://www.designboom.com/twitterimages/uploads/2026/12/doha-biennial-cool-ing-pots-cruz-atelier-passive-evaporative-cooling-pavilion-designboom-1200-1.jpg",
+      "originalTitle": "160 water-filled terracotta vessels on steel frames passively cool historic doha courtyard - Designboom",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 90,
+      "brandFit": 85,
+      "title": "Tarihi Doha Avlusunda Geleneksel Yöntemlerle Serinleme Sağlayan Pişmiş Toprak Kanopi",
+      "excerpt": "Doha'nın tarihi Fereej Al Asmakh mahallesindeki bir avluda sergilenen geçici pavyon, İran'daki zanaatkâr atölyelerinden sağlanan 160 adet pişmiş toprak kap ve çelik iskeletten oluşuyor. Enstalasyon, suyun buharlaşması yoluyla yüzey sıcaklığını düşürüyor.",
+      "content": "Doha'nın tarihi Fereej Al Asmakh mahallesindeki bir avluda, Design Doha Biennial 2026 Kamu Tasarımı Komisyonu için kurulan Cool-ing Pots başlıklı geçici pavyon, geleneksel pasif iklimlendirme yöntemlerini bir araya getiriyor. Haitam Daoudi ve Oscar Cruz tarafından tasarlanan enstalasyon, hafif çelik bir konstrüksiyon üzerine yerleştirilen 160 adet sırsız pişmiş toprak kaptan meydana geliyor. İran'daki birden fazla zanaatkâr atölyesinin artı stoklarından temin edilen çömlekler; yükseklik, çap, renk ve doku bakımından farklılık gösteriyor. Suyla doldurulan gözenekli kil, nemin sızmasına ve buharlaşmasına izin vererek kapların yüzey sıcaklığını çevrelerindekine kıyasla yaklaşık 15 santigrat derece düşürüyor. Qatar Stainless Steel tarafından üretilen modüler çerçeve, her bir el yapımı kabın dengede durmasını sağlayan halka beşikler içeriyor. Mimari yapısı üç farklı gruba ayrılan pavyon; güneş ışığını filtreleyen yoğun bir çevre oluşturan Orman, ardışık modülleri birbirine bağlayan Yürüyüş Yolu ve açık hava majlisine açılan Oda bölümlerinden kuruludur. İç mekandaki zemin, kalıcı bir iz bırakmadan zemin ısı yalıtımı sağlayan geometrik halılarla kaplanmıştır."
     },
     {
       "id": "cd0a4a9b8499de17299d",
@@ -143,11 +161,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 90,
-      "technicalValue": 75,
+      "technicalValue": 70,
       "brandFit": 95,
-      "title": "Frank Gehry Tasarımlı Guggenheim Abu Dhabi Saadiyat Adası'nda Kapılarını Açtı",
-      "excerpt": "Yirmi yıllık bir hazırlık sürecinin ardından Frank Gehry imzalı Guggenheim Abu Dhabi, Saadiyat Adası'nda ziyaretçi kabul etmeye başladı. Yaklaşık 900 bin metrekarelik alana kurulan müze, ağdan ve onikten oluşan koni biçimli mimari unsurlarıyla dikkat çekiyor.",
-      "content": "Mimar Frank Gehry'nin son büyük projesi olan Guggenheim Abu Dhabi, Saadiyat Adası'nda ziyarete açıldı. Yaklaşık 290 feet yükseklikte konumlanan müze binası, Körfez bölgesi evlerini soğutmakta kullanılan geleneksel rüzgar kuleleri olan barjeellerden ilin alan on adet koniden oluşuyor. Yapının merkezinde yer alan Meksika'dan getirilen onik koni ise binanın en dikkat çekici mimari unsurları arasında bulunuyor. Guggenheim Vakfı'nın dört müze ağındaki en büyük yapı olma özelliğini taşıyan müze, yaklaşık 900 bin metrekarelik toplam alanın 125 bin kilometrekarelik iç sergi alanına ev sahipliği yapıyor. Müze direktörü Valerie Hillings, 2009 yılından bu yana oluşturulan koleksiyonun 1960'lardan günümüze uzanan 1.300'den fazla eser barındırdığını ve bunların yaklaşık 500'ünün tematik galerilerde sergilendiğini belirtti. Kültür ve Turizm Departmanına ait olan koleksiyonun yüzde 98'i doğrudan müzenin mülkiyetinde yer alıyor. Açılış sergisi olan ve Carolin Köchling ile yedi küratör tarafından geliştirilen \"Al-Qurm (The Mangroves)\", ekoloji ve göç temalarını merkezine alıyor. Sergide Daniel Boyd ve Cecilia Vicuña gibi uluslararası sanatçıların eserleri ziyaretçilerle buluşuyor."
+      "title": "Frank Gehry Tasarımlı Guggenheim Abu Dhabi Saadiyat Adası'nda Ziyarete Açıldı",
+      "excerpt": "Yirmi yıllık sürecin ardından mimar Frank Gehry’nin imzasını taşıyan Guggenheim Abu Dhabi, Saadiyat Adası'nda kapılarını açtı. Vakfın en büyük müzesi olan yapı, 1960'lardan bu yana toplanan 1.300'den fazla esere ev sahipliği yapıyor.",
+      "content": "Mimarlığını Frank Gehry'nin üstlendiği Guggenheim Abu Dhabi, Saadiyat Adası'nda kamuoyuna kapılarını açtı. Yaklaşık 900.000 metrekarelik alana yayılan ve 125.000 metrekarelik iç sergi alanına sahip olan yapı, vakfın dört müzelik ağındaki en büyük tesis konumunda bulunuyor. Müzenin müdürü Valerie Hillings, 2009 yılından bu yana oluşturulan koleksiyonun 1.300'den fazla eserden oluştuğunu ve bunların yaklaşık 500'ünün tematik galerilerde sergilendiğini belirtti. Yapının mimari unsurları arasında, Körfez bölgesindeki geleneksel rüzgar kulelerinden ilham alınarak tasarlanan ve paslanmaz çelik ağ, oniks ile camdan oluşan 10 adet koni yer alıyor. Açılış sergisi olan ve Carolin Köchling ile yedi küratör tarafından hazırlanan \"Al-Qurm (The Mangroves)\", ekosistem teması etrafında şekilleniyor. Abu Dabi Kültür ve Turizm Departmanı'na ait olan müze koleksiyonunun yüzde 98'inin kurum tarafından mülkiyetinde olduğu bildirildi. Açılış sürecinde, müzenin planlama aşamasına liderlik eden projeler direktörü Stephanie Rosenthal da yer aldı. Rosenthal gelecek ilkbaharda Rotterdam'daki Museum Boijmans Van Beuningen'e sanat direktörü olarak geçiş yapacak."
     },
     {
       "id": "0b881b019fd32bc2156a",
@@ -233,11 +251,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 80,
+      "technicalValue": 70,
       "brandFit": 90,
-      "title": "Sanatçı Brianna Leatherbury Eserlerinde Finans ve Gayrimenkulün Etkilerini İşliyor",
-      "excerpt": "Amsterdam merkezli sanatçı Brianna Leatherbury, finansal piyasaların ve gayrimenkul sektörünün maddi etkilerini heykelleri aracılığıyla ele alıyor. Sanatçının St. Louis'de toprak kirliliğini temizlemek amacıyla toprağa gömdüğü heykeller, atık ve değer kavramlarını yeniden sorgulatıyor.",
-      "content": "Amsterdam'da yaşayan sanatçı Brianna Leatherbury, finans piyasalarının ve gayrimenkul sektörünün soyut görünen etkilerini somut heykellere dönüştürüyor. Counterpublic Triennial kapsamında St. Louis'de \"Appreciate\" başlıklı çalışmasını hayata geçiren sanatçı, agritech şirketleri tarafından atık sulardan geri kazanılan fosfatlardan üretilen heykelleri kentin ihmal edilmiş mahallelerine ve nehir kenarlarına yerleştirdi. Kurşun emerek toprağı temizleyen bu eserler, arsa değerleri ve soylulaştırma dinamiklerine dikkat çekiyor. Eserlerin, araziler satılana kadar toprak altında kalacağı ve ardından St. Louis Arazi Değerlendirme Kurumu tarafından başka alanların ıslahında yeniden kullanılacağı bildirildi. Leatherbury, \"Insiders Grave\" projesinde ise borsa yatırımcılarının mezarlarına götürmek istedikleri kişisel objeleri bakır kaplı heykellere dönüştürdü. Sanatçı, Gwangju Bienali ve Amsterdam'daki eski bir adliye binasındaki sergilerinde de soğutma sistemleri ve yapay ter pompaları gibi endüstriyel unsurlar kullanarak mülkiyet, piyasa değerleri ve özelleştirme süreçleri etrafındaki temaları irdeledi."
+      "title": "Heykeltıraş Brianna Leatherbury Finans ve Gayrimenkul Piyasalarının Etkilerini Sanata Dönüştürüyor",
+      "excerpt": "Amsterdam merkezli sanatçı Brianna Leatherbury, finans ve gayrimenkul piyasalarının somut olmayan etkilerini heykelleri ve enstalasyonları aracılığıyla görünür kılıyor. Sanatçının çalışmaları atık, değer ve mülkiyet kavramlarını sorguluyor.",
+      "content": "Amsterdam'da yaşayan heykeltıraş Brianna Leatherbury, finans ve gayrimenkul piyasalarının görünmeyen mekanizmalarını maddi formlara dönüştürüyor. St. Louis'de agritech şirketi tarafından atık sulardan geri kazanılan fosfatı kullanarak toprak altı enstalasyonları gerçekleştiren sanatçı, bu projede kurşunu emen heykellerle kentsel yatırım ve değer algısını ele alıyor. Sanatçının projelerinden biri olan ve hisse senedi yatırımcılarının mezarlarında yanlarında götürmek istedikleri kişisel nesnelerden ilham alan \"Insiders Grave\", spekülatif değer kavramını bakır kaplama heykellerle yansıtıyor. Hollanda hükümetinin özelleştirme sürecindeki eski adliye binaları ve hapishanelerde sergilenen \"Liquidation\" adlı bir diğer çalışmada ise Leatherbury, spor malzemelerini test etmek için tasarlanan suni teri endüstriyel nemlendiriciler aracılığıyla mekanlara pompalıyor. Sanatçının çalışmaları, kapitalist sistemlerin soyut işleyişini insan ölçeğinde sorgulayan ve mülkiyet ile gayrimenkul dinamiklerini eleştirel bir yaklaşımla ele alan enstalasyonlar olarak dikkat çekiyor."
     },
     {
       "id": "53f8cc6100a61150174e",
@@ -251,11 +269,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 90,
-      "technicalValue": 87,
-      "brandFit": 94,
-      "title": "Helsinki'deki Finlandiya Ulusal Müzesi Yeni Cam Pavyonuyla Yeniden Açılıyor",
-      "excerpt": "Helsinki'deki Finlandiya Ulusal Müzesi, üç yıllık yenileme ve JKMM Architects imzalı dairesel cam pavyon eklentisinin ardından Nisan 2027'de ziyaretçilere kapılarını açıyor.",
-      "content": "Helsinki'deki Finlandiya Ulusal Müzesi, üç yıllık kapsamlı bir yenileme sürecinin ve JKMM Architects tarafından tasarlanan dairesel cam pavyonun tamamlanmasının ardından Nisan 2027'de yeniden açılıyor. Stüdyonun \"Atlas\" adlı projeyle kazandığı uluslararası tasarım yarışmasından yedi yıl sonra hayata geçirilen bu yapı, 1916 yılında açılan ve Ulusal Romantik mimarinin öne gelen örneklerinden biri olan tarihi binanın yanında yer alıyor. Müze alanının yaklaşık yüzde 90'lık kısmı tarihi bahçenin altında kalırken, yer altındaki iki seviyeli genişleme alanı yaklaşık 6.000 metrekarelik bir alanı kaplıyor. Pavyonun en dikkat çekici unsurlarından biri, 43 metre çapında ve 1.400 metrik ton ağırlığında olan çelik ve beton konstrüksiyonlu tavanı. Bu yüzer tasarımlı tavan, on iki radyal çelik kirişle desteklenirken, ağırlığı merkezi bir silindir aracılığıyla anakayaya aktarıyor. Tavanın alt yüzeyi, her biri yaklaşık 20 kilogram ağırlığında olan 5.000'den fazla el yapımı seramik karoyla kaplanmış durumda. Zemin seviyesindeki 600 metrekarelik pavyon, beş metre yüksekliğindeki kavisli ve çerçevesiz cam duvarlarla çevreleniyor. Ziyaretçiler yer altı galerilerinde evrenin kökenlerini inceleyen \"DAWN\" sergisini gezebilirken, tarihi binadaki otuz beş odada Finlandiya'nın 10.000 yıllık geçmişini yansıtan kalıcı sergiler yer alıyor."
+      "technicalValue": 85,
+      "brandFit": 90,
+      "title": "Helsinki'deki Ulusal Müze Genişlemesi ve Seramik Kaplı Çatı Yapısı",
+      "excerpt": "Helsinki'deki Finlandiya Ulusal Müzesi, JKMM Architects tasarımı dairesel cam pavyon ve yeraltı galerilerini içeren üç yıllık yenileme çalışmalarının ardından 3 Nisan 2027 tarihinde yeniden açılacak.",
+      "content": "Helsinki'deki Finlandiya Ulusal Müzesi, üç yıllık yenileme ve genişletme çalışmasının ardından 3 Nisan 2027 tarihinde kapılarını yeniden açacak. Yedi yıl önce 'Atlas' adlı teklifiyle uluslararası tasarım yarışmasını kazanan JKMM Architects imzasını taşıyan proje, asırlık müze binasının yanına dairesel bir cam pavyon ekliyor. Seramik kaplı, daire şeklindeki çatı, bahçenin üzerinde süzülüyormuş gibi görünerek tarihi binanın dik çatılı kulelerine çağdaş bir karşılık oluşturuyor. Projenin mimarlık bürosunun açıklamasına göre, yeni mimarinin yaklaşık yüzde 90'ı tarihi bahçenin altında yer alıyor. Yaklaşık 6.000 metrekarelik uzantı iki yeraltı seviyesine yayılırken, bunun 1.100 metresi esnek sergi ve etkinlik alanlarına ayrıldı. Tasarımın en dikkat çekici yönlerinden biri, çatı konstrüksiyonunun mühendisliğidir. Çelik ve betondan oluşan yapı 43 metre çapında ve yaklaşık 1.400 metrik ton ağırlığındadır. On iki radyal çelik kiriş, merkezi beton silindirden konsol olarak uzanarak devasa yükü ana kayaya aktarıyor. Çatının alt yüzeyinde karmaşık ve iç içe geçen bir desen oluşturan 5.000'den fazla el yapımı seramik karo yer alıyor. Her bir karo yaklaşık 20 kilogram ağırlığında olup geometrisi kalp ve yonca benzeri formları bir araya getiriyor. Müzenin açılış sergisi 'DAWN', evrenin kökenlerine dair insanlığın merakını ışık ve ses ortamında keşfeden yaklaşık 300 nesneyi ziyaretçilerle buluşturacak."
     },
     {
       "id": "bbfd3bc396d9a8f40d4f",
@@ -328,24 +346,6 @@
       "title": "Stadyum Mimarisinde Teknik Membranların Rolü ve Yapısal Esneklik",
       "excerpt": "Modern stadyum tasarımında teknik membranlar; ışık geçirgenliği, hafiflik ve havalandırma gibi özellikleri bir arada sunarak büyük açıklıkların geçilmesine ve iklim koşullarına uyum sağlanmasına olanak tanıyor.",
       "content": "Stadyum çatıları, geniş alanları kolonlarla görüş açısını kapatmadan örtmek, seyircileri dış etkenlerden korumak ve gün ışığına yanıt vermek zorundadır. Hafif gergi mimarisi, malzeme verimliliği sağlarken yeni nesil teknik kompozit membranlar ışığı filtreleme, güneş kazanımını modüle etme ve hava hareketini etkileme gibi işlevler üstlenmektedir. Berlin Olimpiyat Stadyumu'ndaki yenilemede, tarihi dokuyu gölgelememek için yüksek ışık geçirgenliğine sahip fiberglas membranlar tercih edilmiştir. Çin'deki Xiamen Bailu Stadyumu'nda yaklaşık 55.000 metrekarelik PTFE çatı geometriyi belirleyen temel unsurlardan biri olurken, Lyon'daki Groupama Stadyumu'nda ise çatı seyirci deneyimini ve akustik atmosferi güçlendirmektedir. Arjantin'deki Estadio Único Madre de Ciudades yapısında ise membran, cepheyle bütünleşerek havalandırmayı destekleyen gill benzeri açıklıklar oluşturmaktadır. Bu örnekler, membranların yalnızca bir örtü olmadığını, aksine yapısal geometri ve çevresel performans üzerinde belirleyici birer tasarım bileşeni haline geldiğini göstermektedir."
-    },
-    {
-      "id": "a48d02a46ea77cd64219",
-      "category": "Architecture & Design",
-      "source": "Designboom",
-      "sourceDomain": "designboom.com",
-      "publishedAt": "2026-12-08T21:35:58.000Z",
-      "url": "https://www.designboom.com/architecture/limestone-facades-3xn-gxn-congress-center-nimes-france-chabanne/",
-      "image": "https://www.designboom.com/twitterimages/uploads/2026/12/3xn-gxn-nimes-congress-centre-nimes-france-designboom-FB.jpg",
-      "originalTitle": "sweeping limestone facades weave 3XN GXN’s congress center into the old city of nîmes - Designboom",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 82,
-      "brandFit": 88,
-      "title": "Nîmes Kent Merkezinde Tarihi Dokuyu Yansıtan Yeni Kongre Merkezi Açıldı",
-      "excerpt": "Danimarkalı 3XN GXN ve Fransa merkezli Chabanne Architecte stüdyoları, Fransa'nın Nîmes şehrinde tarihi sokaklar arasında yer alan yeni kongre merkezini Aralık 2025'te tamamladı. Proje, yerel kireç taşı cepheleri ve sürdürülebilir altyapısıyla dikkat çekiyor.",
-      "content": "Fransa'nın güneyindeki tarihi Nîmes kentinde, Danimarkalı mimarlık stüdyosu 3XN GXN ve Fransız ortaklık Chabanne Architecte tarafından tasarlanan Centre des Congrès de Nîmes, Aralık 2025'te açıldı. İki bin yıllık kentsel doku içinde yer alan yapı, yayalaştırılmış Rue Jean-Reboul sokağının her iki yanına konumlandırılan ve üst katta bir köprüyle birbirine bağlanan iki binadan oluşuyor. Proje, bitişikteki arkeolojik bahçenin yüzde 25 oranında genişletilmesine olanak tanıdı. Yapının cephelerinde, kentin 2023 yılında UNESCO Dünya Miras Listesi'ne giren Maison Carrée tapınagıyla aynı taş ocağından, Moulézan'dan çıkarılan Lens kireç taşı kullanıldı. Parametrik tasarım araçlarıyla şekillendirilen modüler taş yüzeyler, derin gölgeler oluşturuyor. İç mekanda yer alan heykelsi mavi spiral merdivenler kentin tekstil mirasına gönderme yaparken, ana oditoryum 700 kişilik esnek oturma kapasitesi sunuyor. Çevresel sürdürülebilirlik kapsamında yeraltındaki 20 jeotermal sondaj kuyusu binanın ısıtma ve soğutma ihtiyacının yüzde 90'ını karşılıyor. Ayrıca çatı yüzeylerinde 375 metrekarelik fotovoltaik panel yer alıyor. Kent merkezindeki TGV tren istasyonuna yürüme mesafesinde bulunan yapıda otopark alanına yer verilmedi."
     },
     {
       "id": "4381663272f10211172c",

@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "en",
-  "generatedAt": "2026-12-14T03:39:06.473Z",
+  "generatedAt": "2026-12-15T03:36:34.617Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -88,12 +88,30 @@
       "originalTitle": "Camillo Procaccini | Descent into Limbo | NG6714 - The National Gallery, London",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 60,
+      "editorialScore": 80,
+      "technicalValue": 35,
       "brandFit": 85,
-      "title": "Camillo Procaccini'nin Lost Work Enters National Gallery Collection",
-      "excerpt": "Camillo Procaccini's long-lost 1598-1599 painting Descent into Limbo has entered the National Gallery collection in London through the Cultural Gifts Scheme.",
-      "content": "Italian painter Camillo Procaccini'ியின் lunette-shaped oil on wood painting Descent into Limbo, executed between 1598 and 1599, has entered the National Gallery collection in London through the Cultural Gifts Scheme. Measuring 55.2 by 111.6 centimeters, the painting resurfaced on the Italian art market in 2017 and was subsequently identified with its original provenance at the Certosa charterhouse in Pavia. Recorded in descriptions of the charterhouse before the confiscation of monastic properties in Napoleonic Italy, the work was set into the paneling above the door in the New Sacristy. It depicts Christ descending into the realm of the dead to liberate the patriarchs between his crucifixion and resurrection. The composition reflects the rigorous spirituality and Counter-Reformation ideals advocated by Carlo Borromeo, Archbishop of Milan. The painting exhibits a clear dialogue with Correggio's Agony in the Garden. Currently on display in Room 6 of the Gallery, the work features a custom-made frame that replicates the patterns and dark tones of the original woodcarving remaining in the Pavia charterhouse."
+      "title": "Camillo Procaccini's Long-Lost Descent into Limbo Enters the National Gallery",
+      "excerpt": "Surface on the Italian art market in 2017, Camillo Procaccini's 1598 painting Descent into Limbo has been allocated to the National Gallery collection in London.",
+      "content": "Painted around 1598 and 1599 by Camillo Procaccini, the lunette-shaped Descent into Limbo has entered the collection of the National Gallery in London. Measuring 55.2 by 111.6 centimeters, the oil-on-wood panel was accepted under the Cultural Gifts Scheme and allocated to the gallery. The painting originally belonged to the charterhouse in Pavia before monastic properties were confiscated during the Napoleonic era, later resurfacing on the Italian art market in 2017. Depicting Christ descending into the realm of the dead to liberate the patriarchs, the composition reflects the Counter-Reformation ideals advocated by Milan's Archbishop Carlo Borromeo. Its horizontal format echoes the original architectural setting above the sacristy door in Pavia. The gallery has constructed a bespoke frame mimicking the dark tones and patterns of the charterhouse's surviving woodcarvings. The work now hangs in Room 6, complementing other pieces from the monastery already held in the institution's collection."
+    },
+    {
+      "id": "21c62fc7b51858809631",
+      "category": "Architecture & Design",
+      "source": "Designboom",
+      "sourceDomain": "designboom.com",
+      "publishedAt": "2026-12-13T08:45:39.000Z",
+      "url": "https://www.designboom.com/design/160-water-filled-terracotta-vessels-steel-frames-historic-doha-courtyard-cool-ing-pots-cruz-atelier/",
+      "image": "https://www.designboom.com/twitterimages/uploads/2026/12/doha-biennial-cool-ing-pots-cruz-atelier-passive-evaporative-cooling-pavilion-designboom-1200-1.jpg",
+      "originalTitle": "160 water-filled terracotta vessels on steel frames passively cool historic doha courtyard - Designboom",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 90,
+      "brandFit": 85,
+      "title": "Terracotta Canopy Cools Historic Doha Courtyard Using Traditional Methods",
+      "excerpt": "Installed in a historic Doha courtyard, a temporary pavilion features 160 terracotta vessels sourced from Iranian artisan workshops and a steel framework. The installation lowers surface temperatures through water evaporation.",
+      "content": "Installed in a courtyard within Doha’s historic Fereej Al Asmakh neighborhood for the Public Design Commission of the Design Doha Biennial 2026, a temporary pavilion titled Cool-ing Pots translates traditional passive cooling methods into a public structure. Designed by Haitam Daoudi and Oscar Cruz, the installation scales up terracotta water vessels into an architectural canopy of 160 unglazed pots suspended on a lightweight steel framework. Sourced from surplus stock across multiple artisan workshops in Iran, the vessels vary in height, diameter, tone, and surface texture. Filled with water, the porous clay allows moisture to seep through and evaporate, lowering the surface temperature of the pots by approximately 15°C below surrounding courtyard surfaces. Fabricated by Qatar Stainless Steel, the modular frame uses slender pipes and ring cradles engineered so each handmade pot can settle into balance. Spatially divided into three structural zones modeled on traditional urbanism, the pavilion features The Forest acting as a dense perimeter screen, The Walkway linking sequential modules, and The Chamber opening into an open-air majlis with geometric carpets laid on the floor to insulate against ground heat."
     },
     {
       "id": "cd0a4a9b8499de17299d",
@@ -143,11 +161,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 90,
-      "technicalValue": 75,
+      "technicalValue": 70,
       "brandFit": 95,
-      "title": "Frank Gehry-Designed Guggenheim Abu Dhabi Opens Its Doors on Saadiyat Island",
-      "excerpt": "After two decades of planning, the Frank Gehry-designed Guggenheim Abu Dhabi has opened to the public on Saadiyat Island. Spanning roughly 900,000 square feet, the museum features distinctive cone-shaped architectural elements crafted from mesh and onyx.",
-      "content": "The Guggenheim Abu Dhabi, serving as the final major project by architect Frank Gehry, has opened to the public on Saadiyat Island. Rising about 290 feet, the museum complex features ten clusters of cones modeled after traditional Gulf wind towers known as barjeels, constructed from stainless steel mesh, onyx, and glass. Spanning roughly 900,000 square feet with approximately 125,000 square feet of interior exhibition space, it is the largest facility within the foundation's four-museum network. According to inaugural director Valerie Hillings, the collection has been assembled since 2009, comprising over 1,300 works dating from the 1960s onward, with about 500 currently on view across thematic galleries. Officials noted that 98 percent of the exhibited works are owned by the museum, which operates under Abu Dhabi's Department of Culture and Tourism. The inaugural exhibition, titled \"Al-Qurm (The Mangroves)\" and organized by Carolin Köchling alongside seven other curators, utilizes mangrove ecosystems as an analytical framework for exploring themes of migration, resilience, and interdependence through works by international artists such as Daniel Boyd and Cecilia Vicuña."
+      "title": "Frank Gehry-Designed Guggenheim Abu Dhabi Opens on Saadiyat Island",
+      "excerpt": "After a 20-year development process, the Frank Gehry-designed Guggenheim Abu Dhabi has opened on Saadiyat Island. As the foundation's largest museum, the institution features a collection of over 1,300 works dating from the 1960s onward.",
+      "content": "Designed by the late architect Frank Gehry, the Guggenheim Abu Dhabi has officially opened to the public on Saadiyat Island. Spanning approximately 900,000 square feet with about 125,000 square feet of interior exhibition space, it stands as the largest museum within the foundation's four-museum network. Inaugural director Valerie Hillings stated that the collection, assembled since 2009, comprises over 1,300 works, with roughly 500 on view in thematic galleries. The building's architecture features ten conical structures constructed from stainless steel mesh, onyx, and glass, modeled after traditional regional wind towers known as barjeel. The inaugural exhibition, titled \"Al-Qurm (The Mangroves)\" and developed by Carolin Köchling alongside seven other curators, uses mangrove ecosystems as an analytical framework for the institution. According to Department of Culture and Tourism officials, 98 percent of the exhibited works are owned by the museum, which falls under the department's purview. Stephanie Rosenthal, director of the Guggenheim Abu Dhabi Project, helped steer the final years of planning before her upcoming departure next spring to assume the role of artistic director at the Museum Boijmans Van Beuningen in Rotterdam."
     },
     {
       "id": "0b881b019fd32bc2156a",
@@ -233,11 +251,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 80,
+      "technicalValue": 70,
       "brandFit": 90,
-      "title": "Artist Brianna Leatherbury Materializes the Effects of Finance and Real Estate",
-      "excerpt": "Amsterdam-based artist Brianna Leatherbury explores the tangible effects of financial markets and real estate through sculpture. Leatherbury's buried sculptures in St. Louis aim to cleanse polluted soil while reexamining prevailing notions of waste and value.",
-      "content": "Amsterdam-based artist Brianna Leatherbury examines the physical manifestations of financial markets and real estate through sculptural installations. For the Counterpublic Triennial in St. Louis, Leatherbury installed sculptures made from phosphate reclaimed from wastewater, placing them in disinvested neighborhoods and along the riverfront. Designed to absorb lead and cleanse the soil, these works address urban disinvestment and shifting property values. The sculptures will remain in place until the land is sold, at which point St. Louis's Land Reutilization Authority will repurpose them to reclaim other sites. In another ongoing project titled \"Insiders Grave,\" Leatherbury borrowed personal items from stock market investors and cast them into copper-plated sculptures. Across exhibitions at venues such as the Gwangju Biennale and a former courthouse in Amsterdam, Leatherbury has also utilized industrial cold storage and artificial sweat systems to engage with themes of mortality, privatization, and the economic mechanisms shaping urban environments."
+      "title": "Sculptor Brianna Leatherbury Materializes the Effects of Finance and Real Estate",
+      "excerpt": "Amsterdam-based artist Brianna Leatherbury uses sculptures and installations to materialize the intangible effects of finance and real estate markets. Her works examine complex notions of waste, value, and property.",
+      "content": "Amsterdam-based sculptor Brianna Leatherbury translates the invisible mechanisms of finance and real estate markets into tangible artistic forms. Using phosphate reclaimed from wastewater by an agritech company in St. Louis, the artist created underground installations designed to absorb lead and address urban disinvestment. In another project titled \"Insiders Grave,\" Leatherbury borrowed personal objects that stock market investors would want to take to their graves, translating them into copperplated sculptures to contrast speculative market value with personal sentiment. For the work titled \"Liquidation,\" shown in spaces undergoing privatization by the Dutch government such as former courthouses and prisons, the artist utilized industrial humidifiers to pump artificial sweat throughout the buildings. Leatherbury's interventions address the real-world impact of abstract economic systems, engaging viewers with the material consequences of urban real estate and financial speculation on a human scale."
     },
     {
       "id": "53f8cc6100a61150174e",
@@ -251,11 +269,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 90,
-      "technicalValue": 87,
-      "brandFit": 94,
-      "title": "National Museum of Finland in Helsinki Reopens with New Glass Pavilion",
-      "excerpt": "The National Museum of Finland in Helsinki reopens in April 2027 following a three-year renovation and the addition of a circular glass pavilion designed by JKMM Architects.",
-      "content": "The National Museum of Finland in Helsinki is set to reopen on April 3, 2027, following a three-year renovation and the addition of a circular glass pavilion designed by JKMM Architects. Seven years after winning the Atlas design competition, the Finnish studio has positioned the new pavilion alongside the historic National Museum building, which originally opened in 1916 as a prominent example of National Romantic architecture. Approximately 90 percent of the new architecture is situated beneath the historic garden, spanning nearly 6,000 square meters across two subterranean levels. A key engineering feature is the saucer-shaped roof, which measures 43 meters in diameter and weighs 1,400 metric tons. Twelve radial steel trusses cantilever from a central reinforced concrete cylinder, transferring the load to the bedrock and allowing five-meter-high, frameless curved glass walls to enclose the 600-square-meter pavilion. The underside of the roof features over 5,000 handcrafted ceramic tiles, each weighing nearly 20 kilograms, arranged in an interlocking pattern. Subterranean galleries will open with the exhibition DAWN, while the historic building's thirty-five rooms will feature an updated permanent exhibition tracing over 10,000 years of Finnish history."
+      "technicalValue": 85,
+      "brandFit": 90,
+      "title": "National Museum of Finland Extension Features Ceramic-Lined Floating Roof in Helsinki",
+      "excerpt": "The National Museum of Finland in Helsinki will reopen on April 3, 2027, following a three-year renovation featuring a circular glass pavilion and underground galleries designed by JKMM Architects.",
+      "content": "The National Museum of Finland in Helsinki is scheduled to reopen on April 3, 2027, following a three-year renovation and expansion that introduces a circular glass pavilion by JKMM Architects. Seven years after winning the international design competition with its proposal titled 'Atlas,' the studio's addition stands alongside the museum's century-old home. Its ceramic-lined, saucer-shaped roof appears to float above the garden as a contemporary counterpart to the historic building's pitched roofs. Around 90 percent of the new architecture lies beneath the historic garden. The nearly 6,000-square-meter extension spans two subterranean levels, with 1,100 square meters dedicated to flexible exhibition and event spaces. One of the most notable aspects of the design is the engineering behind the roof. The steel and concrete structure measures 43 meters in diameter and weighs approximately 1,400 metric tons. Twelve radial steel trusses cantilever from a central reinforced concrete cylinder, transferring the load to the bedrock. Across the underside of the roof, more than 5,000 handcrafted ceramic tiles form an intricate pattern, with each tile weighing nearly 20 kilograms. The underground galleries will open with 'DAWN,' an exhibition exploring humanity's curiosity about the universe through roughly 300 objects presented within an immersive environment."
     },
     {
       "id": "bbfd3bc396d9a8f40d4f",
@@ -328,24 +346,6 @@
       "title": "The Role of Technical Membranes and Structural Flexibility in Stadium Architecture",
       "excerpt": "In modern stadium design, technical membranes combine attributes such as light transmittance, lightness, and ventilation, enabling large spans and adaptation to climatic conditions.",
       "content": "Stadium roofs must cover vast areas without obstructing sightlines, protect spectators from elements, and respond to daylight. While lightweight tensile architecture offers material efficiency, new technical composite membranes fulfill functions such as filtering light, modulating solar gain, and influencing air movement. During the renovation of Berlin's Olympic Stadium, highly translucent fiberglass membranes were selected to avoid overwhelming the historic architecture. At Xiamen Bailu Stadium in China, an approximately 55,000 square meter PTFE roof serves as a form-generating variable, while Groupama Stadium in Lyon uses its canopy to enhance the crowd's spatial experience and acoustic atmosphere. In Argentina, the Estadio Único Madre de Ciudades integrates the membrane into the facade with gill-like openings to support ventilation. These applications demonstrate that membranes function far beyond simple coverings, serving instead as integral design components that shape structural geometry and environmental performance."
-    },
-    {
-      "id": "a48d02a46ea77cd64219",
-      "category": "Architecture & Design",
-      "source": "Designboom",
-      "sourceDomain": "designboom.com",
-      "publishedAt": "2026-12-08T21:35:58.000Z",
-      "url": "https://www.designboom.com/architecture/limestone-facades-3xn-gxn-congress-center-nimes-france-chabanne/",
-      "image": "https://www.designboom.com/twitterimages/uploads/2026/12/3xn-gxn-nimes-congress-centre-nimes-france-designboom-FB.jpg",
-      "originalTitle": "sweeping limestone facades weave 3XN GXN’s congress center into the old city of nîmes - Designboom",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 82,
-      "brandFit": 88,
-      "title": "New Congress Center Reflects Historic Fabric in Central Nimes",
-      "excerpt": "Danish studio 3XN GXN and French practice Chabanne Architecte completed a new congress center in Nimes, France, weaving undulating stone facades through the historic city fabric in December 2025.",
-      "content": "Located in the historic center of Nimes, southern France, the Centre des Congrès de Nimes opened in December 2025. Designed by 3XN GXN and Chabanne Architecte, the complex consists of two curving buildings that straddle the pedestrianized Rue Jean-Reboul and connect via an overhead footbridge. The compact footprint enabled a 25 percent expansion of the adjacent archaeological garden. The exterior features Lens limestone sourced from the Moulézan quarry, echoing the material used for the nearby Maison Carrée temple. Parametric design tools helped shape the faceted stone modules, while recessed windows reduce solar heat gain. Inside the atriums, sculptural spiral staircases finished in deep blue pay homage to the city's textile heritage. The timber-lined main auditorium accommodates up to 700 people. Environmental strategies include 20 geothermal probes reaching 150 meters to supply 90 percent of heating and cooling, alongside 375 square meters of photovoltaic panels on the roof. Positioned near the local railway station, the complex operates without on-site parking spaces."
     },
     {
       "id": "4381663272f10211172c",
