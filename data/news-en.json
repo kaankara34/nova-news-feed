@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "en",
-  "generatedAt": "2026-12-18T09:54:09.369Z",
+  "generatedAt": "2026-12-21T10:56:33.117Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -19,14 +19,14 @@
   ],
   "categoryCounts": {
     "Art & Exhibitions": 5,
-    "Exhibitions": 4,
+    "Exhibitions": 1,
     "Galleries & Museums": 5,
     "Architecture & Design": 6,
-    "Construction": 0,
+    "Construction": 1,
     "Urban Transformation": 0,
     "Kadıköy": 0,
     "Technical & Legal": 0,
-    "Fashion & Luxury": 2
+    "Fashion & Luxury": 1
   },
   "coverage": {
     "Art & Exhibitions": {
@@ -35,9 +35,9 @@
       "targetMet": true
     },
     "Exhibitions": {
-      "count": 4,
+      "count": 1,
       "target": 4,
-      "targetMet": true
+      "targetMet": false
     },
     "Galleries & Museums": {
       "count": 5,
@@ -50,7 +50,7 @@
       "targetMet": true
     },
     "Construction": {
-      "count": 0,
+      "count": 1,
       "target": 5,
       "targetMet": false
     },
@@ -70,13 +70,85 @@
       "targetMet": false
     },
     "Fashion & Luxury": {
-      "count": 2,
+      "count": 1,
       "target": 3,
       "targetMet": false
     }
   },
-  "total": 22,
+  "total": 19,
   "articles": [
+    {
+      "id": "be2646273f86dce2758e",
+      "category": "Construction",
+      "source": "Engineering News-Record",
+      "sourceDomain": "enr.com",
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "url": "https://www.enr.com/articles/64572-deep-foundations-anchor-tampas-pendry-tower",
+      "image": "https://www.enr.com/ext/resources/Issues/TXSE/2026/December/TXSE-DigPendryTower-Dec2026-6.jpg?height=635&t=1797625113&width=1200",
+      "originalTitle": "Deep Foundations Anchor Tampa’s Pendry Tower - Engineering News-Record",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 75,
+      "technicalValue": 85,
+      "brandFit": 80,
+      "title": "Deep Foundations and Engineering Challenges Shape Construction of Tampa's Pendry Tower",
+      "excerpt": "Construction crews on the 39-story Pendry Tower project in Tampa faced subterranean karst formations, an active artesian spring, and a tight site footprint. The approximately $413-million luxury hotel and residence development is anticipated to be completed in the summer of 2027.",
+      "content": "Rising along Tampa's Riverwalk, the 39-story Pendry Tower and Residences project required 232 drilled shafts extending as deep as 284 ft below grade to overcome subsurface geological challenges during subterranean work. Developed by Two Roads Development, the project features Coastal Construction as the general contractor, with Arquitectonica as design architect, Adache Group Architects as architect-of-record, and DeSimone Consulting Engineering as structural engineer. Construction began in August 2023, with completion anticipated in summer 2027. A large karst formation beneath the southern portion of the property and an active artesian spring complicated the maintenance of stable excavations. Through solutions developed with Bauer Foundation Corp. and Langan, crews utilized significantly more permanent steel casing than anticipated. To manage groundwater, contractors deployed wellpoint systems, additional wells, and diesel-powered pumps. Two 8-ft-thick concrete mat foundations constructed about 17 ft below grade required more than 5,600 cu yd of 8,000-psi concrete. Water was circulated through embedded pipes to control heat generated during cement hydration. Due to severe spatial restrictions on the waterfront site, material staging relied on incorporating a traffic lane of Ashley Drive into the logistics plan. Having topped out last October, the tower's exterior envelope involves more than 50 work zones across over 10 trades."
+    },
+    {
+      "id": "27c0e7ead6e075628d60",
+      "category": "Architecture & Design",
+      "source": "ArchDaily",
+      "sourceDomain": "archdaily.com",
+      "publishedAt": "2026-12-20T07:30:00.000Z",
+      "url": "https://www.archdaily.com/1190258/a-year-of-climate-extremes-designing-for-resilience-in-2026",
+      "image": "https://images.adsttc.com/media/images/6b20/7e9f/8038/6a03/8482/847b/large_jpg/architecture-in-an-age-of-climate-extremes-designing-for-resilience-in-2026_5.jpg?1797291685",
+      "originalTitle": "A Year of Climate Extremes: Designing for Resilience in 2026 - ArchDaily",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 90,
+      "brandFit": 85,
+      "title": "Designing for Environmental Resilience Amid 2026 Climate Extremes",
+      "excerpt": "Facing extreme heat, floods, and environmental pressures, architects are rethinking spatial organization, passive design principles, and coastal infrastructure to build climate resilience.",
+      "content": "As extreme heat, floods, prolonged drought, and wildfires challenge the built environment, architects are reconsidering environmental design strategies. Projects published in 2026 demonstrate how resilience informs spatial configuration, building envelopes, material selection, and landscape integration. Passive cooling strategies rely on sectional organization to establish continuous ventilation pathways without heavy mechanical dependence. In Coimbatore, India, the Splitscape Residence uses two courtyards and operable skylights to drive the stack effect, drawing air through lower openings. In Maharashtra, Anthill House adopts passive ventilation principles inspired by anthills, utilizing brick jaali walls and shaded cavities. According to its architects, the Bee Hive Residence by Wallmakers employs a double roof with an air gap beneath exterior terracotta tiles that reduces peak summer indoor temperatures by at least 8°C. Along waterways, adaptive flood resilience replaces rigid defenses with flexible structures. The Floating Cultural Center El Embarcadero in Babahoyo, Ecuador, uses a floating platform and mooring systems to adapt to seasonal river fluctuations, housing community and educational facilities. Urban waterfront masterplans in Surat and New Orleans similarly integrate public landscapes with dynamic ecological and hydrological processes."
+    },
+    {
+      "id": "6350691d150c46517aad",
+      "category": "Art & Exhibitions",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "url": "https://www.artnews.com/art-news/artists/alex-da-corte-stop-motion-animation-opera-the-party-marisol-1234811076/",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/WhoIsThere_13.jpg?w=1024",
+      "originalTitle": "How Alex Da Corte Reimagined Marisol’s ‘The Party’ as a Stop-Motion Animation Opera - ARTnews.com",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 80,
+      "technicalValue": 40,
+      "brandFit": 90,
+      "title": "Alex Da Corte Reimagines Marisol's Sculpture as a Stop-Motion Opera",
+      "excerpt": "Artist Alex Da Corte has transformed Marisol's 1965-66 sculpture installation The Party into a three-act stop-motion animated opera on view at the Buffalo AKG Art Museum.",
+      "content": "Artist Alex Da Corte has reimagined Marisol's iconic 1965-66 sculpture installation The Party as a three-act stop-motion animated opera spanning nearly 90 minutes. The work is currently on view at the Buffalo AKG Art Museum, the institution designated to receive Marisol's estate following her death, prior to a scheduled presentation at the Philadelphia Museum of Art. Developed over six years, the project faithfully recreates Marisol's 15 figures at a one-third scale, resulting in sculptures measuring roughly 18 inches tall. A key alteration in the film involves substituting casts of Marisol's face with casts of Da Corte's face. Within the animation, the figures glide, move their limbs, and sing an opera primarily performed in Spanish. Composer Austin Fisher collaborated with Da Corte on the musical score, while Buffalo AKG artistic director Cathleen Chaffey served as curator for the presentation. The production team utilized meticulous stop-motion framing techniques to capture fluid movements. The work pays homage to Marisol's artistic legacy while drawing upon Da Corte's personal familial connections and childhood experiences in Venezuela."
+    },
+    {
+      "id": "3a0bc69ba90e8b514ff2",
+      "category": "Architecture & Design",
+      "source": "Architectural Record",
+      "sourceDomain": "architecturalrecord.com",
+      "publishedAt": "2026-12-18T11:13:47.000Z",
+      "url": "https://www.architecturalrecord.com/articles/18594-peter-zumthor-completes-a-trio-of-new-buildings-at-switzerlands-beyeler-foundation",
+      "image": "https://www.architecturalrecord.com/ext/resources/news/2026/%2ADecember/Foundation-Beyeler/04_Fondation-Beyeler_Ensemble_2583_Iwan-Baan.jpg?height=635&t=1797638385&width=1200",
+      "originalTitle": "Peter Zumthor Completes a Trio of New Buildings at Switzerland’s Beyeler Foundation - Architectural Record",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 92,
+      "technicalValue": 88,
+      "brandFit": 95,
+      "title": "Peter Zumthor Completes Three New Buildings at Switzerland’s Beyeler Foundation",
+      "excerpt": "Architect Peter Zumthor has expanded the capacity of the Beyeler Foundation in Riehen, Switzerland, by completing three new structures comprising a museum building, an auditorium, and administrative offices.",
+      "content": "The Beyeler Foundation in Riehen, Switzerland, has inaugurated three new structures designed by architect Peter Zumthor. Developed over a decade, the new ensemble includes the Erlen Torhaus four-story office building, a multipurpose garden pavilion functioning as an auditorium, and the Wyss Museum housing new exhibition galleries. To facilitate the expansion, the institution acquired a neighboring 1823 English-style garden and raised $140 million to cover acquisition, construction, and initial operating costs. The Wyss Museum utilizes massive rammed-concrete walls and organizes its galleries vertically across three levels. While the project exhibits high standards of Swiss craftsmanship and brings natural daylight into the exhibition spaces, it has elicited mixed critical reactions regarding its material volume and large-scale architectural presence."
+    },
     {
       "id": "600a9331f5aab13c2c9c",
       "category": "Architecture & Design",
@@ -126,10 +198,10 @@
       "contentMode": "full-source",
       "editorialScore": 85,
       "technicalValue": 40,
-      "brandFit": 85,
-      "title": "Manga and Anime Exhibitions Gain Major Museum Interest Worldwide",
-      "excerpt": "Manga and anime are gaining formal art-world recognition through major museum exhibitions spanning from New York to Hong Kong, while works also achieve high auction prices.",
-      "content": "Rooted in Japanese illustrated storytelling traditions, manga and anime have gained formal institutional recognition through major exhibitions staged by museums around the world. Cultural institutions in cities such as New York, London, Paris, Singapore, and Tokyo have organized dedicated shows, while related works have also attracted buyers at auction. In 2019, the British Museum staged a major manga exhibition that drew 184,334 visitors during its three-month run, attracting the institution's youngest-ever major audience at the time. Similarly, the Art of Manga exhibition recorded strong attendance during its runs at the de Young Museum in San Francisco and the Brooklyn Museum. Christie's has also held online auctions dedicated to Japanese subculture, generating successful sales that exceeded presale estimates. Curators and institutional experts attribute this global trend to a generational shift, noting that individuals who grew up with these narrative art forms are now active as artists, curators, and collectors within the art world. Museums such as M+ and Asia Society Texas highlight that these visual culture forms offer powerful avenues for exploring contemporary issues including identity, technology, and environmental concerns."
+      "brandFit": 80,
+      "title": "Manga and Anime Gain Major Institutional Recognition in Global Museums",
+      "excerpt": "Manga and anime are gaining increased recognition in the art world through museum exhibitions and high-profile auction sales across the globe, reflecting a broader shift in institutional attitudes.",
+      "content": "Manga and anime continue to secure institutional recognition through major museum exhibitions staged from New York to Hong Kong, while also achieving notable sales at auction houses. Rooted in Japan's illustrated storytelling traditions, modern manga emerged in the late 19th and early 20th centuries, alongside the parallel development of anime as a globally influential cultural phenomenon. Individuals who grew up with these narrative art forms now occupy key roles across the art world as artists, curators, collectors, and consumers. A watershed moment occurred in 2019 when the British Museum staged a major manga exhibition that drew its youngest-ever audience at the time. Subsequent institutional presentations have been mounted by venues such as Singapore's ArtScience Museum, Paris's Musée Guimet, Tokyo's National Art Center, and the Lucas Museum of Narrative Art in Los Angeles. Exhibitions like the one featuring Oscar Chan Yik-long at Hong Kong's M+ museum highlight the ongoing integration of these visual traditions into contemporary fine art spaces. Meanwhile, online auctions hosted by Christie's featuring Japanese subculture items have consistently outperformed initial presale estimates. Curators note that these narrative forms offer powerful frameworks for exploring pressing societal questions regarding identity, technology, and spirituality."
     },
     {
       "id": "12efe6702e79a5ee8fd3",
@@ -143,11 +215,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 80,
-      "technicalValue": 60,
-      "brandFit": 75,
-      "title": "European Commission Discourages Russian Participation in 2027 Venice Architecture Biennale",
-      "excerpt": "The European Commission extended sanctions against Russia for three years and expressed its hope that the country will not participate in the 2027 Venice Architecture Biennale.",
-      "content": "The European Commission announced the extension of sanctions against Russia for another three years. This move could potentially impact Russia's ability to show at the 2027 Venice Architecture Biennale and the subsequent 2028 art exhibition. Kaja Kallas, vice president of the European Commission, stated during a press conference that she hopes Russians will not participate in next year's Venice Biennale, adding they should not present their culture while killing civilians daily. Russia previously mounted a controversial national pavilion at the 2026 Biennale, which closed after the press preview and prompted the European Commission to pull a $2.3 million grant. Despite intense pushback and artist protests, Biennale leadership stood by its decision, arguing that no state recognized in Italy can be ejected. A spokesperson for Russia's culture ministry did not respond to requests for comment."
+      "technicalValue": 50,
+      "brandFit": 85,
+      "title": "European Union Aims to Keep Russia Out of 2027 Venice Architecture Biennale",
+      "excerpt": "The European Commission has extended sanctions against Russia for 3 years, a move that could potentially impact the nation's participation in the 2027 Venice Architecture Biennale.",
+      "content": "The European Commission announced the extension of sanctions against Russia for an additional 3 years. This decision could potentially impact the period covering the 2027 Venice Architecture Biennale and the 2028 Art Biennale. Russia mounted its first national pavilion at the 2026 Venice Biennale since the 2022 invasion of Ukraine, touching off a major controversy. Despite the pavilion closing after the press preview, the European Commission pulled a $2.3 million grant to the Biennale. Artists protested during the opening, and an Italian culture official contended that Putin had won. Biennale head Pietrangelo Buttafuoco defended the decision, arguing that art had won instead. European Commission Vice President Kaja Kallas stated during a press conference that she hopes Russians do not participate in next year's Biennale, adding that they should not present their culture while civilians are being killed daily. A spokesperson for Russia's culture ministry did not respond to a request for comment."
     },
     {
       "id": "fd90b0214df12b2e8fdd",
@@ -178,30 +250,12 @@
       "originalTitle": "stefano boeri wraps 1980s brussels office building in 3,000 plants - Designboom",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 92,
+      "editorialScore": 88,
+      "technicalValue": 85,
       "brandFit": 90,
-      "title": "1980s Brussels Office Building Transformed into Green Residential Complex",
-      "excerpt": "A 1980s office building in Sint-Lambrechts-Woluwe, Brussels, is being transformed by Stefano Boeri Architetti into Villa Verde, a residential complex featuring 54 apartments and a planted facade.",
-      "content": "In Sint-Lambrechts-Woluwe, Brussels, a 1980s office building is undergoing conversion into Villa Verde, a residential complex designed by Stefano Boeri Architetti. Developed for Triple Living, the project adapts the studio’s Vertical Forest concept to an existing structure by retaining the original framework while converting former workspaces into residential units. The redevelopment yields 54 apartments, ranging from 48-square-meter studios to 110-square-meter homes, with over half featuring dual-aspect layouts for natural cross-ventilation and daylight. The architectural team wrapped the building in a lightweight external structure to support new balconies and loggias. The planting scheme introduces 80 trees, over 549 square meters of shrubs, and approximately 3,327 perennial and climbing plants designed to support biodiversity and improve local microclimates. The landscape extends to shared areas, including a public garden and a resident-accessible rooftop. Environmental systems incorporated into the renovation include solar panels, heat pumps, and a rainwater collection system for facade irrigation. Construction is currently underway, with the first phase having reached roof level."
-    },
-    {
-      "id": "27c0e7ead6e075628d60",
-      "category": "Architecture & Design",
-      "source": "ArchDaily",
-      "sourceDomain": "archdaily.com",
-      "publishedAt": "2026-12-17T07:30:00.000Z",
-      "url": "https://www.archdaily.com/1190258/a-year-of-climate-extremes-designing-for-resilience-in-2026",
-      "image": "https://images.adsttc.com/media/images/6b20/7e9f/8038/6a03/8482/847b/large_jpg/architecture-in-an-age-of-climate-extremes-designing-for-resilience-in-2026_5.jpg?1797291685",
-      "originalTitle": "A Year of Climate Extremes: Designing for Resilience in 2026 - ArchDaily",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 90,
-      "brandFit": 80,
-      "title": "Designing for Climate Resilience: Architectural Strategies in 2026 Projects",
-      "excerpt": "Facing rising extreme temperatures, floods, and climate threats, architects are reconsidering long-term structural resilience by applying passive design principles and local environmental knowledge.",
-      "content": "As extreme heat, floods, droughts, and wildfires increase pressure on the built environment, architects confront environmental control limits. In projects published in 2026, resilience informs fundamental design decisions ranging from spatial configurations to material selections. Designers position passive cooling as an architectural organization principle. In India, projects like Splitscape Residence and Lily Block Residence use courtyards and relocated staircases as ventilation shafts and stack-effect pathways to reduce mechanical cooling reliance. In Maharashtra, Anthill House and Bee Hive Residence utilize perforated walls and double roofs to moderate indoor heat without air conditioning. Regarding flood protection, adaptive approaches accommodate natural fluctuations instead of relying strictly on barriers. In Babahoyo, Ecuador, The Floating Cultural Center El Embarcadero uses a floating platform to adapt to seasonal river changes, while coastal projects in India and the US repurpose existing infrastructure into dynamic public landscapes."
+      "title": "Stefano Boeri Architetti Transforms 1980s Brussels Office Building into Villa Verde",
+      "excerpt": "A 1980s office building in Sint-Lambrechts-Woluwe, Brussels, is being transformed into Villa Verde, a residential complex featuring 54 apartments. The project adapts the studio's Vertical Forest concept to an existing structure.",
+      "content": "In Sint-Lambrechts-Woluwe, Brussels, Stefano Boeri Architetti is transforming a 1980s office building into Villa Verde, a residential complex with 54 apartments. Developed for Triple Living, the project retains the original structural system while converting former workplaces into 54 homes, ranging from 48-square-meter studios to 110-square-meter three-room units that open onto planted balconies and loggias. The design team wraps the building with a lightweight external structure accommodating 80 trees, shrubs, and perennial plants intended to support biodiversity and improve the microculture. The landscape extends into shared areas, including a public garden and a rooftop accessible to residents, alongside a nursery, retail spaces, and new pedestrian routes. The renovation incorporates solar panels, heat pumps, and a rainwater collection system for facade irrigation to reduce environmental impact alongside the retained structure. Construction is currently underway, with the first phase having reached roof level."
     },
     {
       "id": "0f087e9d6ee548b33ea2",
@@ -312,24 +366,6 @@
       "content": "Painted around 1598 and 1599 by Camillo Procaccini, the lunette-shaped Descent into Limbo has entered the collection of the National Gallery in London. Measuring 55.2 by 111.6 centimeters, the oil-on-wood panel was accepted under the Cultural Gifts Scheme and allocated to the gallery. The painting originally belonged to the charterhouse in Pavia before monastic properties were confiscated during the Napoleonic era, later resurfacing on the Italian art market in 2017. Depicting Christ descending into the realm of the dead to liberate the patriarchs, the composition reflects the Counter-Reformation ideals advocated by Milan's Archbishop Carlo Borromeo. Its horizontal format echoes the original architectural setting above the sacristy door in Pavia. The gallery has constructed a bespoke frame mimicking the dark tones and patterns of the charterhouse's surviving woodcarvings. The work now hangs in Room 6, complementing other pieces from the monastery already held in the institution's collection."
     },
     {
-      "id": "21c62fc7b51858809631",
-      "category": "Architecture & Design",
-      "source": "Designboom",
-      "sourceDomain": "designboom.com",
-      "publishedAt": "2026-12-13T08:45:39.000Z",
-      "url": "https://www.designboom.com/design/160-water-filled-terracotta-vessels-steel-frames-historic-doha-courtyard-cool-ing-pots-cruz-atelier/",
-      "image": "https://www.designboom.com/twitterimages/uploads/2026/12/doha-biennial-cool-ing-pots-cruz-atelier-passive-evaporative-cooling-pavilion-designboom-1200-1.jpg",
-      "originalTitle": "160 water-filled terracotta vessels on steel frames passively cool historic doha courtyard - Designboom",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 90,
-      "brandFit": 85,
-      "title": "Terracotta Canopy Cools Historic Doha Courtyard Using Traditional Methods",
-      "excerpt": "Installed in a historic Doha courtyard, a temporary pavilion features 160 terracotta vessels sourced from Iranian artisan workshops and a steel framework. The installation lowers surface temperatures through water evaporation.",
-      "content": "Installed in a courtyard within Doha’s historic Fereej Al Asmakh neighborhood for the Public Design Commission of the Design Doha Biennial 2026, a temporary pavilion titled Cool-ing Pots translates traditional passive cooling methods into a public structure. Designed by Haitam Daoudi and Oscar Cruz, the installation scales up terracotta water vessels into an architectural canopy of 160 unglazed pots suspended on a lightweight steel framework. Sourced from surplus stock across multiple artisan workshops in Iran, the vessels vary in height, diameter, tone, and surface texture. Filled with water, the porous clay allows moisture to seep through and evaporate, lowering the surface temperature of the pots by approximately 15°C below surrounding courtyard surfaces. Fabricated by Qatar Stainless Steel, the modular frame uses slender pipes and ring cradles engineered so each handmade pot can settle into balance. Spatially divided into three structural zones modeled on traditional urbanism, the pavilion features The Forest acting as a dense perimeter screen, The Walkway linking sequential modules, and The Chamber opening into an open-air majlis with geometric carpets laid on the floor to insulate against ground heat."
-    },
-    {
       "id": "cd0a4a9b8499de17299d",
       "category": "Galleries & Museums",
       "source": "The National Gallery, London",
@@ -366,24 +402,6 @@
       "content": "Choreographer Dam Van Huynh presents Poster for Peace, a three-hour durational performance installation staged at V&A East Storehouse. Bringing together contemporary dance, visual arts, and sound, the work establishes a space for reflection on peace. Drawing on the creator's personal history of displacement and research from a 2025 residency, the piece features a large-scale physical installation incorporating a real parachute. The performance investigates themes of community, dialogue, and human connection. Developed through the Van Huynh Company, the project includes contributions from sound artists Lucia H Chung and Michael Picknett alongside vocalist Elaine Mitchener. Public funding support was provided by Arts Council England through the National Lottery, with additional backing from the Robert Rauschenberg Foundation, Wan Sha Performing Arts Center, Certain Blacks, and Centre 151."
     },
     {
-      "id": "72241a2c62631db621d4",
-      "category": "Art & Exhibitions",
-      "source": "ARTnews.com",
-      "sourceDomain": "artnews.com",
-      "publishedAt": "2026-12-11T20:33:43.000Z",
-      "url": "https://www.artnews.com/art-news/reviews/guggenheim-abu-dhabi-review-frank-gehry-1234810348/",
-      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Guggenheim-Abu-Dhabi-Architecture-5.jpg?w=1024",
-      "originalTitle": "Finally Open After 20 Years, the Guggenheim Abu Dhabi Leaves Art to Visitors ‘On Their Own Terms’ - ARTnews.com",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 70,
-      "brandFit": 95,
-      "title": "Frank Gehry-Designed Guggenheim Abu Dhabi Opens on Saadiyat Island",
-      "excerpt": "After a 20-year development process, the Frank Gehry-designed Guggenheim Abu Dhabi has opened on Saadiyat Island. As the foundation's largest museum, the institution features a collection of over 1,300 works dating from the 1960s onward.",
-      "content": "Designed by the late architect Frank Gehry, the Guggenheim Abu Dhabi has officially opened to the public on Saadiyat Island. Spanning approximately 900,000 square feet with about 125,000 square feet of interior exhibition space, it stands as the largest museum within the foundation's four-museum network. Inaugural director Valerie Hillings stated that the collection, assembled since 2009, comprises over 1,300 works, with roughly 500 on view in thematic galleries. The building's architecture features ten conical structures constructed from stainless steel mesh, onyx, and glass, modeled after traditional regional wind towers known as barjeel. The inaugural exhibition, titled \"Al-Qurm (The Mangroves)\" and developed by Carolin Köchling alongside seven other curators, uses mangrove ecosystems as an analytical framework for the institution. According to Department of Culture and Tourism officials, 98 percent of the exhibited works are owned by the museum, which falls under the department's purview. Stephanie Rosenthal, director of the Guggenheim Abu Dhabi Project, helped steer the final years of planning before her upcoming departure next spring to assume the role of artistic director at the Museum Boijmans Van Beuningen in Rotterdam."
-    },
-    {
       "id": "7038bd80c0c511570405",
       "category": "Galleries & Museums",
       "source": "Victoria and Albert Museum",
@@ -400,78 +418,6 @@
       "title": "V&A Photography Team Selects Favourite Photobooks of the Year",
       "excerpt": "The Victoria and Albert Museum photography team reflects on the standout photobook releases and underlying editorial projects of the year.",
       "content": "As the year draws to a close, the Victoria and Albert Museum photography team has highlighted a selection of notable photobook releases. Among the featured publications is Poulomi Basu's Ecdysis, which addresses reproductive health politics. Crofton Black and Edmund Clark's Cosmopolemos combines two decades of US Department of Defense spending data with Pentagon imagery. Victor Wedderburn's previously unseen archive documenting working-class life in Bradford has been published by Trolley Books. Sunil Gupta and Steve Dodd's correspondence is examined in I Call You My Love. Raisan Hameed compiles Google Street View images of Mosul in Pixel of Memories, while Francesco Gioia's monograph We Have Learned to Distrust Images champions analogue processes against digital manipulation. Finally, Katerina Angelopoulou presents The Fumes of Mars, documenting the aftermath of wildfires in Greece."
-    },
-    {
-      "id": "8698de8efba53466ca84",
-      "category": "Exhibitions",
-      "source": "White Cube",
-      "sourceDomain": "whitecube.com",
-      "publishedAt": "2026-12-06T08:00:00.000Z",
-      "url": "https://www.whitecube.com/art-fairs/art-basel-miami-beach-2026",
-      "image": "https://white-cube.transforms.svdcdn.com/production/uploads/Art-Fairs/2026/Art-Basel-Miami-Beach/ABMB-Header-2.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1795185468&s=8535300a2ddab66a43b0049695e4e933",
-      "originalTitle": "Art Basel Miami Beach 2026 - White Cube",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 75,
-      "technicalValue": 60,
-      "brandFit": 85,
-      "title": "White Cube Presents Works at Art Basel Miami Beach",
-      "excerpt": "The White Cube gallery presents works by award-winning artists and international names at its stand in the Miami Beach Convention Center.",
-      "content": "White Cube presents a diverse selection at Stand C8 within the Miami Beach Convention Center during Art Basel Miami Beach. The presentation features works by 2026 Art Basel Awards medallists Theaster Gates, Julie Mehretu and Howardena Pindell, alongside artists such as Mark Bradford, Carroll Dunham, Cai Guo-Qiang, Julie Curtiss, Gilbert & George, David Hammons, Richard Hunt, Liu Wei, Doris Salcedo and Danh Vo. The gallery highlights its upcoming international programme through these exhibitions. Additionally, White Cube Seoul is staging the first solo exhibition in South Korea by Theaster Gates, while White Cube New York displays a major exhibition of works by Doris Salcedo. Elsewhere, a year-long installation of works by Isamu Noguchi remains on view at Lever House in New York. Following her solo presentation for the Peru Pavilion at the Venice Biennale, Sara Flores is scheduled for an exhibition at White Cube Hong Kong. Museum exhibitions featured in the wider programme include presentations by Howardena Pindell at Dia Beacon and Ibrahim Mahama at Fondation Cartier."
-    },
-    {
-      "id": "b0f739263998f907e787",
-      "category": "Exhibitions",
-      "source": "Art Basel",
-      "sourceDomain": "artbasel.com",
-      "publishedAt": "2026-12-05T16:19:36.000Z",
-      "url": "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1",
-      "image": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_500/https://d2u3kfwd92fzu7.cloudfront.net/asset/news/Frame_36__3_.png",
-      "originalTitle": "Art Basel announces further highlights of its 2026 Miami Beach edition - Art Basel",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 70,
-      "brandFit": 90,
-      "title": "Art Basel Announces Further Highlights of Its 2026 Miami Beach Edition",
-      "excerpt": "Art Basel announced newly revealed presentations in the Galleries sector and further highlights for its upcoming Miami Beach edition, taking place from December 4 to 6, 2026.",
-      "content": "Taking place at the Miami Beach Convention Center from December 4 to 6, 2026, Art Basel Miami Beach brings together 272 exhibitors from more than 40 countries and territories. The fair announced further highlights, including new presentations in the Galleries sector, institutional initiatives, and the Conversations program. Mendes Wood DM presents Rosana Paulino's bronze sculpture created for the Venice Biennale, while Gladstone exhibits Wangechi Mutu's monumental bronze sculpture alongside a photograph by Carrie Mae Weems. David Kordansky Gallery features works by Rashid Johnson and Huma Bhabha. Mariane Ibrahim presents pieces exploring personal memory through artists like Lorraine O'Grady and Clotilde Jiménez. Spinello Projects marks its twentieth anniversary with an immersive environment featuring Miami-based artists. Ortuzar and Crèvecœur present a joint booth, and OMR unites 18 international artists and collectives. Nina Johnson exhibits a surrealist garden setup, alongside presentations by Edel Assanti, Ryan Lee, and various other international galleries."
-    },
-    {
-      "id": "067e9c194943c9f7170b",
-      "category": "Fashion & Luxury",
-      "source": "WWD",
-      "sourceDomain": "wwd.com",
-      "publishedAt": "2026-12-04T21:00:00.000Z",
-      "url": "https://wwd.com/business-news/business-features/british-solaro-fabric-italian-craftsmanship-1239475892/",
-      "image": "https://wwd.com/wp-content/uploads/2026/12/Mark-Dunsford-Francesco-Barberis-Canonico.jpg?w=1000&h=563&crop=1",
-      "originalTitle": "British Style Meets Italian Craftsmanship - WWD",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 85,
-      "brandFit": 88,
-      "title": "Vitale Barberis Canonico Reinterprets Harrison’s Solaro Fabric with Italian Craftsmanship",
-      "excerpt": "Vitale Barberis Canonico and Harrisons have partnered to reinterpret the iconic Solaro fabric, blending British textile heritage with Italian craftsmanship across two distinct cloth versions.",
-      "content": "United by a mutual passion for textile excellence, Vitale Barberis Canonico is reinterpreting Harrisons's The Original Solaro fabric through an Italian craftsmanship and elegance-focused lens. Francesco Barberis Canonico, creative director of the project, noted that Solaro originated in Britain in the early 20th century to protect soldiers in tropical climates from the sun. The partnership introduces two versions of Solaro Made in Italy: one with a fuller body closely aligned with tradition and another lighter version for a contemporary feel. By merging British textile heritage with Italian sensitivity to handle, color, and finish, the collaboration updates the iconic fabric while preserving its distinctive iridescent character. The resulting cloths are designed for ease of wear, functioning as tailored suits or separate jackets suitable for both urban and outdoor settings."
-    },
-    {
-      "id": "0f9db974d996e9336157",
-      "category": "Exhibitions",
-      "source": "Art Basel",
-      "sourceDomain": "artbasel.com",
-      "publishedAt": "2026-12-04T07:41:56.000Z",
-      "url": "https://www.artbasel.com/stories/art-basel-reveals-2026-gold-awardees-at-second-annual-awards-night",
-      "image": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_500/https://d2u3kfwd92fzu7.cloudfront.net/asset/news/Frame_2_3-1.png",
-      "originalTitle": "Art Basel reveals 2026 Gold Awardees at second annual Awards Night hosted by Swizz Beatz - Art Basel",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 75,
-      "technicalValue": 40,
-      "brandFit": 80,
-      "title": "Art Basel Unveils 2026 Gold Awardees in Miami Beach",
-      "excerpt": "The second annual Art Basel Awards Night revealed the 2026 Gold Awardees, recognizing 11 recipients across nine categories. Howardena Pindell received the Icon Gold Award.",
-      "content": "Presented in partnership with BOSS at the Frank Gehry-designed New World Center, the second annual Art Basel Awards Night announced the 2026 Gold Awardees. Hosted by Grammy Award-winning producer Kasseem “Swizz Beatz” Dean and featuring a performance by musician 070 Shake, the ceremony recognized 11 Gold Awardees representing artists, organizations, and cultural practitioners across nine categories. The 2026 Gold Awardees include Farah Al Qasimi and Precious Okoyomon in the Emerging Artists category, Apichatpong Weerasethakul and Julie Mehretu in Established Artists, and Howardena Pindell as the Icon Artist. Additional recipients include Sumayya Vally as Cross-Disciplinary Creator, The Brick, Los Angeles as Museum and Institution, Siddhartha Mitter as Media and Storyteller, Teiger Foundation as Patron, Independent Curators International as Allies, and Azu Nwagbogu as Curator. Gold Awards in the artist categories provide a total of USD 250,000 annually in honorariums and philanthropic gifts. The ceremony also marked the presentation of the second BOSS Award for Outstanding Achievement to Diego Marcon, recognizing work that has made a significant impact beyond contemporary art. Honorees received handmade blown-glass trophies designed by Swiss architect Jacques Herzog."
     }
   ]
 }

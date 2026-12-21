@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "tr",
-  "generatedAt": "2026-12-18T09:54:09.369Z",
+  "generatedAt": "2026-12-21T10:56:33.117Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -19,14 +19,14 @@
   ],
   "categoryCounts": {
     "Art & Exhibitions": 5,
-    "Exhibitions": 4,
+    "Exhibitions": 1,
     "Galleries & Museums": 5,
     "Architecture & Design": 6,
-    "Construction": 0,
+    "Construction": 1,
     "Urban Transformation": 0,
     "Kadıköy": 0,
     "Technical & Legal": 0,
-    "Fashion & Luxury": 2
+    "Fashion & Luxury": 1
   },
   "coverage": {
     "Art & Exhibitions": {
@@ -35,9 +35,9 @@
       "targetMet": true
     },
     "Exhibitions": {
-      "count": 4,
+      "count": 1,
       "target": 4,
-      "targetMet": true
+      "targetMet": false
     },
     "Galleries & Museums": {
       "count": 5,
@@ -50,7 +50,7 @@
       "targetMet": true
     },
     "Construction": {
-      "count": 0,
+      "count": 1,
       "target": 5,
       "targetMet": false
     },
@@ -70,13 +70,85 @@
       "targetMet": false
     },
     "Fashion & Luxury": {
-      "count": 2,
+      "count": 1,
       "target": 3,
       "targetMet": false
     }
   },
-  "total": 22,
+  "total": 19,
   "articles": [
+    {
+      "id": "be2646273f86dce2758e",
+      "category": "Construction",
+      "source": "Engineering News-Record",
+      "sourceDomain": "enr.com",
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "url": "https://www.enr.com/articles/64572-deep-foundations-anchor-tampas-pendry-tower",
+      "image": "https://www.enr.com/ext/resources/Issues/TXSE/2026/December/TXSE-DigPendryTower-Dec2026-6.jpg?height=635&t=1797625113&width=1200",
+      "originalTitle": "Deep Foundations Anchor Tampa’s Pendry Tower - Engineering News-Record",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 75,
+      "technicalValue": 85,
+      "brandFit": 80,
+      "title": "Derin Temeller ve Mühendislik Zorlukları Tampa'daki Pendry Kulesi İnşaatını Şekillendiriyor",
+      "excerpt": "Tampa'daki 39 katlı Pendry Tower projesinde inşaat ekipleri, zemin altındaki karst formasyonları, aktif bir artesyen kaynak ve dar bir şantiye alanıyla başa çıkmak zorunda kaldı. Yaklaşık 413 milyon dolarlık lüks otel ve rezidans projesinin 2027 yazında tamamlanması öngörülüyor.",
+      "content": "Tampa'daki Riverwalk boyunca yükselen 39 katlı Pendry Tower ve Residences projesinde, alt yapı çalışmaları sırasında karşılaşılan jeolojik zorluklar nedeniyle 284 feet derinliğe kadar inen 232 adet delme kazık uygulandı. İki yoldan oluşan projenin geliştiricisi Two Roads Development olurken, genel yüklenici Coastal Construction görev üstlendi. Tasarım mimarı Arquitectonica, kayıt mimarı Adache Group Architects ve yapı mühendisi ise DeSimone Consulting Engineering olarak belirlendi. Ağustos 2023'te başlayan inşaatın 2027 yazında tamamlanması bekleniyor. Proje sahasının güney kısmındaki büyük bir karst formasyonu ve aktif bir artesyen kaynak, kazı çalışmalarında kararlılığın korunmasını güçleştirdi. Bauer Foundation Corp. ve Langan ile ortaklaşa geliştirilen çözümler kapsamında beklenenden fazla kalıcı çelik mahfaza kullanıldı. Yeraltı suyuyla mücadele etmek için çevrede kuyu noktası sistemleri, ek kuyular ve dizel motorlu pompalar kuruldu. Yaklaşık 17 feet derinlikte inşa edilen 8 feet kalınlığındaki iki beton temel matı için 8.000 psi basınç dayanımına sahip 5.600 kübik yardadan fazla beton döküldü. Hidratasyon sırasında oluşan ısıyı kontrol etmek amacıyla betonun içerisinden su dolaştırıldı. Şantiye alanının darlığı nedeniyle malzeme depolama kısıtlamaları yaşandı ve Ashley Drive üzerindeki bir şerit lojistik plana dahil edildi. Geçtiğimiz ekim ayında en yüksek noktasına ulaşan kulenin dış cephesinde 50'den fazla çalışma bölgesinde 10'dan fazla imalat kolu görev alıyor."
+    },
+    {
+      "id": "27c0e7ead6e075628d60",
+      "category": "Architecture & Design",
+      "source": "ArchDaily",
+      "sourceDomain": "archdaily.com",
+      "publishedAt": "2026-12-20T07:30:00.000Z",
+      "url": "https://www.archdaily.com/1190258/a-year-of-climate-extremes-designing-for-resilience-in-2026",
+      "image": "https://images.adsttc.com/media/images/6b20/7e9f/8038/6a03/8482/847b/large_jpg/architecture-in-an-age-of-climate-extremes-designing-for-resilience-in-2026_5.jpg?1797291685",
+      "originalTitle": "A Year of Climate Extremes: Designing for Resilience in 2026 - ArchDaily",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 90,
+      "brandFit": 85,
+      "title": "2026 Mimarlığında İklim Aşırılıklarına Karşı Dayanıklılık Arayışları",
+      "excerpt": "Aşırı sıcaklıklar, seller ve iklim baskıları altında mimarlar pasif tasarım ilkelerini, mekânsal organizasyonu ve kıyı yapılarını yeniden ele alarak yapısal dayanıklılık arıyor.",
+      "content": "Aşırı sıcaklık, taşkın, kuraklık ve yangınlar yapılı çevre üzerindeki baskıyı artırırken, mimarlar çevresel kontrol sınırlarını yeniden değerlendiriyor. 2026 yılında yayımlanan projelerde dayanıklılık; mekânsal kurgudan yapı kabuğuna, malzeme seçiminden peyzaj entegrasyonuna kadar temel tasarım kararlarını şekillendiriyor. Tasarımlar, pasif soğutma ve yerel iklim bilgilerinden yararlanarak mekanik soğutma bağımlılığını azaltmayı hedefliyor. Örneğin Hindistan'daki Splitscape Residence, iki avlu ve açılabilir tavan pencereleriyle baca etkisi yaratarak havalandırma sağlarken, Maharashtra'daki Anthill House karınca yuvalarının pasif havalandırma mantığından ilham alıyor. Wallmakers imzalı Bee Hive Residence ise dış terrakotta kiremitler altındaki hava boşluklu çift çatı sistemiyle yaz aylarında iç mekan sıcaklığını en az 8°C düşürdüğünü bildiriyor. Su kenarlarında ise kıyı çizgisi ile şehir arasındaki sınır yeniden tanımlanıyor. Ekvador'daki The Floating Cultural Center El Embarcadero, San Pablo Nehri'nin mevsimsel dalgalanmalarına uyum sağlayan yüzen platformuyla kütüphane ve eğitim alanları barındırıyor. Surat ve New Orleans gibi kıyı projeleri ise kamusal alanları ekolojik süreçlerle bütünleştiriyor."
+    },
+    {
+      "id": "6350691d150c46517aad",
+      "category": "Art & Exhibitions",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "url": "https://www.artnews.com/art-news/artists/alex-da-corte-stop-motion-animation-opera-the-party-marisol-1234811076/",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/WhoIsThere_13.jpg?w=1024",
+      "originalTitle": "How Alex Da Corte Reimagined Marisol’s ‘The Party’ as a Stop-Motion Animation Opera - ARTnews.com",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 80,
+      "technicalValue": 40,
+      "brandFit": 90,
+      "title": "Alex Da Corte Marisol'un Eserini Stop-Motion Animasyon Operasına Dönüştürdü",
+      "excerpt": "Sanatçı Alex Da Corte, Marisol'un 1965-1966 tarihli The Party adlı heykel enstalasyonunu Buffalo AKG Art Museum'da sergilenen üç perdeli bir stop-motion animasyon operasına uyarladı.",
+      "content": "Sanatçı Alex Da Corte, Marisol'un 1965 ile 1966 yılları arasında ürettiği The Party adlı ikonik heykel grubunu, yaklaşık 90 dakika süren üç perdeli bir stop-motion animasyon operası olarak yeniden yorumladı. Sanatçının ölümünün ardından koleksiyonunu bıraktığı Buffalo AKG Art Museum'da izleyiciyle buluşan yapıt, daha sonra Philadelphia Museum of Art'a taşınacak. Altı yıllık bir çalışmanın ürünü olan bu projede Da Corte, Marisol'un orijinal 15 figürünü üçte bir ölçekte ve yaklaşık 46 santim boyunda yeniden üretti. Yapımda Marisol'un yüzünün oyuncu kalıpları yerine Da Corte'nin kendi yüzünün kalıpları kullanıldı. Karakterler hareket ediyor, içki bardaklarını sallıyor ve ağırlıklı olarak İspanyolca bir opera seslendiriyor. Besteci Austin Fisher müziklerde Da Corte ile birlikte çalışırken, Buffalo AKG sanat direktörü Cathleen Chaffey eser sunumunun küratörlüğünü üstlendi. Animasyon ekibi, geleneksel stop-motion tekniklerini kullanarak her bir kareyi titizlikle kaydetti. Proje, Da Corte'nin çocukluğunda Venezuela'da bıraktığı ailesine duyduğu özleme ve Marisol'un sanatına duyduğu hayranlığa dayanıyor."
+    },
+    {
+      "id": "3a0bc69ba90e8b514ff2",
+      "category": "Architecture & Design",
+      "source": "Architectural Record",
+      "sourceDomain": "architecturalrecord.com",
+      "publishedAt": "2026-12-18T11:13:47.000Z",
+      "url": "https://www.architecturalrecord.com/articles/18594-peter-zumthor-completes-a-trio-of-new-buildings-at-switzerlands-beyeler-foundation",
+      "image": "https://www.architecturalrecord.com/ext/resources/news/2026/%2ADecember/Foundation-Beyeler/04_Fondation-Beyeler_Ensemble_2583_Iwan-Baan.jpg?height=635&t=1797638385&width=1200",
+      "originalTitle": "Peter Zumthor Completes a Trio of New Buildings at Switzerland’s Beyeler Foundation - Architectural Record",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 92,
+      "technicalValue": 88,
+      "brandFit": 95,
+      "title": "Peter Zumthor İsviçre'deki Beyeler Vakfı İçin Üç Yeni Yapı Tamamladı",
+      "excerpt": "Mimar Peter Zumthor, İsviçre'nin Riehen köyündeki Beyeler Vakfı için aralarında bir sergi binası, bir oditoryum ve idari ofislerin bulunduğu üç yeni yapıyı tamamlayarak kurumun kapasitesini genişletti.",
+      "content": "İsviçre'nin Riehen köyünde faaliyet gösteren Beyeler Vakfı, mimar Peter Zumthor imzasını taşıyan üç yeni yapıyı bünyesine kattı. On yıllık bir süreç sonucunda hayata geçirilen proje; Erlen Torhaus adlı dört katlı ofis yapısını, çok amaçlı bir bahçe pavyonu olarak tasarlanan oditoryum yapısını ve sergi salonlarını barındıran Wyss Müzesi'ni kapsıyor. Vakıf, bu genişleme için komşu parseldeki 1823 tarihli bir İngiliz bahçesini satın alarak arsa alanını büyüttü. Toplam 140 milyon dolarlık bütçeyle finanse edilen projede, Wyss Müzesi binası masif ramlanmış beton duvar teknikleriyle inşa edildi ve dikey kurgulanan üç katlı sergi alanlarıyla dikkat çekti. Mimari yaklaşım bağlamında doğal ışığı içeri alan yapılar, tasarım detayları ve malzeme kalitesiyle öne çıkarken eleştirmenler arasında beton kullanımı ve ölçek boyutunda farklı değerlendirmelere de konu oldu."
+    },
     {
       "id": "600a9331f5aab13c2c9c",
       "category": "Architecture & Design",
@@ -126,10 +198,10 @@
       "contentMode": "full-source",
       "editorialScore": 85,
       "technicalValue": 40,
-      "brandFit": 85,
-      "title": "Manga ve Anime Sergileri Dünya Genelinde Müzelerde İlgi Görüyor",
-      "excerpt": "Manga ve anime, New York'tan Hong Kong'a kadar dünya genelindeki müzelerde düzenlenen büyük sergilerle sanat dünyasından resmi kabul görüyor. Eserler aynı zamanda müzayedelerde yüksek alıcı buluyor.",
-      "content": "Japon illüstrasyon geleneğine dayanan manga ve anime, dünya genelinde müzelerde düzenlenen kapsamlı sergilerle sanat dünyasından resmi kabul görmeye başladı. New York, Londra, Paris, Singapur ve Tokyo'daki kurumlar bu kültürel türe adanmış gösteriler düzenlerken, eserler müzayedelerde de alıcı buluyor. 2019 yılında British Museum tarafından düzenlenen Manga sergisi, üç aylık sürede 184.334 ziyaretçi çekerek kurumun o dönemki en genç kitlesine ulaşmıştı. Benzer şekilde, San Francisco'daki de Young Museum'da ve ardından Brooklyn Museum'da sergilenen Art of Manga etkinliği de yoğun ilgi gördü. Christie's müzayede evi de Japon altkültürüne odaklanan çevrimiçi müzayedeler düzenleyerek bu alandaki başarılı satışlara imza attı. Uzmanlar, bu küresel ilginin arkasında büyüyen nesilsel değişimin yattığını belirtiyor; çocukluklarında bu kültürel formlarla büyüyen nesil artık sanat dünyasında küratör, sanatçı ve koleksiyoner olarak yer alıyor. M+ ve Asia Society Texas gibi kurumlar da bu anlatı sanatının kimlik, teknoloji ve çevre krizi gibi toplumsal konuları ele almak için güçlü bir yol sunduğunu ifade ediyor. Sergi organizatörleri, bu tür etkinliklerin farklı geçmişlere sahip ziyaretçileri çektiğini ve yaratım sürecine ışık tuttuğunu vurguluyor."
+      "brandFit": 80,
+      "title": "Manga ve Anime Kültürü Dünya Çapındaki Müzelerde Geniş Yer Buluyor",
+      "excerpt": "Manga ve anime, dünya genelindeki müze sergileri ve müzayedelerdeki yüksek satış rakamlarıyla sanat dünyasında daha fazla yer edinirken, bu popüler kültür biçimleri kurumsal düzeyde kabul görmeye devam ediyor.",
+      "content": "Manga ve anime, dünyanın dört bir yanındaki müzelerde düzenlenen büyük sergilerle sanat dünyasında kabul görmeye devam ediyor. New York'tan Hong Kong'a uzanan merkezlerde bu görsel kültür biçimlerine adanan etkinlikler izleyiciyle buluşurken, eserler müzayedelerde de dikkat çekici alıcı buluyor. Modern manga, 19 ve 20. yüzyılların dönemeçlerinde ortaya çıkarken, anime ise 20. yüzyıldan itibaren küresel bir fenomene dönüşmüştür. Bu anlatı sanatlarıyla büyüyen nesiller artık sanatçılar, küratörler, koleksiyoncular ve önemli harcama gücüne sahip kültürel tüketiciler olarak sektörde yer almaktadır. British Museum'un 2019 yılında gerçekleştirdiği manga sergisi, kurumun o dönemdeki en genç izleyici kitlesini çekerek önemli bir dönüm noktası oluşturdu. Singapur'daki ArtScience Museum, Paris'teki Musée Guimet, Tokyo'daki National Art Center ve Los Angeles'taki Lucas Museum of Narrative Art gibi kurumlar da benzer sergilere ev sahipliği yaptı. Hong Kong'daki M+ müzesinde sergilenen Oscar Chan Yik-long'un işleri gibi projeler, bu kültürün çağdaş sanat üzerindeki derin etkisini ortaya koymaktadır. Öte yandan Christie's gibi müzayede evleri, anime ve manga temalı çevrim içi satışlarda beklentilerin üzerinde sonuçlar elde etti. Uzmanlar, bu küresel eğilimin kimlik, teknoloji ve çevre krizi gibi toplumsal meseleleri ele almak adına güçlü bir zemin sunduğunu belirtmektedir."
     },
     {
       "id": "12efe6702e79a5ee8fd3",
@@ -143,11 +215,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 80,
-      "technicalValue": 60,
-      "brandFit": 75,
-      "title": "Avrupa Komisyonu Rusya'nın 2027 Venedik Mimarlık Bienali'ne Katılımını Engellemeye Çalışıyor",
-      "excerpt": "Avrupa Komisyonu, Rusya'ya yönelik yaptırımları 3 yıl uzatırken, ülkenin 2027 Venedik Mimarlık Bienali'ne katılmaması yönündeki temennisini dile getirdi.",
-      "content": "Avrupa Komisyonu, Rusya'ya yönelik yaptırımların üç yıl daha uzatıldığını duyurdu. Bu hamlenin, 2027 Venedik Mimarlık Bienali ve 2028 Sanat Bienali sürecinde Rusya'nın katılım kapasitesini etkileyebileceği belirtiliyor. Avrupa Komisyonu Başkan Yardımcısı Kaja Kallas, Rusya'nın gelecek yıl Venedik Bienali'ne katılmamasını umduğunu belirterek sivil ölümlerin yaşandığı bir dönemde kültürlerini sergilemelerine izin verilmemesi gerektiğini ifade etti. Rusya, Ukrayna işgalinden bu yana ilk ulusal pavyonunu 2026 Venedik Bienali'nde açmış ve bu durum tartışmalara yol açmıştı. Basın önizlemesinin ardından kapanan pavyon nedeniyle Avrupa Komisyonu 2,3 milyon dolarlık hibeyi geri çekmişti. Bienal yönetimi ise İtalya'da devlet kabul edilen hiçbir ülkenin dışarıda bırakılamayacağını savunarak kararının arkasında durmuştu. Rusya Kültür Bakanlığı sözcüsü ise konuyla ilgili yorum talebine yanıt vermedi."
+      "technicalValue": 50,
+      "brandFit": 85,
+      "title": "Avrupa Birliği Rusya'yı 2027 Venedik Mimarlık Bienali'nden Uzak Tutmayı Amaçlıyor",
+      "excerpt": "Avrupa Komisyonu, Rusya'ya yönelik yaptırımları 3 yıl uzattı. Bu hamle, ülkenin 2027 Venedik Mimarlık Bienali'ne katılımını etkileyebilir.",
+      "content": "Avrupa Komisyonu, Rusya'ya yönelik yaptırımların süresini 3 yıl daha uzatma kararını duyurdu. Bu kararın, 2027 Venedik Mimarlık Bienali ile 2028 Sanat Bienali dönemini etkileyebileceği belirtiliyor. Rusya, 2022'deki Ukrayna işgalinden bu yana ilk ulusal pavyonunu 2026 Venedik Bienali'nde açmış ve bu durum büyük tartışmalara yol açmıştı. Basın ön gösteriminin ardından kapanan tartışmalı pavyona rağmen Avrupa Komisyonu Bienal'e sağlanan 2,3 milyon dolarlık hibeyi geri çekmişti. Sanatçılar açılışta protestolar düzenlerken, İtalyan bir yetkili Putin'in kazandığını iddia etmişti. Bienal yöneticisi Pietrangelo Buttafuoco ise kararlarını savunarak sanatın kazandığını ifade etmişti. Avrupa Komisyonu Başkan Yardımcısı Kaja Kallas, sivillerin hayatını kaybettiği bir dönemde Rusların kültürlerini sunmalarına izin verilmemesi gerektiğini belirterek gelecek yıl Bienal'e katılmamalarını umduğunu söyledi. Rusya Kültür Bakanlığı sözcüsü ise konuyla ilgili yorum talebine yanıt vermedi."
     },
     {
       "id": "fd90b0214df12b2e8fdd",
@@ -178,30 +250,12 @@
       "originalTitle": "stefano boeri wraps 1980s brussels office building in 3,000 plants - Designboom",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 92,
+      "editorialScore": 88,
+      "technicalValue": 85,
       "brandFit": 90,
-      "title": "Brüksel'deki 1980'lerden Kalma Ofis Binası Yeşil Konut Kompleksine Dönüştürülüyor",
-      "excerpt": "Brüksel'in Sint-Lambrechts-Woluwe bölgesinde bulunan 1980 dönemine ait bir ofis yapısı, Stefano Boeri Architetti tarafından 54 daireli ve bitkilendirilmiş cepheli Villa Verde konut kompleksine dönüştürülüyor.",
-      "content": "Brüksel'in Sint-Lambrechts-Woluwe bölgesinde yer alan 1980'lerden kalma bir ofis yapısı, Stefano Boeri Architetti tarafından Villa Verde adlı konut kompleksine dönüştürülüyor. Triple Living için geliştirilen proje, stüdyonun Dikey Orman konseptini mevcut bir yapıya uyarlayarak orijinal iskeletini koruyor ve eski iş yerlerini meskenlere çeviriyor. Bu dönüşümle birlikte yapı, 48 metrekarelik stüdyolardan 110 metrekarelik üç odalı evlere kadar değişen 54 daireyi barındıracak kapasiteye ulaştırılıyor. Birimlerin yarısından fazlasında doğal havalandırma ve gün ışığı sağlayan çift cepheli plan yer alıyor. Mimari ekip, binanın dışına yeni balkonlar ve loggialar ekleyen hafif bir konstrüksiyon yerleştirdi. Tasarım kapsamında cepheye 80 ağaç, 549 metrekareden fazla çalı ve yaklaşık 3 bin 327 adet tırmanıcı bitki entegre edildi. Peyzaj düzenlemesi, binalar arası ortak alanları, halka açık bir bahçeyi ve sakinlerin kullanımına sunulan çatıyı kapsıyor. Proje genelinde güneş panelleri, ısı pompaları ve yağmur suyu toplama sistemi gibi çevresel önlemler de yer alıyor. Yapım çalışmaları devam eden projenin ilk aşamasında çatı seviyesine ulaşıldığı bildirildi."
-    },
-    {
-      "id": "27c0e7ead6e075628d60",
-      "category": "Architecture & Design",
-      "source": "ArchDaily",
-      "sourceDomain": "archdaily.com",
-      "publishedAt": "2026-12-17T07:30:00.000Z",
-      "url": "https://www.archdaily.com/1190258/a-year-of-climate-extremes-designing-for-resilience-in-2026",
-      "image": "https://images.adsttc.com/media/images/6b20/7e9f/8038/6a03/8482/847b/large_jpg/architecture-in-an-age-of-climate-extremes-designing-for-resilience-in-2026_5.jpg?1797291685",
-      "originalTitle": "A Year of Climate Extremes: Designing for Resilience in 2026 - ArchDaily",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 90,
-      "brandFit": 80,
-      "title": "Mimarlıkta İklim Direnci: 2026 Projelerinde Aşırı Koşullara Uyum Stratejileri",
-      "excerpt": "Artan aşırı sıcaklıklar, seller ve iklim tehditleri karşısında mimarlar, pasif tasarım ilkelerini ve yerel çevresel bilgileri kullanarak yapıların uzun vadeli dayanıklılığını yeniden ele alıyor.",
-      "content": "Aşırı sıcaklıklar, seller, kuraklıklar ve yangınlar yapılı çevre üzerindeki baskıyı artırırken, mimarlar çevresel kontrol sınırlarıyla karşı karşıya kalıyor. 2026 yılında yayımlanan projelerde dirençlilik, mekânsal kurgudan malzeme seçimine kadar temel tasarım kararlarını şekillendiriyor. Tasarımcılar, pasif tasarımı mekan organizasyonunun bir unsuru olarak konumlandırıyor. Hindistan'daki Splitscape Residence ve Lily Block Residence gibi projelerde avlular ve merdiven boşlukları, mekanik soğutmaya olan bağımlılığı azaltan sürekli havalandırma yolları ve baca etkisi yaratmak için kullanılıyor. Maharashtra'daki Anthill House ve Bee Hive Residence gibi yapılarda ise tıkalı ve delikli duvarlar ile çift katlı çatılar, klimalara gerek kalmaksızın iç mekan sıcaklıklarını düşürmeye yardımcı oluyor. Sel koruması alanında ise geleneksel setler yerine doğal dalgalanmaları barındıran yaklaşımlar öne çıkıyor. Ekvador'daki The Floating Cultural Center El Embarcadero, nehir seviyelerindeki mevsimsel değişikliklere uyum sağlayan yüzen bir platform sunarken, Hindistan ve ABD'deki kıyı projeleri eski altyapıları kamusal alanlar olarak yeniden işlevlendiriyor."
+      "title": "Stefano Boeri Architetti, Brüksel'deki 1980'lerden Kalma Ofis Binasını Villa Verde'ye Dönüştürüyor",
+      "excerpt": "Brüksel'in Sint-Lambrechts-Woluwe bölgesinde yer alan 1980'lerden kalma bir ofis binası, 54 daireli Villa Verde konut kompleksine dönüştürülüyor. Proje, stüdyonun Dikey Orman konseptini mevcut bir yapıya uyarlıyor.",
+      "content": "Brüksel'in Sint-Lambrechts-Woluwe bölgesinde, Stefano Boeri Architetti tarafından 1980'lerden kalma bir ofis binası Villa Verde adlı konut kompleksine dönüştürülüyor. Triple Living için geliştirilen projede, binanın orijinal yapısal sistemi korunarak eski çalışma alanları 54 dairelik bir yapıya uyarlanıyor. 48 metrekarelik stüdyolardan 110 metrekarelik üç odalı evlere kadar değişen konutlar, bitkilendirilmiş balkon ve logjialara açılıyor. Tasarım ekibi, dış cepheye ağaçlar, çalılar ve tırmanıcı bitkiler ekleyerek biyoçeşitliliği desteklemeyi ve mikroklimayı iyileştirmeyi amaçlıyor. Peyzaj, bireysel dairelerin ötesine geçerek halka açık bir bahçeye ve sakinlerin erişebileceği bir çatıya uzanıyor. Geniş kapsamlı yeniden geliştirme çalışması kapsamında ayrıca bir kreş, perakende alanları ve bisiklet yolları da projeye dahil ediliyor. Yenileme çalışmaları; güneş panelleri, ısı pompaları ve bitkisel cephelerin sulanmasını sağlayan bir yağmur suyu toplama sistemini içeriyor. Bu önlemler, dönüşümün çevresel etkisini azaltmak amacıyla mevcut yapıyla birlikte çalışıyor. İlk aşaması çatı seviyesine ulaşan projenin inşası devam ediyor."
     },
     {
       "id": "0f087e9d6ee548b33ea2",
@@ -312,24 +366,6 @@
       "content": "İtalyan sanatçı Camillo Procaccini'nin 1598-1599 yıllarında ahşap üzerine yağlı boya olarak yaptığı Araf'tan İniş isimli lunet biçimindeki tablosu Londra'daki National Gallery'de sergilenmeye başlandı. Pavia'daki bir kartoziye ait olan ve Napolyon dönemindeki manastır mülklerine el konulmasından önce kayıt altına alınan eser, 2017 yılında İtalyan sanat piyasasında yeniden gün yüzüne çıktı. Kültür Hediyeleri Programı kapsamında Hükümet aracılığıyla kabul edilerek mübadele edilen 55,2 x 111,6 santimetre boyutlarındaki eser, kurumun 6 numaralı odasında yer alıyor. İsa'nın çarmıha gerilişi ile dirilişi arasında ölüler diyarına inerek ataların ruhlarını özgürleştirmesini konu alan kompozisyon, dönemin Karşı Reformasyon ideallerine dayanıyor. Eserin yatay düzenlemesi, yapının orijinal mimari bağlamına uyum sağlarken, Correggio'nun geceleri işleyen tasvirleriyle diyalog kuruyor. Tablonun güncel çerçevesi, Pavia'daki manastırda bulunan orijinal ahşap oymaların ölçü ve desenleri kopyalanarak hazırlandı."
     },
     {
-      "id": "21c62fc7b51858809631",
-      "category": "Architecture & Design",
-      "source": "Designboom",
-      "sourceDomain": "designboom.com",
-      "publishedAt": "2026-12-13T08:45:39.000Z",
-      "url": "https://www.designboom.com/design/160-water-filled-terracotta-vessels-steel-frames-historic-doha-courtyard-cool-ing-pots-cruz-atelier/",
-      "image": "https://www.designboom.com/twitterimages/uploads/2026/12/doha-biennial-cool-ing-pots-cruz-atelier-passive-evaporative-cooling-pavilion-designboom-1200-1.jpg",
-      "originalTitle": "160 water-filled terracotta vessels on steel frames passively cool historic doha courtyard - Designboom",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 90,
-      "brandFit": 85,
-      "title": "Tarihi Doha Avlusunda Geleneksel Yöntemlerle Serinleme Sağlayan Pişmiş Toprak Kanopi",
-      "excerpt": "Doha'nın tarihi Fereej Al Asmakh mahallesindeki bir avluda sergilenen geçici pavyon, İran'daki zanaatkâr atölyelerinden sağlanan 160 adet pişmiş toprak kap ve çelik iskeletten oluşuyor. Enstalasyon, suyun buharlaşması yoluyla yüzey sıcaklığını düşürüyor.",
-      "content": "Doha'nın tarihi Fereej Al Asmakh mahallesindeki bir avluda, Design Doha Biennial 2026 Kamu Tasarımı Komisyonu için kurulan Cool-ing Pots başlıklı geçici pavyon, geleneksel pasif iklimlendirme yöntemlerini bir araya getiriyor. Haitam Daoudi ve Oscar Cruz tarafından tasarlanan enstalasyon, hafif çelik bir konstrüksiyon üzerine yerleştirilen 160 adet sırsız pişmiş toprak kaptan meydana geliyor. İran'daki birden fazla zanaatkâr atölyesinin artı stoklarından temin edilen çömlekler; yükseklik, çap, renk ve doku bakımından farklılık gösteriyor. Suyla doldurulan gözenekli kil, nemin sızmasına ve buharlaşmasına izin vererek kapların yüzey sıcaklığını çevrelerindekine kıyasla yaklaşık 15 santigrat derece düşürüyor. Qatar Stainless Steel tarafından üretilen modüler çerçeve, her bir el yapımı kabın dengede durmasını sağlayan halka beşikler içeriyor. Mimari yapısı üç farklı gruba ayrılan pavyon; güneş ışığını filtreleyen yoğun bir çevre oluşturan Orman, ardışık modülleri birbirine bağlayan Yürüyüş Yolu ve açık hava majlisine açılan Oda bölümlerinden kuruludur. İç mekandaki zemin, kalıcı bir iz bırakmadan zemin ısı yalıtımı sağlayan geometrik halılarla kaplanmıştır."
-    },
-    {
       "id": "cd0a4a9b8499de17299d",
       "category": "Galleries & Museums",
       "source": "The National Gallery, London",
@@ -366,24 +402,6 @@
       "content": "Koreograf Dam Van Huynh, V&A East Storehouse bünyesinde gerçekleşen Poster for Peace adlı üç saatlik performans enstalasyonuyla izleyici karşısına çıkıyor. Güncel dans, görsel sanatlar ve ses unsurlarını bir araya getiren çalışma, katılımcılara barış üzerine düşünme alanı sunuyor. Sanatçının kendi göç deneyiminden ve 2025 yılındaki Robert Rauschenberg Rezidansındaki araştırmalarından ilham alan eser, gerçek bir paraşütün yer aldığı büyük ölçekli fiziksel bir enstalasyonla destekleniyor. Etkinlik, topluluk olgusunu ve ortak bağ kurma yeteneğini irdelemeyi amaçlıyor. 2008 yılında kurulan Van Huynh Company çatısı altında şekillenen projede, ses sanatçıları Lucia H Chung ve Michael Picknett ile vokalist Elaine Mitchener de yer alıyor. Eser, Arts Council England ve Robert Rauschenberg Vakfı'nın yanı sıra Wan Sha Performing Arts Center, Certain Blacks ve Centre 151 destekleriyle hayata geçirildi."
     },
     {
-      "id": "72241a2c62631db621d4",
-      "category": "Art & Exhibitions",
-      "source": "ARTnews.com",
-      "sourceDomain": "artnews.com",
-      "publishedAt": "2026-12-11T20:33:43.000Z",
-      "url": "https://www.artnews.com/art-news/reviews/guggenheim-abu-dhabi-review-frank-gehry-1234810348/",
-      "image": "https://www.artnews.com/wp-content/uploads/2026/12/Guggenheim-Abu-Dhabi-Architecture-5.jpg?w=1024",
-      "originalTitle": "Finally Open After 20 Years, the Guggenheim Abu Dhabi Leaves Art to Visitors ‘On Their Own Terms’ - ARTnews.com",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 70,
-      "brandFit": 95,
-      "title": "Frank Gehry Tasarımlı Guggenheim Abu Dhabi Saadiyat Adası'nda Ziyarete Açıldı",
-      "excerpt": "Yirmi yıllık sürecin ardından mimar Frank Gehry’nin imzasını taşıyan Guggenheim Abu Dhabi, Saadiyat Adası'nda kapılarını açtı. Vakfın en büyük müzesi olan yapı, 1960'lardan bu yana toplanan 1.300'den fazla esere ev sahipliği yapıyor.",
-      "content": "Mimarlığını Frank Gehry'nin üstlendiği Guggenheim Abu Dhabi, Saadiyat Adası'nda kamuoyuna kapılarını açtı. Yaklaşık 900.000 metrekarelik alana yayılan ve 125.000 metrekarelik iç sergi alanına sahip olan yapı, vakfın dört müzelik ağındaki en büyük tesis konumunda bulunuyor. Müzenin müdürü Valerie Hillings, 2009 yılından bu yana oluşturulan koleksiyonun 1.300'den fazla eserden oluştuğunu ve bunların yaklaşık 500'ünün tematik galerilerde sergilendiğini belirtti. Yapının mimari unsurları arasında, Körfez bölgesindeki geleneksel rüzgar kulelerinden ilham alınarak tasarlanan ve paslanmaz çelik ağ, oniks ile camdan oluşan 10 adet koni yer alıyor. Açılış sergisi olan ve Carolin Köchling ile yedi küratör tarafından hazırlanan \"Al-Qurm (The Mangroves)\", ekosistem teması etrafında şekilleniyor. Abu Dabi Kültür ve Turizm Departmanı'na ait olan müze koleksiyonunun yüzde 98'inin kurum tarafından mülkiyetinde olduğu bildirildi. Açılış sürecinde, müzenin planlama aşamasına liderlik eden projeler direktörü Stephanie Rosenthal da yer aldı. Rosenthal gelecek ilkbaharda Rotterdam'daki Museum Boijmans Van Beuningen'e sanat direktörü olarak geçiş yapacak."
-    },
-    {
       "id": "7038bd80c0c511570405",
       "category": "Galleries & Museums",
       "source": "Victoria and Albert Museum",
@@ -400,78 +418,6 @@
       "title": "V&A Fotoğrafçılık Ekibinin Seçtiği Yılın En İyi Fotoğraf Kitapları",
       "excerpt": "Victoria and Albert Müzesi fotoğraf ekibi, yılın öne çıkan fotoğraf kitaplarını ve bunların arka planındaki editoryal projeleri değerlendirdi.",
       "content": "Victoria and Albert Müzesi fotoğraf ekibi, yılın sonuna yaklaşırken öne çıkan fotoğraf kitaplarını derledi. Listede yer alan yapıtlar arasında, Poulomi Basu'nun kadınların üreme sağlığı politikalarını konu alan Ecdysis adlı kitabı dikkat çekiyor. Crofton Black ve Edmund Clark tarafından hazırlanan Cosmopolemos ise ABD Savunma Bakanlığı'nın iki on yıllık harcama verilerini Pentagon fotoğraflarıyla bir araya getiriyor. Victor Wedderburn'ün Bradford'daki işçi sınıfı yaşamını belgeleyen arşivi Trolley Books tarafından yayımlandı. Sunil Gupta ve Steve Dodd'un mektuplaşmalarını içeren I Call You My Love adlı çalışma da listede yer alıyor. Raisan Hameed'in Musul'daki Google Street View görüntülerinden derlediği Pixel of Memories ve Francesco Gioia'nın dijital manipülasyona karşı analog süreçleri savunan monografisi okuyucuyla buluştu. Son olarak Katerina Angelopoulou, Yunanistan'daki orman yangınlarını konu alan The Fumes of Mars kitabıyla listede yer aldı."
-    },
-    {
-      "id": "8698de8efba53466ca84",
-      "category": "Exhibitions",
-      "source": "White Cube",
-      "sourceDomain": "whitecube.com",
-      "publishedAt": "2026-12-06T08:00:00.000Z",
-      "url": "https://www.whitecube.com/art-fairs/art-basel-miami-beach-2026",
-      "image": "https://white-cube.transforms.svdcdn.com/production/uploads/Art-Fairs/2026/Art-Basel-Miami-Beach/ABMB-Header-2.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1795185468&s=8535300a2ddab66a43b0049695e4e933",
-      "originalTitle": "Art Basel Miami Beach 2026 - White Cube",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 75,
-      "technicalValue": 60,
-      "brandFit": 85,
-      "title": "White Cube, Art Basel Miami Beach Fuarında Eserler Sergiliyor",
-      "excerpt": "White Cube galerisi, Miami Beach Kongre Merkezi'ndeki standında ödüllü sanatçıların ve uluslararası isimlerin eserlerini sanatseverlerle buluşturuyor.",
-      "content": "White Cube, Florida'daki Miami Beach Kongre Merkezi'nde yer alan C8 numaralı standında Art Basel Miami Beach kapsamında geniş bir seçki sunuyor. Sergi, 2026 Art Basel Ödülü sahipleri olan Theaster Gates, Julie Mehretu ve Howardena Pindell'in yanı sıra Mark Bradford, Carroll Dunham, Cai Guo-Qiang, Julie Curtiss, Gilbert & George, David Hammons, Richard Hunt, Liu Wei, Doris Salcedo ve Danh Vo gibi sanatçıların çalışmalarını bir araya getiriyor. Etkinlik, galeri tarafından global programın bir parçası olarak duyuruldu. Ayrıca White Cube, Seul'deki mekânında Theaster Gates'in Güney Kore'deki ilk kişisel sergisine ev sahipliği yapıyor ve New York'taki şubesinde Doris Salcedo'nun yeni eserlerini sergiliyor. Bununla birlikte, Isamu Noguchi'nin eserleri New York'taki Lever House'da yıl boyunca sürecek bir yerleştirmeyle izleyiciye sunuluyor. Sanatçılar arasında Sara Flores'in Venedik Bienali'ndeki Peru Pavyonu sunumunun ardından Hong Kong'da açılacak sergisi de yer alıyor. Müze sergileri programı kapsamında ise Howardena Pindell, Dia Beacon'da ve Ibrahim Mahama, Fondation Cartier'de izleyiciyle buluşuyor."
-    },
-    {
-      "id": "b0f739263998f907e787",
-      "category": "Exhibitions",
-      "source": "Art Basel",
-      "sourceDomain": "artbasel.com",
-      "publishedAt": "2026-12-05T16:19:36.000Z",
-      "url": "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1",
-      "image": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_500/https://d2u3kfwd92fzu7.cloudfront.net/asset/news/Frame_36__3_.png",
-      "originalTitle": "Art Basel announces further highlights of its 2026 Miami Beach edition - Art Basel",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 70,
-      "brandFit": 90,
-      "title": "Art Basel Miami Beach 2026 Etkinliğinin Öne Çıkan Başlıklarını Duyurdu",
-      "excerpt": "Art Basel, 4-6 Aralık 2026 tarihlerinde Miami Beach Kongre Merkezi'nde gerçekleştirilecek fuarın Galeriler sektörü ve diğer programlarındaki yeni sunumlarını açıkladı.",
-      "content": "Miami Beach Kongre Merkezi'nde 4-6 Aralık 2026 tarihlerinde düzenlenen Art Basel Miami Beach, 40'tan fazla ülkeden 272 katılımcıyı bir araya getiriyor. Fuar yönetimi, Galeriler sektöründeki yeni sunumları, Genişletilmiş Konuşmalar programını ve Zero 10 girişimini duyurdu. Mendes Wood DM, Rosana Paulino'nun Venedik Bienali için hazırlanan bronz heykelini sergilerken; Gladstone Galerisi Wangechi Mutu'nun büyük bronz heykelini ve Carrie Mae Weems'in fotoğrafını sunuyor. David Kordansky Gallery, Rashid Johnson ve Huma Bhabha'nın eserlerine yer veriyor. Mariane Ibrahim, Lorraine O'Grady ve Clotilde Jiménez gibi isimlerin işlerini sergilerken, Spinello Projects yirminci yılını kutlayan bir yerleştirmeyle fuara katılıyor. Ortuzar ve Crèvecœur ortak bir stant açarken, OMR 18 uluslararası sanatçı ve kolektifi bir araya getiriyor. Nina Johnson sürrealist bir bahçe konsepti sunarken, Edel Assanti ve Ryan Lee gibi galeriler de seçkilerle yer alıyor."
-    },
-    {
-      "id": "067e9c194943c9f7170b",
-      "category": "Fashion & Luxury",
-      "source": "WWD",
-      "sourceDomain": "wwd.com",
-      "publishedAt": "2026-12-04T21:00:00.000Z",
-      "url": "https://wwd.com/business-news/business-features/british-solaro-fabric-italian-craftsmanship-1239475892/",
-      "image": "https://wwd.com/wp-content/uploads/2026/12/Mark-Dunsford-Francesco-Barberis-Canonico.jpg?w=1000&h=563&crop=1",
-      "originalTitle": "British Style Meets Italian Craftsmanship - WWD",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 85,
-      "brandFit": 88,
-      "title": "Vitale Barberis Canonico, Harrison’s Solaro Kumaşını İtalyan İşçiliğiyle Yeniden Yorumluyor",
-      "excerpt": "Vitale Barberis Canonico ve Harrisons, klasik erkek giyiminin ikonik kumaşı Solaro'yu İtalyan tekstil kültürü ve zanaatkarlığıyla yeniden yorumlayarak iki farklı versiyonunu tanıttı.",
-      "content": "Tekstil mükemmeliyetine duyulan ortak tutkuyla yola çıkan Vitale Barberis Canonico, Harrisons'ın The Original Solaro kumaşını İtalyan zanaatkarlığı ve zarafet odaklı bir yaklaşımla yeniden ele alıyor. Projenin yaratıcı yönetmeni Francesco Barberis Canonico, 20. yüzyılın başlarında Britanya'da tropikal iklimlerde görev yapan askerleri güneşten korumak amacıyla tasarlanan Solaro kumaşının kökenine dikkat çekti. Gelenekle uyumlu daha dolgun bir gövdeye sahip sürümün yanı sıra çağdaş bir his sunan daha hafif bir versiyon olmak üzere iki Solaro Made in Italy seçeneği geliştirildi. British tekstil mirasının özgünlüğünü İtalyan dokuma kültürüyle buluşturan bu iş birliği, kumaşın tuşe, renk ve bitiş özelliklerini modern bir estetikle günümüze taşıyor. Solaro kumaşının, hafif yapısı ve belirgin karakteriyle hem kentsel ortamlarda hem de açık hava etkinliklerinde rahatlıkla kullanılabileceği belirtiliyor."
-    },
-    {
-      "id": "0f9db974d996e9336157",
-      "category": "Exhibitions",
-      "source": "Art Basel",
-      "sourceDomain": "artbasel.com",
-      "publishedAt": "2026-12-04T07:41:56.000Z",
-      "url": "https://www.artbasel.com/stories/art-basel-reveals-2026-gold-awardees-at-second-annual-awards-night",
-      "image": "https://dza2a2ql7zktf.cloudfront.net/binaries-cdn/dqzqcuqf9/image/fetch/q_auto,w_500/https://d2u3kfwd92fzu7.cloudfront.net/asset/news/Frame_2_3-1.png",
-      "originalTitle": "Art Basel reveals 2026 Gold Awardees at second annual Awards Night hosted by Swizz Beatz - Art Basel",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 75,
-      "technicalValue": 40,
-      "brandFit": 80,
-      "title": "Art Basel 2026 Altın Ödül Sahipleri Miami Beach'te Duyuruldu",
-      "excerpt": "İkinci yıllık Art Basel Ödül Gecesi'nde, sanat ekosisteminde mükemmelliği ve yenilikçiliği onurlandıran 2026 Altın Ödül sahipleri açıklandı. Howardena Pindell İkon Ödülü'ne layık görüldü.",
-      "content": "BOSS ortaklığıyla Frank Gehry tasarımı New World Center'da düzenlenen ikinci yıllık Art Basel Ödül Gecesi'nde 2026 yılının Altın Ödül sahipleri duyuruldu. Grammy ödüllü yapımcı Kasseem “Swizz Beatz” Dean'in sunuculuğunu üstlendiği gecede, sanatçılar, kurumlar ve kültürel uygulayıcılar arasında mükemmellik ve yeniliği destekleyen 11 Altın Ödül sahibi açıklandı. Etkinlikte 070 Shake sahne aldı. Ödül kazanan isimler arasında Yükselen Sanatçılar kategorisinde Farah Al Qasimi ve Precious Okoyomon, Kurulmuş Sanatçılar kategorisinde Apichatpong Weerasethakul ve Julie Mehretu yer aldı. Howardena Pindell Icon Sanatçı Altın Ödülü'nü alırken, Sumayya Vally Disiplinlerarası Yaratıcı, The Brick Los Angeles Müze ve Kurum, Siddhartha Mitter Medya ve Anlatıcı, Teiger Foundation Patron, Independent Curators International müttefikler ve Azu Nwagbogu Küratör kategorilerinde ödüllendirildi. Sanatçı kategorilerindeki Altın Ödüller, yıllık toplamda 250.000 USD tutarında onursal ve hayırseverlik amaçlı bağış sağlıyor. Ayrıca, çağdaş sanatın ötesinde etki yaratan çalışmaları onurlandıran ikinci BOSS Üstün Başarı Ödülü Diego Marcon'a verildi. Ödül sahipleri, Jacques Herzog tasarımı el yapımı üfleme camdan üretilen kupalarını törende aldı. Törenin ardından davetliler rooftop partisine katıldı."
     }
   ]
 }
