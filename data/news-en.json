@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "en",
-  "generatedAt": "2026-12-27T10:33:06.762Z",
+  "generatedAt": "2026-12-28T11:57:30.979Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -19,7 +19,7 @@
   ],
   "categoryCounts": {
     "Art & Exhibitions": 5,
-    "Exhibitions": 1,
+    "Exhibitions": 2,
     "Galleries & Museums": 5,
     "Architecture & Design": 6,
     "Construction": 1,
@@ -35,7 +35,7 @@
       "targetMet": true
     },
     "Exhibitions": {
-      "count": 1,
+      "count": 2,
       "target": 4,
       "targetMet": false
     },
@@ -75,7 +75,7 @@
       "targetMet": false
     }
   },
-  "total": 19,
+  "total": 20,
   "articles": [
     {
       "id": "9f364ddad79c3a8d6145",
@@ -96,6 +96,24 @@
       "content": "Recent cycles of major architectural awards, including the Aga Khan Award, EUmies Awards, and Holcim Foundation Awards, increasingly recognize projects addressing social, environmental, and institutional contexts alongside formal design. In Bangladesh, Marina Tabassum Architects developed Khudi Bari, a relocatable dwelling system utilizing bamboo and steel for flood-prone communities. In Charleroi, Belgium, AgwA and architecten jan de vylder inge vinck adapted a 1950s exhibition hall into public urban terraces. Near Vienna, gaupenraub+/- converted a former hotel into residential and working facilities for individuals experiencing homelessness, incorporating material reuse and sustainable energy systems. The Balearic Social Housing Model, recognized by the OBEL Award, links public procurement with climate-responsive design across local islands. Meanwhile, the revitalization initiative in Historic Esna, Egypt, combines historic preservation with support for local commerce and public space improvements."
     },
     {
+      "id": "8d4c237056dc2a71883b",
+      "category": "Architecture & Design",
+      "source": "Wallpaper*",
+      "sourceDomain": "wallpaper.com",
+      "publishedAt": "2026-12-26T05:00:00.000Z",
+      "url": "https://www.wallpaper.com/architecture/new-wave-of-vietnamese-architecture",
+      "image": "https://cdn.mos.cms.futurecdn.net/ar7Q2XTXDZcKCYfoR88VhX-1415-80.jpg",
+      "originalTitle": "Explore a new wave of Vietnamese architecture, which looks back to build forward - Wallpaper*",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 83,
+      "technicalValue": 81,
+      "brandFit": 85,
+      "title": "Vietnamese Architecture Reinterprets Traditional Methods and Biophilic Design",
+      "excerpt": "Architectural practices in Vietnam are blending the plant-focused boom of the 2010s with local bioclimatic principles and traditional construction techniques to shape a new approach across urban and rural projects.",
+      "content": "Throughout the 2010s, Vietnamese architecture gained international attention through plant-covered facades and bamboo pavilions amplified by social media. Over time, this aesthetic evolved to incorporate bioclimatic principles and traditional building techniques. At Harvest Day, a coastal hospitality project completed in Central Vietnam in 2025, Nguyễn Tuấn Anh of Vigon Architects drew on rural wooden stilt houses to elevate guest rooms on stilts while leaving the ground floor open to coastal breezes. Similarly, SLA Architects applied traditional courtyard layouts and geometric grid systems in projects like the 2024 Mẹ Định House and the 2023 Bánh Chưng House. In urban settings such as Hải Phòng, the studio Nhà Của Gió integrated pitched roofs, deep verandas, and local woodwork into contemporary homes. Architects note that while this vernacular revival does not yet constitute a fully fledged national movement, an increasing number of practitioners are quietly combining traditional heritage with natural elements in their designs."
+    },
+    {
       "id": "2448cb2ae43146475202",
       "category": "Art & Exhibitions",
       "source": "ARTnews.com",
@@ -114,6 +132,24 @@
       "content": "Opening at the Musée du Quai Branly–Jacques Chirac in Paris, the exhibition titled Silent Violence presents the works of artist Roméo Mivekannin. Born in Ivory Coast and tracing his lineage to King Béhanzin of Dahomey, the Beninese French artist paints enlargements of archival photographs documenting colonial-era human zoos staged between the 1870s and 1930s onto unstretched cloths. These giant suspended canvases are stained with earthy pigments derived from ritual elixir baths. By painting his own portrait among the anonymous faces, Mivekannin disrupts the historical record and eliminates the passive stance of the observer. His practice integrates art history, ethnography, architecture, and Vodun cosmology. On view through April 4, the exhibition begins with skeletal iron sculptures representing historical Parisian museums built during the French colonial empire that previously held looted African cultural heritage. Rather than focusing merely on possession, Mivekannin advocates for the circulation of works and images so that beauty remains accessible to everyone."
     },
     {
+      "id": "20688928a646504fd705",
+      "category": "Exhibitions",
+      "source": "La Biennale di Venezia",
+      "sourceDomain": "labiennale.org",
+      "publishedAt": "2026-12-24T02:04:47.000Z",
+      "url": "https://www.labiennale.org/en/cinema/2027/industry-accreditation",
+      "image": "https://www.labiennale.org/en/cinema/2027/industry-accreditation",
+      "originalTitle": "Industry Accreditation - La Biennale di Venezia",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 75,
+      "technicalValue": 40,
+      "brandFit": 85,
+      "title": "Venice International Film Festival Announces Industry Accreditation Dates and Guidelines",
+      "excerpt": "La Biennale di Venezia has outlined the accreditation categories, fees, and deadlines for the upcoming Venice Production Bridge during the 84th edition of the festival.",
+      "content": "As part of its commitment to obtaining carbon footprint certification in accordance with the ISO 14067 standard, La Biennale di Venezia has detailed the accreditation framework for the upcoming 84th edition of the Venice International Film Festival, scheduled from 1st to 11th September 2027. The Venice Production Bridge will take place from 2nd to 7th September. Three primary accreditation typologies are available: Industry Gold, Industry Trade, and Industry Professional. Early bird fees are set at € 300 for Gold, € 250 for Trade, and € 200 for Professional, requiring requests by 3rd June 2027 and online payment by 10th June 2027 at 2:30 pm CET. Full fees increase to € 350, € 300, and € 250 respectively, with request deadlines on 29th July 2027 and online payments due by 5th August 2027 at 2:30 pm CET. Late fees, applicable from 30th July 2027 onwards, are established at € 450 for Gold, € 400 for Trade, and € 350 for Professional. Applicants must provide official supporting documents demonstrating active professional engagement within the audiovisual sector to be evaluated by the Registration Office."
+    },
+    {
       "id": "2372f3ada438cce4d825",
       "category": "Architecture & Design",
       "source": "Architectural Record",
@@ -124,12 +160,12 @@
       "originalTitle": "Perkin&Will’s Suzhou Science and Technology Museum Melds Nature with Futuristic Architecture - Architectural Record",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 86,
-      "technicalValue": 85,
+      "editorialScore": 80,
+      "technicalValue": 75,
       "brandFit": 90,
-      "title": "Perkins&Will Completes Suzhou Science and Technology Museum in China",
-      "excerpt": "Designed by Perkins&Will, the new Suzhou Science and Technology Museum melds futuristic architecture with nature at the base of Lion Mountain, featuring sustainable systems and integrated landscape elements across 678,000 square feet.",
-      "content": "Situated at the base of Lion Mountain and adjacent to a lake in Suzhou, China, the new Science and Technology Museum designed by Perkins&Will spans 678,000 square feet. According to design director Ralph Johnson, the scheme was selected in a 2017 competition due to its integration with the landscape. The structure is lifted on four immense mushroom columns to allow pedestrian and site flow underneath. The building forms the final element of a 180-acre cultural campus master-planned by TLS Landscape. Clad in an aluminum rainscreen designed to resemble woven fabric as a nod to Suzhou's silk heritage, the steel-truss structure utilizes computational modeling to streamline component production. Inside the one below-grade and three above-grade levels, visitors encounter seven permanent galleries focused on natural history, physics, and local technological development. The programmatic layout also incorporates classrooms, cafes, and theaters, culminating in a viewing platform overlooking the lake and Lion Mountain."
+      "title": "Suzhou Science and Technology Museum Opens its Doors",
+      "excerpt": "Designed by Perkins&Will, the Suzhou Science and Technology Museum in China blends nature and futuristic architecture at the base of Lion Mountain.",
+      "content": "Constructed in the Chinese city of Suzhou, the Suzhou Science and Technology Museum sits at the base of Lion Mountain and along the edge of a lake. Designed by Perkins&Will, the 678,000-square-foot structure is lifted on four immense mushroom columns to allow pedestrian and site flow underneath. Wrapped in a brushed aluminum skin and covered with a planted roof, one end engages the mountain trail network, while the other cantilevered end is topped with photovoltaic panels above the lake. Design director Ralph Johnson states that connections to nature and surroundings determined the selection. As the final piece of a 180-acre cultural campus based on a TLS Landscape master plan, the building features an aluminum rainscreen skin with a woven fabric appearance referencing Suzhou's silk industry. Spanning one below-grade level and three above-ground floors, the interior houses seven permanent galleries featuring immersive exhibits on the natural world, physics, and science history. The visitor route culminates at a viewing platform on the cantilever tip overlooking the lake and Lion Mountain."
     },
     {
       "id": "65ca3aa7beb46c044520",
@@ -160,12 +196,12 @@
       "originalTitle": "The top 10 houses of 2026, as picked by architecture director Ellie Stathaki - Wallpaper*",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 80,
-      "brandFit": 95,
-      "title": "The Top 10 Residential Architecture Projects of 2026",
-      "excerpt": "Architecture director Ellie Stathaki has curated the top ten residential designs of 2026, capturing a diverse array of contemporary housing approaches across the globe.",
-      "content": "Residential architecture continues to evolve through diverse global projects that challenge traditional domestic boundaries. A newly released curation highlights ten standout homes completed recently across various international landscapes. Among the selected works is a private residential project in Kyoto designed within strict historical preservation rules, alongside an Indian rural retreat anchored by two established sapodilla trees in Gujarat. Other notable projects include a sloped site dwelling in Cape Town conceived as a viewing platform, a Florida residence navigating strict homeowners association guidelines, and an angular, brutalist-influenced structure on the outskirts of Sydney. The selection also features a modest two-bedroom timber home in Nova Scotia, an urban sanctuary framed by palm trees in São Paulo, a sculptural coastal retreat on Ikaare Island in Nigeria, and a family residence near London that references modernist architecture. These residential works reflect a broad spectrum of contextual responses, material explorations, and spatial configurations adapted to distinct environments and client briefs."
+      "editorialScore": 80,
+      "technicalValue": 75,
+      "brandFit": 90,
+      "title": "Wallpaper* Architecture Director Ellie Stathaki Selects the Top 10 Houses of 2026",
+      "excerpt": "Wallpaper* architecture director Ellie Stathaki has curated the most notable residential designs of 2026, bringing together global projects across diverse geographies.",
+      "content": "Wallpaper* Architecture and Environment Director Ellie Stathaki has compiled the top 10 residential projects for 2026. The selection features diverse homes, including House in Narutaki in Kyoto, updated within strict preservation rules, and a Gujarat home by Studio Sangath centered around sapodilla trees in India. In South Africa, Kenmore acts as a viewing platform designed by SAOTA, while Jennifer Bonner's Kate's House in Florida challenges local HOA guidelines. Australia's Sculpted House combines brutalist concrete echoes with earthy bricks. Coyote House in New Mexico stems from a zoomorphic dream vision, and Canada's Skybox offers a modest profile in Nova Scotia. Casa das Palmeiras in São Paulo operates as a low-lying urban sanctuary, whereas Tosin Oshinowo's OA House rests on the coastline of Ikaare Island in Nigeria. Finally, Meadow House near London by Ström Architects nods formally to modernist architecture."
     },
     {
       "id": "6a44824f67be9e212011",
@@ -250,12 +286,12 @@
       "originalTitle": "the best houses of 2026: 10 extraordinary examples of residential architecture - Designboom",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 70,
+      "editorialScore": 90,
+      "technicalValue": 80,
       "brandFit": 95,
-      "title": "Ten Extraordinary Examples of Residential Architecture in 2026",
-      "excerpt": "A review of residential architecture highlights ten compelling private spaces from the year, showcasing inventive material use and challenging topography responses.",
-      "content": "Residential architecture projects completed throughout the year have continually tested conventional domestic typologies across challenging landscapes. Notable examples include a terracotta-hued Greek island residence punctuated by seven courtyards, an Indian dwelling defined by cavernous subterranean-style brick chambers, and a timber refuge nestled within the sloping terrain of Ecuador's Chocó forest. Material innovation is a recurring theme, exemplified by a Japanese cabin conceived for future disassembly and relocation, alongside a New York residential structure built entirely from compressed agricultural waste. Traditional craft also informs contemporary design, seen in a Norwegian cabin referencing centuries-old Viking boatbuilding and an Italian alpine retreat adapted from a typical hay barn. Geometric experimentation shapes a Madrid home composed of five intersecting cylinders, while spatial economy drives a vertically stacked tiny home in the Azores and a compact forest cabin on Washington's Blakely Island."
+      "title": "Residential Architecture Highlights Ten Standout Houses from 2026",
+      "excerpt": "Throughout the year, residential projects worldwide combined diverse material and design approaches that challenged conventional architectural patterns.",
+      "content": "Ten prominent residential projects featured throughout 2026 offered approaches that reinterpreted local materials and challenging geographical conditions. Examples included the terracotta-colored M Residence on a Greek island shaped by seven courtyards and the Anthill project in Maharashtra, India, characterized by subterranean brick chambers. A refuge by Minqa Atelier in Ecuador's Chocó forest followed the slope of the site, while Takaaki Fuji and Yuko Fuji explored a dismantlable Circularity Cabin in Japan. Additional notable designs comprised an all-straw residence by LTL Architects in New York, a Norwegian cabin by Helen & Hard inspired by Viking boatbuilding traditions, a timber retreat by Officina82 in the Italian Ligurian Alps, a geometric house of five intersecting cylinders by Fran Silvestre in Madrid, a compact vertical home by SO Arquitetura in the Azores, and a forest cabin by Wittman Estes on Washington's Blakely Island."
     },
     {
       "id": "be2646273f86dce2758e",
@@ -271,27 +307,9 @@
       "editorialScore": 75,
       "technicalValue": 85,
       "brandFit": 80,
-      "title": "Deep Foundation Shafts Anchor Pendry Tower in Tampa",
-      "excerpt": "Construction of the 39-story Pendry tower in Tampa required deep drilled shafts to overcome geological challenges including karst formations and artesian springs.",
-      "content": "Construction crews at the Pendry hotel and residential project in Tampa encountered subterranean challenges stemming from a large karst formation and an active artesian spring. Managed by general contractor Coastal Construction, the project utilized 232 drilled shafts extending as deep as 284 ft to anchor the structure on solid ground. The 39-story tower, valued at approximately $413 million, rests on these shafts and two 8-ft-thick concrete mat foundations. Developed by Two Roads Development and designed by Arquitectonica, construction began in August 2023. Crews used additional permanent steel casing to maintain stable excavations through subsurface voids. To address artesian water, a network of wells and pumps operated around the clock, with extracted groundwater treated before discharge. During the placement of the thick mat foundations, embedded pipe systems circulated water to control heat generated during cement hydration. Hundreds of embedded steel components were incorporated into columns and shear walls to provide resistance against lateral and wind loads. Exterior envelope work continues across multiple work zones."
-    },
-    {
-      "id": "27c0e7ead6e075628d60",
-      "category": "Architecture & Design",
-      "source": "ArchDaily",
-      "sourceDomain": "archdaily.com",
-      "publishedAt": "2026-12-20T07:30:00.000Z",
-      "url": "https://www.archdaily.com/1190258/a-year-of-climate-extremes-designing-for-resilience-in-2026",
-      "image": "https://images.adsttc.com/media/images/6b20/7e9f/8038/6a03/8482/847b/large_jpg/architecture-in-an-age-of-climate-extremes-designing-for-resilience-in-2026_5.jpg?1797291685",
-      "originalTitle": "A Year of Climate Extremes: Designing for Resilience in 2026 - ArchDaily",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 90,
-      "brandFit": 85,
-      "title": "Designing for Environmental Resilience Amid 2026 Climate Extremes",
-      "excerpt": "Facing extreme heat, floods, and environmental pressures, architects are rethinking spatial organization, passive design principles, and coastal infrastructure to build climate resilience.",
-      "content": "As extreme heat, floods, prolonged drought, and wildfires challenge the built environment, architects are reconsidering environmental design strategies. Projects published in 2026 demonstrate how resilience informs spatial configuration, building envelopes, material selection, and landscape integration. Passive cooling strategies rely on sectional organization to establish continuous ventilation pathways without heavy mechanical dependence. In Coimbatore, India, the Splitscape Residence uses two courtyards and operable skylights to drive the stack effect, drawing air through lower openings. In Maharashtra, Anthill House adopts passive ventilation principles inspired by anthills, utilizing brick jaali walls and shaded cavities. According to its architects, the Bee Hive Residence by Wallmakers employs a double roof with an air gap beneath exterior terracotta tiles that reduces peak summer indoor temperatures by at least 8°C. Along waterways, adaptive flood resilience replaces rigid defenses with flexible structures. The Floating Cultural Center El Embarcadero in Babahoyo, Ecuador, uses a floating platform and mooring systems to adapt to seasonal river fluctuations, housing community and educational facilities. Urban waterfront masterplans in Surat and New Orleans similarly integrate public landscapes with dynamic ecological and hydrological processes."
+      "title": "Complex Geological Challenges Overcome During Construction of Tampa's Pendry Tower",
+      "excerpt": "Construction of the 39-story Pendry Tower in Tampa advances with extensive deep foundation work addressing karst formations, an active artesian spring, and a constrained waterfront site.",
+      "content": "Rising along the Tampa Riverwalk, the approximately $413-million Pendry Tower project encountered significant geological hurdles due to subsurface karst formations and an active artesian spring. General contractor Coastal Construction integrated 232 drilled shafts extending as deep as 284 ft to reach competent ground. During excavation, permanent steel casing was utilized to bridge subsurface voids, while continuous diesel pumps and additional wells managed artesian groundwater. Two 8-ft-thick concrete mat foundations were poured during overnight operations lasting 14 to 16 hours each, requiring more than 5,600 cu yd of concrete. Water was circulated through embedded pipes within the mats to control hydration heat. To resist lateral and wind loads, the structure incorporates more than 350 embedded steel components within columns and shear walls. Due to severely restricted material staging space, the team integrated a traffic lane of Ashley Drive into the logistics plan and constructed elevated platforms for steel assembly. Developed by Two Roads Development and designed by Arquitectonica, the 39-story development is anticipated to reach completion in summer 2027."
     },
     {
       "id": "6350691d150c46517aad",
@@ -310,6 +328,24 @@
       "title": "Alex Da Corte Reimagines Marisol's 'The Party' as a Stop-Motion Animation Opera",
       "excerpt": "Artist Alex Da Corte has brought Marisol's iconic 1965-1966 sculptural installation to life as a nearly 90-minute stop-motion animation opera across three acts.",
       "content": "Artist Alex Da Corte has transformed Marisol's iconic 1965-1966 sculptural installation into a stop-motion opera spanning three acts and nearly 90 minutes. Currently on view at the Buffalo AKG Art Museum before traveling to the Philadelphia Museum of Art, the production has been in development over the past six years. Da Corte faithfully recreated each of Marisol's 15 figures at one-third scale, custom fabricating them to stand roughly 18 inches tall. A key visual alteration features casts of Da Corte's face as Marisol rather than the original facial casts. Within the film, the sculptures move, gesture, and sing an opera primarily in Spanish. Composer Austin Fisher worked alongside Da Corte on the musical score, while lead animator Matt Bogacki and collaborators implemented the 17 standard mouth positions required for stop-motion animation. The project serves as a tribute by Da Corte to both Marisol, whose work influenced him since his art school years, and to his family's Venezuelan heritage."
+    },
+    {
+      "id": "736aea48e4c0f11fff90",
+      "category": "Galleries & Museums",
+      "source": "Victoria and Albert Museum",
+      "sourceDomain": "vam.ac.uk",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "url": "https://www.vam.ac.uk/articles/a-place-beyond-by-thomas-j-price",
+      "image": "https://assets-cdn.vam.ac.uk/2026/12/18/10/03/41/c467e8b7-7036-4844-a1ec-ab12920f6615/640.jpg",
+      "originalTitle": "A Place Beyond by Thomas J Price – monumental sculpture at V&A East Museum - Victoria and Albert Museum",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 88,
+      "technicalValue": 75,
+      "brandFit": 90,
+      "title": "Thomas J Price Monumental Sculpture Welcomes Visitors at V&A East Museum",
+      "excerpt": "Artist Thomas J Price's 18-foot-tall sculpture titled A Place Beyond, depicting a casual figure, is now on display at the V&A East Museum.",
+      "content": "London-based artist Thomas J Price has introduced his monumental 18-foot-tall sculpture, titled A Place Beyond, at the entrance of the V&A East Museum. The artwork depicts a fictionalised young person in casual attire holding a mobile phone while looking toward the horizon, symbolising individuals historically excluded from public monuments. Constructed from bronze using a combination of ancient techniques and digital technology, the sculpture incorporates formal references to Gian Lorenzo Bernini’s David through its bodily structure and torsional tension. Price, whose background includes studies at Chelsea College of Art and an MA from the Royal College of Art, notes a personal connection to the institution, having visited the V&A with his mother during childhood. Known for subverting traditional power structures and stereotypical representations in contemporary British art, Price's previous public works include Warm Shores, commissioned by Hackney Council to commemorate the Windrush generation."
     },
     {
       "id": "2f19a3f79592a110ad2c",
@@ -400,24 +436,6 @@
       "title": "Camillo Procaccini's Long-Lost Descent into Limbo Enters the National Gallery",
       "excerpt": "Surface on the Italian art market in 2017, Camillo Procaccini's 1598 painting Descent into Limbo has been allocated to the National Gallery collection in London.",
       "content": "Painted around 1598 and 1599 by Camillo Procaccini, the lunette-shaped Descent into Limbo has entered the collection of the National Gallery in London. Measuring 55.2 by 111.6 centimeters, the oil-on-wood panel was accepted under the Cultural Gifts Scheme and allocated to the gallery. The painting originally belonged to the charterhouse in Pavia before monastic properties were confiscated during the Napoleonic era, later resurfacing on the Italian art market in 2017. Depicting Christ descending into the realm of the dead to liberate the patriarchs, the composition reflects the Counter-Reformation ideals advocated by Milan's Archbishop Carlo Borromeo. Its horizontal format echoes the original architectural setting above the sacristy door in Pavia. The gallery has constructed a bespoke frame mimicking the dark tones and patterns of the charterhouse's surviving woodcarvings. The work now hangs in Room 6, complementing other pieces from the monastery already held in the institution's collection."
-    },
-    {
-      "id": "cd0a4a9b8499de17299d",
-      "category": "Galleries & Museums",
-      "source": "The National Gallery, London",
-      "sourceDomain": "nationalgallery.org.uk",
-      "publishedAt": "2026-12-13T01:04:16.000Z",
-      "url": "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/mohammed-sami-is-the-national-gallery-s-2027-artist-in-residence",
-      "image": "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/mohammed-sami-is-the-national-gallery-s-2027-artist-in-residence",
-      "originalTitle": "Mohammed Sami is the National Gallery’s 2027 Artist in Residence - The National Gallery, London",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 65,
-      "brandFit": 88,
-      "title": "National Gallery Announces 2027 Artist in Residence",
-      "excerpt": "The National Gallery in London has announced Mohammed Sami as its Artist in Residence for 2027, highlighting his psychologically charged interiors and landscapes.",
-      "content": "The National Gallery in London has appointed Mohammed Sami as its Artist in Residence for 2027. Known for his paintings depicting sites marked by conflict without portraying acts of violence, Sami began his residency in August 2026. He is currently working in the gallery's on-site studio with access to its holdings and archives. The residency will culminate in a publication and presentation in July 2027, alongside the acquisition of an artwork produced during the programme for the Lightbox Gallery & Museum in Woking, marking its first acquisition as a Contemporary Art Society Museum Member. The selection jury comprised Anne Barlow, Sarah Brown, Caroline Douglas, Lisa Milroy and Melanie Pocock, and was chaired by Daniel F. Herrmann. Supported generously by Suling Mead, Sami is the sixth artist selected for the programme since the launch of the Modern and Contemporary Programme, following Rosalind Nashashibi, Ali Cherri, Céline Condorelli, Katrina Palmer and Ming Wong."
     }
   ]
 }
