@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "tr",
-  "generatedAt": "2026-12-28T11:57:30.979Z",
+  "generatedAt": "2026-12-30T03:33:13.757Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -20,13 +20,13 @@
   "categoryCounts": {
     "Art & Exhibitions": 5,
     "Exhibitions": 2,
-    "Galleries & Museums": 5,
+    "Galleries & Museums": 4,
     "Architecture & Design": 6,
     "Construction": 1,
     "Urban Transformation": 0,
     "Kadıköy": 0,
     "Technical & Legal": 0,
-    "Fashion & Luxury": 1
+    "Fashion & Luxury": 2
   },
   "coverage": {
     "Art & Exhibitions": {
@@ -40,7 +40,7 @@
       "targetMet": false
     },
     "Galleries & Museums": {
-      "count": 5,
+      "count": 4,
       "target": 4,
       "targetMet": true
     },
@@ -70,13 +70,49 @@
       "targetMet": false
     },
     "Fashion & Luxury": {
-      "count": 1,
+      "count": 2,
       "target": 3,
       "targetMet": false
     }
   },
   "total": 20,
   "articles": [
+    {
+      "id": "6c95b5912c1c647db25f",
+      "category": "Art & Exhibitions",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "publishedAt": "2026-12-29T09:07:50.330Z",
+      "url": "https://www.theartnewspaper.com/2026/12/29/the-must-see-exhibitions-of-2027-from-rembrandt-to-caravaggio-and-frida-kahlo",
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/a366208c41f57aa9a9d8298aba4a208e0f5f039e-2478x3150.jpg?rect=0,832,2478,1487&w=1200&h=720&q=85&fit=crop&auto=format",
+      "originalTitle": "The must-see exhibitions of 2027: from Rembrandt to Caravaggio and Frida Kahlo - The Art Newspaper",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 90,
+      "technicalValue": 50,
+      "brandFit": 95,
+      "title": "2027 Yılının Önemli Sergileri Sanatseverlerle Buluşuyor",
+      "excerpt": "Rembrandt, Caravaggio ve Frida Kahlo gibi ustaların eserlerini bir araya getiren uluslararası sergiler, 2027 yılında sanat takviminin merkezinde yer alacak.",
+      "content": "Uluslararası sanat kurumları, 2027 yılı boyunca dünya genelinde gerçekleştirilecek büyük sergilerin programlarını duyurdu. İsviçre'deki Fondation Beyeler, Meksikalı ressam Frida Kahlo'nun İsviçre'deki ilk retrospektifine ev sahipliği yapmaya hazırlanıyor. Sergi, sanatçının koleksiyonlardan ödünç alınan yaklaşık 50 portre ve otoportresini bir araya getirecek. Londra'daki Tate Modern ise Claude Monet'nin ölümünün üzerinden bir asır geçtikten sonra, Paris'teki Musée de l'Orangerie iş birliğiyle kapsamlı bir Monet sergisi düzenleyecek. Sergi, sanatçının ışık ve sanayileşme temalı 60'tan fazla tablosunu sunacak. Diğer taraftan Detroit Sanat Enstitüsü, İtalyan Barok ressamı Caravaggio'nun modellerine odaklanan ve yaklaşık 30 tabloyu bir araya getiren bir sergi hazırlıyor. ABD'de uzun yıllardır gerçekleştirilen en büyük Caravaggio derlemesi olan bu etkinlik, İtalyan Kültür Bakanlığı tarafından da destekleniyor. Londra'daki Kraliyet Sanat Akademisi ile Amsterdam ve New York'taki müzeler ise Rembrandt'ın baskı resimlerine ve sanat yaşamına odaklanan etkinliklerle 2027 takvimine katkı sağlayacak."
+    },
+    {
+      "id": "636c411ef5af46a4e580",
+      "category": "Fashion & Luxury",
+      "source": "Wallpaper*",
+      "sourceDomain": "wallpaper.com",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "url": "https://www.wallpaper.com/fashion-beauty/best-fashion-exhibitions-2027",
+      "image": "https://cdn.mos.cms.futurecdn.net/9H4o6s6W7S4f6e2TfmnPTe-1844-80.jpg",
+      "originalTitle": "Unmissable fashion exhibitions to add to your calendar in 2027 - Wallpaper*",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 75,
+      "technicalValue": 60,
+      "brandFit": 85,
+      "title": "2027 Yılında Düzenlenecek Küresel Moda Sergileri Kültür Takvimlerinde Yerini Alıyor",
+      "excerpt": "New York, Londra, Paris ve Antwerp gibi önemli merkezlerdeki müze ve enstitüler, 2027 yılında tarihi ve çağdaş tasarımcıları, haute couture kreasyonlarını ve modanın sanatla ilişkisini inceleyen kapsamlı sergilere ev sahipliği yapmaya hazırlanıyor.",
+      "content": "Dünya genelindeki sanat ve tasarım kurumları, 2027 yılında kapılarını açacak ve moda dünyasının farklı yönlerini ele alacak bir dizi sergi duyurdu. New York’taki FIT Müzesi, Willy Chavarria ve Bárbara Sánchez-Kane’in tasarımlarını bir araya getiren iki dilli bir sergiye ev sahipliği yaparken, Metropolitan Sanat Müzesi Kostüm Enstitüsü sıradan malzemeleri ele alan ve başlangıçta planlanan John Galliano sergisinin yerine geçen etkinlik için hazırlık yapıyor. Londra’daki V&A East, Bangladeş, Hindistan, Nepal, Pakistan ve Sri Lanka’dan 200’den fazla parçayı bir araya getiren Güney Asya odaklı geniş çaplı bir sergi sunacak. V&A South Kensington ise 1972 ila 1985 yılları arasındaki dönemi inceleyen sürükleyici bir etkinlik planlıyor. Paris’te, Musée des Arts Décoratifs Viktor&Rolf’un otuz yıllık haute couture çalışmalarını sergileyecek ve renovasyon nedeniyle kapalı olan Musée Yves Saint Laurent yeniden ziyaretçi kabul etmeye başlayacak. Antwerp’teki MoMu, Azzedine Alaïa’nın diğer tasarımcılara yönelik koleksiyonunu gözler önüne serecek. Barbican ve V&A Dundee gibi kurumlar da edebiyat ile modanın bağını ve takı tasarımını merkeze alan programlar duyurdu."
+    },
     {
       "id": "9f364ddad79c3a8d6145",
       "category": "Architecture & Design",
@@ -124,12 +160,12 @@
       "originalTitle": "Roméo Mivekannin Turns Paris’s Quai Branly Museum into a Space of Reckoning for France’s Colonial Past - ARTnews.com",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 50,
-      "brandFit": 80,
-      "title": "Roméo Mivekannin Fransa'nın Sömürgeci Geçmişini Paris'teki Müzede Sorguluyor",
-      "excerpt": "Paris'teki Musée du Quai Branly–Jacques Chirac'ta sergilenen Silent Violence başlıklı sergide Roméo Mivekannin, Fransa'nın sömürge dönemi insan hayvanat bahçelerini ve kurumların yapılarını ele alıyor.",
-      "content": "Paris'teki Musée du Quai Branly–Jacques Chirac'ta açılan Silent Violence başlıklı sergi, sanatçı Roméo Mivekannin'in eserlerini izleyiciyle buluşturuyor. Fildişi Sahili doğumlu Benininli Fransız sanatçı, 1870 ile 1930 yılları arasında düzenlenen sömürge dönemi insan hayvanat bahçelerini konu alan arşiv fotoğraflarının büyütülmüş hallerini kumaşlar üzerine aktarıyor. Ritüel iksir banyolarından elde edilen toprak pigmentlerle lekelenen bu devasa kumaşlar tavanlardan sarkıtılıyor. Mivekannin, eserlerinde anonim yüzlerin arasına kendi yüzünü de yerleştirerek izleyiciyi pasif bir gözlemci olmaktan çıkarıyor ve görsel bir gerilim yaratıyor. Fildişi Sahili'nin Bouaké şehrinde doğan ve Dahomey Krallığı'nın son hükümdarı Kral Béhanzin'in soyundan gelen sanatçı, eserlerinde sanat tarihi, etnoloji, mimari ve Vodun kozmolojisini harmanlıyor. Sergi, 4 Nisan tarihine kadar ziyaretçilerini ağırlamaya devam edecek. Müzenin ana salonunda yer alan iskelet demir heykeller ise sömürge imparatorluğu döneminde inşa edilen ve yağmalanan kültürel mirası barındırmış olan Paris müzelerinin yapılarını temsil ediyor. Mivekannin, eserlerin ve imgelerin sömürgeci geçmişine dikkat çekerek sahiplik yerine eserlerin ve görsellerin dolaşımını savunuyor."
+      "editorialScore": 82,
+      "technicalValue": 60,
+      "brandFit": 85,
+      "title": "Roméo Mivekannin Quai Branly Müzesi'nde Sömürge Tarihiyle Yüzleşiyor",
+      "excerpt": "Paris'teki Musée du Quai Branly-Jacques Chirac, Roméo Mivekannin'in sömürge dönemi insan hayvanat bahçesi fotoğraflarını taşıyan devasa resimlerine ev sahipliği yapıyor.",
+      "content": "Paris'teki Musée du Quai Branly-Jacques Chirac, Benzinli Fransız sanatçı Roméo Mivekannin'in Silent Violence başlıklı sergisine ev sahipliği yapıyor. Sergi, 4 Nisan tarihine kadar ziyaret edilebilir durumda. Mivekannin, tavuk kafesine benzer iskelet demir heykellerle başlayan sergide, Fransa'nın sömürge imparatorluğu döneminde inşa edilen Trocadéro, İnsan ve Porte Dorée müzelerine atıfta bulunuyor. Eserlerinde ritüel iksir banyolarından elde edilen toprak pigmentlerle lekelenmiş işlenmemiş kumaşlar kullanan sanatçı, 1870 ile 1930 yılları arasında düzenlenen sömürge dönemi insan hayvanat bahçelerine ait arşiv fotoğraflarını kumaşlara aktarıyor. Fotoğraflardaki anonim yüzlerin yerine kendi siyah-beyaz portresini yerleştiren sanatçı, izleyicilerle görsel bir gerilim kurmayı amaçlıyor. Fildişi Sahili'nde doğan ve Benin'de büyüyen Mivekannin, Dahomey Krallığı'nın son hükümdarı Kral Béhanzin'in soyundan geliyor. Mimarii ve sanat tarihini birleştiren çalışmalarında Vodun kozmolojisinden yararlanan sanatçı, müzelerdeki sömürge mirası ve eser iadesi tartışmalarına dikkat çekiyor."
     },
     {
       "id": "20688928a646504fd705",
@@ -143,11 +179,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 75,
-      "technicalValue": 40,
+      "technicalValue": 60,
       "brandFit": 85,
-      "title": "Venedik Uluslararası Film Festivali Sektör Akreditasyon Tarihleri ve Koşulları Açıkladı",
-      "excerpt": "La Biennale di Venezia, 84. Venedik Uluslararası Film Festivali kapsamında düzenlenecek Venice Production Bridge için sektör akreditasyon türlerini, ücretlerini ve son başvuru tarihlerini duyurdu.",
-      "content": "La Biennale di Venezia, ISO 14067 standardına uygun olarak karbon ayak izi hesaplamasını belgelendirme taahhüdü kapsamında, 84. Venedik Uluslararası Film Festivali'nin tarihlerini ve koşullarını açıkladı. 1 ila 11 Eylül 2027 tarihleri arasında gerçekleştirilecek olan festival çerçevesinde, 2 ila 7 Eylül tarihleri arasında Venice Production Bridge etkinlikleri düzenlenecek. Bu kapsamda Industry Gold, Trade ve Professional olmak üzere üç farklı akreditasyon kategorisi belirlendi. Erken kayıt döneminde Industry Gold akreditasyonu 300 Euro, Trade 250 Euro ve Professional 200 Euro olarak fiyatlandırıldı. Başvuruların 3 Haziran 2027 tarihine kadar yapılması ve ödemelerin 10 Haziran 2027 saat 14.30'a kadar çevrim içi olarak tamamlanması gerekiyor. Tam ücret döneminde ise fiyatlar sırasıyla 350 Euro, 300 Euro ve 250 Euro olarak uygulanacak ve bu kategorideki başvurular 29 Temmuz 2027 tarihine kadar kabul edilecek. Ödemelerin 5 Ağustos 2027 saat 14.30'a kadar yapılması isteniyor. 30 Temmuz 2027 tarihinden itibaren ise geç başvuru ücretleri geçerli olacak ve ücretler Industry Gold için 450 Euro, Trade için 400 Euro, Professional için ise 350 Euro olarak belirlendi. Başvuru sahiplerinin film endüstrisindeki faaliyetlerini kanıtlayan güncel profesyonel belgeleri sunmaları zorunlu tutuluyor."
+      "title": "Venedik Film Festivali Sektörel Akreditasyon ve Başvuru Takvimini Açıkladı",
+      "excerpt": "La Biennale di Venezia, 84. Venedik Uluslararası Film Festivali kapsamındaki Venedik Yapım Köprüsü ve sektörel akreditasyon koşullarını duyurdu. Erken kayıt ücretleri ve başvuru takvimi netleşti.",
+      "content": "La Biennale di Venezia, tüm etkinliklerinde karbon ayak izi hesaplamasını ISO 14067 standardına göre sertifikalandırmayı ve kalan emisyonları sertifikalı karbon kredileriyle dengelemeyi hedefliyor. Bu kapsamda, 1 ila 11 Eylül 2027 tarihlerinde düzenlenecek 84. Venedik Uluslararası Film Festivali'ne eşlik edecek Venedik Yapım Köprüsü, 2 ila 7 Eylül 2027 tarihleri arasında gerçekleştirilecek. Sektörel akreditasyonlar; Industry Gold, Industry Trade ve Industry Professional olmak üzere üç kategoride toplanıyor. Erken kayıt dönemi için son başvuru tarihi 3 Haziran 2027, çevrim içi ödeme için son tarih ise 10 Haziran 2027 saat 14:30 CET olarak belirlendi. Tam ücretli başvurular 29 Temmuz 2027 tarihine kadar kabul edilirken, bu kategorideki ödemeler 5 Ağustos 2027 saat 14:30 CET'ye kadar yapılabilecek. 30 Temmuz 2027 tarihinden itibaren ise geç başvurular işleme alınacak ve ödemeler çevrim içi olarak ya da Akreditasyon Masası üzerinden gerçekleştirilebilecek. Başvuru sahiplerinin sinema sektöründeki faaliyetlerini kanıtlayan güncel profesyonel belgeleri sunması zorunlu tutuluyor. Değerlendirme süreci ve akreditasyon türlerinin verilmesi tamamen La Biennale di Venezia'nın takdirine bağlı bulunuyor."
     },
     {
       "id": "2372f3ada438cce4d825",
@@ -160,12 +196,30 @@
       "originalTitle": "Perkin&Will’s Suzhou Science and Technology Museum Melds Nature with Futuristic Architecture - Architectural Record",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 75,
+      "editorialScore": 88,
+      "technicalValue": 85,
       "brandFit": 90,
-      "title": "Suzhou Bilim ve Teknoloji Müzesi Kapılarını Açtı",
-      "excerpt": "Perkins&Will tarafından tasarlanan Suzhou Bilim ve Teknoloji Müzesi, Çin'in Suzhou kentinde Aslan Dağı etrafinda doğayı ve futurist mimariyi bir araya getiriyor.",
-      "content": "Çin'in Suzhou kentinde inşa edilen Suzhou Bilim ve Teknoloji Müzesi, Aslan Dağı'nın etrafinda ve bir gölün kıyısında konumlanıyor. Perkins&Will tasarımı olan 678.000 metrekarelik yapı, site genelinde insan ve alan akışına izin vermek üzere dört dev mantar sütun üzerinde yükseliyor. Fırçalanmış alüminyum kabukla sarılan ve dikilmiş çatı ile donatılan yapının bir ucu dağ ağına bağlanırken, fotovoltaik panellerle kaplı diğer ucu gölün üzerinde konsol yapıyor. Tasarım direktörü Ralph Johnson, seçimde doğa ve çevre bağlantılarının belirleyici olduğunu belirtiyor. 180 dönümlük kültürel kampüsün son parçası olan proje, TLS Landscape ana planına dayanıyor. Yapının cephesi, Suzhou'nun ipek endüstrisine referansla dokuma kumaş görünümü veren alüminyum panellerden oluşuyor. Bodrum kat ve üç üst katta yedi kalıcı galeri yer alırken, mekanlar doğa dünyası, fizik ve bilimsel gelişmeleri ele alan sergiler sunuyor. Ziyaretçi rotası, göle ve Aslan Dağı'na bakan konsol ucundaki seyir platformunda son buluyor."
+      "title": "Perkins&Will Tasarımı Suzhou Bilim ve Teknoloji Müzesi Doğayla Bütünleşiyor",
+      "excerpt": "Çin'in Suzhou kentinde tamamlanan Suzhou Bilim ve Teknoloji Müzesi, dev mantar sütunlar üzerinde yükselen fütüristik yapısıyla dikkat çekiyor. Tasarım ekibi, projede doğayı ve yerel endüstriyel mirası bir araya getirdi.",
+      "content": "Çin'in Suzhou kentinde inşa edilen Suzhou Bilim ve Teknoloji Müzesi, Aslan Dağı'nın etrafinda ve bir gölün kıyısında yer alıyor. Perkins&Will imzasını taşıyan 678 bin metrekarelik yapı, site alanının altından akmasına olanak tanıyan dört dev mantar sütun üzerinde yükseliyor. Tasarım direktörü Ralph Johnson, projenin dağ ve peyzajla kurduğu güçlü bağlar sayesinde tercih edildiğini belirtiyor. Yapının alüminyum panellerle kaplı kıvrımlı formu, Suzhou'nun ipek üretim geçmişine gönderme yapan dokuma benzeri bir doku oluşturuyor. Yapının iç mekanında ve çevresinde peyzaj lideri Zan Stewart'ın koordinasyonunda göl suyunu korumak amacıyla yerli bitkilerden oluşan yağmur bahçeleri tasarlandı. Zemin altındaki bir ve yer üstündeki üç kata yayılan yedi daimi galeri, doğa, fizik ve bölgenin bilimsel tarihi üzerine sergilere ev sahipliği yapıyor. Kantörün kıvrımlı bitiş noktasındaki seyir platformu, ziyaretçilere göl ve dağ manzarası sunuyor."
+    },
+    {
+      "id": "9f2b882c19294036cc56",
+      "category": "Architecture & Design",
+      "source": "Designboom",
+      "sourceDomain": "designboom.com",
+      "publishedAt": "2026-12-23T10:56:15.000Z",
+      "url": "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront/",
+      "image": "https://www.designboom.com/twitterimages/uploads/2026/12/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront-designboom-1200.jpg",
+      "originalTitle": "snøhetta and batlleiroig win competition for liceu mar, a cultural landmark on barcelona's waterfront - Designboom",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 86,
+      "technicalValue": 80,
+      "brandFit": 90,
+      "title": "Snøhetta ve Batlleiroig, Barselona Sahili İçin Liceu Mar Projesini Kazandı",
+      "excerpt": "Snøhetta ve Batlleiroig liderliğindeki ekip, Barselona'daki Moll d’Espanya bölgesini performans sanatları merkezi ve kamusal peyzajla dönüştürecek uluslararası mimarlık yarışmasını kazandı.",
+      "content": "Snøhetta ve Batlleiroig ortaklığı, Barselona'nın Akdeniz kıyısındaki Moll d’Espanya alanını dönüştürecek Liceu Mar projesi için düzenlenen uluslararası mimarlık ve kentsel tasarım yarışmasında birincilik elde etti. Ona de Llum başlıklı kazanan öneri, tarihi opera binası Gran Teatre del Liceu ve Barselona Limanı işbirliğiyle geliştirildi. Proje, kurumun sanatsal ve toplumsal misyonunu denize taşımayı amaçlıyor. Kırk altı bin metrekarelik geliştirme alanının yalnızca yüzde 10 ila 15'lik kısmını kültür binasının kaplaması, geri kalan alanın ise kamusal alan olarak ayrılması planlanıyor. Tasarım; uluslararası yeni opera merkezi, Petit Liceu eğitim faaliyetleri ve düzenli dans sezonunu kapsayan bir program sunuyor. Yarışmaya 55 uluslararası başvuru yapılırken, kazanan ekiple sözleşmenin 2027 yılının şubat ayı sonuna kadar resmiyet kazanması ve mart ayından itibaren kamuoyuna sunulması bekleniyor. Proje, 1992 Olimpiyat Oyunları'ndan bu yana Port Vell'in geçirdiği ikinci büyük dönüşüm olma özelliği taşıyor ve kentin 2026 Dünya Mimarlık Başkenti unvanını kutladığı bir döneme denk geliyor."
     },
     {
       "id": "65ca3aa7beb46c044520",
@@ -196,12 +250,12 @@
       "originalTitle": "The top 10 houses of 2026, as picked by architecture director Ellie Stathaki - Wallpaper*",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 75,
-      "brandFit": 90,
-      "title": "Wallpaper* Mimarlık Direktörü Ellie Stathaki 2026 Yılının En İyi 10 Evini Seçti",
-      "excerpt": "Wallpaper* mimarlık direktörü Ellie Stathaki, 2026 yılının en dikkat çeken konut projelerini belirleyerek farklı coğrafyalardan küresel tasarımları bir araya getirdi.",
-      "content": "Wallpaper* Mimarlık ve Çevre Direktörü Ellie Stathaki, 2026 yılının en iyi 10 konut projesini derledi. Listede yer alan projeler arasında Kyoto'da kentsel koruma kurallarına göre yenilenen Narutaki Evi ve Hindistan'ın Gujarat bölgesinde sapodilla ağaçları etrafında kurulan Studio Sangath tasarımı Gujarat evi bulunuyor. Güney Afrika'daki Kenmore evi Cape Town manzarasını hedeflerken, ABD'deki Kate Evi HOA kurallarına meydan okuyor. Avustralya'daki Sculpted House kaba beton hatları toprak tonlu tuğlalarla yumuşatıyor. New Mexico için tasarlanan Coyote House hayvan başı formundaki evlerden oluşurken, Kanada'daki Skybox iki yatak odalı mütevazı yapısıyla dikkat çekiyor. Brezilya'daki Casa das Palmeiras yeşillikler içinde gizlenirken, Nijerya'daki OA House Lagos lagünü kıyısında yer alıyor. İngiltere'deki Meadow House ise modernizm unsurlarını kırsal bir dokuda buluşturuyor."
+      "editorialScore": 90,
+      "technicalValue": 85,
+      "brandFit": 95,
+      "title": "Wallpaper* Mimarlık Direktörü Ellie Stathaki 2026 Yılının En İyi On Evini Seçti",
+      "excerpt": "Wallpaper* mimarlık direktörü Ellie Stathaki, 2026 yılının en dikkat çekici konut tasarımlarını derledi. Farklı coğrafyalardan ve yaklaşımlardan oluşan bu seçki, çağdaş mimarideki çeşitliliği gözler önüne seriyor.",
+      "content": "Wallpaper* mimarlık direktörü Ellie Stathaki, geride kalan yılın konut mimarisini inceleyerek 2026 yılının en iyi 10 evini belirledi. Japonya'nın Kyoto kentindeki tarihi kentsel dokuya uyum sağlayan yenileme projelerinden Hindistan'ın Gujarat bölgesinde iki sapodilla ağacının etrafına kurulan mütevazı yapılara kadar geniş bir yelpaze sunuluyor. Güney Afrika'nın Cape Town kentinde sarp bir araziye yerleşen ve seyir terasını andıran yapılar ile ABD'nin Florida eyaletinde imar kurallarına meydan okuyan konut tasarımları listede yer alıyor. Avustralya'da ham malzemelerle şekillendirilen heykelsi yapılar ve New Mexico'da hayvan kafası formundan ilham alan sıra dışı projeler de dikkat çekiyor. Kanada'nın Nova Scotia bölgesinde yer alan sade yapılar, Brezilya'nın São Paulo kentindeki yeşillikler içindeki kentsel sığınaklar, Nijerya'nın Lagos lagünü açıklarındaki kıyı konutları ve Londra yakınlarındaki modernist referanslar taşıyan aile evleri seçkiyi tamamlıyor. Bu projeler, mimarların yerel koşullara ve doğal dokuya gösterdiği hassasiyeti ortaya koyuyor."
     },
     {
       "id": "6a44824f67be9e212011",
@@ -214,12 +268,12 @@
       "originalTitle": "Acquired by the National Gallery – first pictures by Procaccini and de Moucheron in new Christmas display - The National Gallery, London",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 45,
+      "editorialScore": 80,
+      "technicalValue": 65,
       "brandFit": 85,
-      "title": "National Gallery, Koleksiyonuna İlk Kez Katılan İki Tabloyu Sergiliyor",
-      "excerpt": "Londra'daki National Gallery, İtalya ve Hollandalı sanatçılara ait iki eseri koleksiyonuna dahil etti. Camillo Procaccini ve Isaac de Moucheron'un tabloları, aralık ayından itibaren müzede ziyaretçilerle buluşuyor.",
-      "content": "Londra'daki National Gallery, koleksiyonuna ilk kez dahil edilen iki yeni tabloyu aralık ayından itibaren özel bir sergilemeyle izleyiciye sunuyor. Hükümetin Kültürel Bağışlar Programı kapsamında Todd Longstaffe-Gowan ve Tim Knox aracılığıyla müzeye tahsis edilen İtalyan ressam Camillo Procaccini'nin 1598-1599 tarihli 'Araf'a İniş' adlı eseri 6 numaralı odada sergileniyor. Milan yakınlarındaki bir manastır kompleksinden gelen yarım ay şeklindeki bu tuval, çarmıha geriliş sonrasındaki olayları ele alıyor. Müzenin 39 numaralı odasında yer alan bir diğer yeni eser ise Hollandalı ressam Isaac de Moucheron'un 1710 ile 1720 yılları arasında yaptığı bilinen 'Güney Yönünden Vatikan Manzarası' tablosu oldu. Brian ve Janice Capstick'in desteğiyle edinilen bu tuval, Roma silüetini ve St. Peter Bazilikası'nı farklı bir perspektiften yansıtıyor. National Gallery Direktörü Sir Gabriele Finaldi, yeni kazanılan bu iki tablonun aralık ayında sergilenmesinden duyduğu memnuniyeti dile getirdi. Eserler, müzenin koleksiyonunda sanatseverlerin ziyaretine açıldı."
+      "title": "Ulusal Galeri Koleksiyonuna Yeni Eserler Ekledi",
+      "excerpt": "Londra'daki Ulusal Galeri, İtalyan ressam Camillo Procaccini ile Hollandalı ressam Isaac de Moucheron'un eserlerini koleksiyonuna kattı.",
+      "content": "Londra'daki Ulusal Galeri, koleksiyonuna ilk kez dahil edilen sanatçıların eserlerini içeren yeni bir sergi düzenliyor. İtalyan ressam Camillo Procaccini'nin 1598-1599 tarihli 'Araf'a İniş' adlı eseri, Hükümet Kültür Hediyeleri Programı kapsamında alındı ve 2026 yılında galeriye tahsis edildi. Milano yakınlarındaki bir manastırdan gelen panel üzerine yağlıboya eser, İtalyan resminde nadir görülen bir konuyu ele alıyor. Hollandalı ressam Isaac de Moucheron'un 1710 ile 1720 yılları arasında yaptığı tahmin edilen 'Güney Yönünden Vatikan Manzarası' adlı tuval üzerine yağlıboya eseri ise Brian ve Janice Capstick'in desteğiyle koleksiyona kazandırıldı. Sanatçının Roma silüetini yansıtan eseri, stüdyoda yapılmış olmasına rağmen açık hava resimlerini andıran bir spontanlık taşıyor. Her iki eser de 9 Aralık 2026 tarihinden itibaren galeri bünyesinde ziyaretçilerle buluşuyor. Galeri yöneticileri, eserlerin sergilenmesinden duydukları memnuniyeti dile getirirken, Kültür Hediyeleri Programı'nın kamusal odaklı bağışları teşvik etmedeki önemine dikkat çekti. Eserlerin farklı odalarda sergilenmeye devam ettiği bildirildi."
     },
     {
       "id": "d147faca510799922d20",
@@ -232,12 +286,12 @@
       "originalTitle": "Nice’s contemporary art museum reopens following controversial redevelopment - The Art Newspaper",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 88,
-      "technicalValue": 80,
-      "brandFit": 92,
-      "title": "Nice'in Çağdaş Sanat Müzesi Tartışmalı Yeniden Geliştirme Sürecinin Ardından Kısmen Yeniden Açıldı",
-      "excerpt": "Yaklaşık üç yıldır kapalı olan Nice'teki Musée d'Art Moderne et d'Art Contemporain, belediye ile mimar arasındaki sözleşme anlaşmazlıklarına ve sendika endişelerine rağmen bugün ziyaretçilerini yeniden ağırlamaya başlıyor.",
-      "content": "Yaklaşık üç yıl kapalı kalan Nice'teki Musée d'Art Moderne et d'Art Contemporain, planlandırılandan daha erken bir tarihte kısmen kapılarını yeniden açıyor. 1990 yılında kurulan müze, 1950'lerden bu yana uzanan sanatsal akımları temsil eden 370 sanatçıya ait 1400'den fazla esere ev sahipliği yapıyor. Müzenin Ocak 2024'te kapanması, 20 hektarlık kentsel park projesinin bir parçasıydı ancak belediye Şubat 2025'te Portekizli mimar João Luís Carrilho da Graça ile olan sözleşmesini feshetmişti. Mart 2026'da göreve gelen belediye başkanı Éric Ciotti, uzun süredir geciken yenileme çalışmaları yerine yıl sonundan önce kısmen yeniden açılacağını duyurmuştu. Bu hızlandırılmış takvim Fransa'nın başlıca işçi sendikalarından biri olan CGT'nin bina durumu, koruma standartları ve erişilebilirlik konusundaki endişelerini tetikledi. Müze müdürü Céline Kopp, koleksiyonu sergilemekten duyduğu memnuniyeti dile getirirken, önceliğin sanat eserlerinin ve ziyaretçilerin güvenliği olduğunu belirtti. Sergi alanlarında aydınlatma ve iklim kontrol ekipmanları yenilenirken, pencerelere UV filtreleri takıldı. Ziyaretçiler Promenade du Paillon'dan yeni bir girişte karşılanırken, kalan bölümlerin inşasının 2029 yılında başlaması ve yaklaşık iki yıl sürmesi planlanıyor."
+      "editorialScore": 82,
+      "technicalValue": 70,
+      "brandFit": 85,
+      "title": "Nice'in Çağdaş Sanat Müzesi Mamac Tartışmalı Yeniden Yapılandırma Sonrası Yeniden Açıldı",
+      "excerpt": "Yaklaşık 3 yıllık kapalı kalma sürecinin ardından Nice'teki Mamac, siyasi gerginlikler ve sendika endişeleri eşliğinde kısmi bir yeniden açılış gerçekleştirdi.",
+      "content": "Yaklaşık 3 yıl kapalı kalan Nice'teki Musée d'Art Moderne et d'Art Contemporain, planlanandan erken bir tarihte ziyaretçilerini yeniden kabul etmeye başladı. 1990 yılında kurulan kurum, 1950'lerden günümüze uzanan akımlardan 370 sanatçının 1.400'den fazla eserine ev sahipliği yapıyor. Müzenin kapanışı, 20 Ocak 2024 tarihinde 20 hektarlık bir kentsel park projesi olan Promenade du Paillon'un ikinci aşaması kapsamında gerçekleşmişti. Süreç, belediyenin Şubat 2025'te Portekizli mimar João Luís Carrilho da Graça ile olan sözleşmesini feshetmesiyle kesintiye uğradı; mimar kararı idari mahkemeye taşıdı. Mart 2026'da göreve gelen belediye başkanı Éric Ciotti, yıl sonundan önce kısmi bir açılış duyurdu. CGT sendikası binanın durumu, erişilebilirlik ve güvenlik standartları konusunda endişelerini dile getirdi. Yönetici Céline Kopp önceliğin güvenlik olduğunu belirterek yaklaşık 100 eserden oluşan yeni bir sergi kurgusu hazırladı. Galerilere yenilenmiş aydınlatma, iklimlendirme sistemleri ve UV filtreleri eklendi. Freaks Architecture tarafından yürütülen yenileme çalışmaları kapsamında Promenade du Paillon'dan yeni bir giriş açıldı. Heykel parkı projesini de içeren kalan inşaat çalışmalarının 2029 yılında başlaması ve yaklaşık 2 yıl sürmesi planlanıyor."
     },
     {
       "id": "5bb49a9a9a3d6c3bbf03",
@@ -251,11 +305,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 40,
+      "technicalValue": 70,
       "brandFit": 90,
-      "title": "Musée du Louvre 2027 Yılında Düzenlenecek Geçici Sergi Programını Açıkladı",
-      "excerpt": "Musée du Louvre, 2027 yılında Centre Pompidou işbirliğiyle düzenlenecek ortak serginin yanı sıra antik Mısır heykelleri, Amazon mitolojisi ve Antonio Canova heykellerine odaklanan kapsamlı bir geçici sergi takvimi duyurdu.",
-      "content": "Musée du Louvre, 2027 yılı boyunca sanatseverlerle buluşacak geçici sergi programını duyurdu. Programın ilk büyük etkinliği, Centre Pompidou'nun 'Constellation' programı kapsamında Louvre'un Dekoratif Sanatlar Departmanı ile ortaklaşa düzenlenecek ve Centre Pompidou koleksiyonundan 150'den fazla eseri ilk kez konuk edecek olan 'The Object' sergisi olacak. Richelieu Kanadı'nda 17 Şubat - 30 Ağustos 2027 tarihleri arasında gerçekleştirilecek sergi, modern ve çağdaş sanatta objenin yerini inceleyecek. Nisan ayında Hall Napoléon'da ziyarete açılacak 'Amazons: Myths and Battles' sergisi ise Yunan antik çağ kültüründen popüler kültüre kadar savaşçı kadın figürünü ele alacak. Britanya Müzesi ortaklığıyla hazırlanan sergi, Quai Branly–Jacques Chirac Müzesi ve Fransa Ulusal Kütüphanesi tarafından destekleniyor. Mısır Antikleri Departmanı'nın kuruluşunun bicentennial yıl dönümünde, 30 Haziran - 15 Aralık 2027 tarihleri arasında 'Revoir Sethi' başlığıyla düzenlenecek sergi, C2RMF işbirliğiyle yürütülen bilimsel analizler ve restorasyon çalışmaları sonucunda detayları ortaya çıkan Seti I kabartmasını ve mezar buluntularını sergileyecek. Son olarak, 6 Ekim 2027 - 3 Ocak 2028 tarihleri arasında Neoklasik heykelin öncüsü Antonio Canova'ya odaklanan büyük bir sergi Hall Napoléon'da yer alacak."
+      "title": "Louvre Müzesi 2027 Yılı Geçici Sergi Programını Açıkladı",
+      "excerpt": "Louvre Müzesi, 2027 yılında düzenleyeceği geçici sergi programını duyurdu. Programda Centre Pompidou koleksiyonundan eserlerin yanı sıra antik Mısır ve neoklasik heykel sergileri yer alıyor.",
+      "content": "Louvre Müzesi, Centre Pompidou'nun renovasyon çalışmaları sürecindeki 'Constellation' programı kapsamında 150'den fazla eseri ilk kez ağırlayacak. Richelieu Kanadı'nda 17 Şubat - 30 Ağustos 2027 tarihleri arasında düzenlenecek 'The Object' başlıklı sergi, modern ve çağdaş sanatta objenin rolünü inceleyecek. Hall Napoléon'da 14 Nisan - 12 Temmuz 2027 tarihlerinde izleyiciyle buluşacak 'Amazons: Myths and Battles' sergisi ise Britanya Müzesi ortaklığıyla hazırlandı. Mısır Antikleri Departmanı'nın kuruluşunun 200. yıl dönümünü kutlayan 'Revoir Sethi' sergisi 30 Haziran - 15 Aralık 2027 tarihleri arasında Mezzanine Napoléon'da yer alacak ve aralarında I. Seti'ye ait kabartmanın da bulunduğu yaklaşık 100 eseri bir araya getirecek. Son olarak, neoklasik heykelin öncülerinden Antonio Canova'ya odaklanan sergi, 6 Ekim 2027 ile 3 Ocak 2028 tarihleri arasında Hall Napoléon'da ziyaret edilebilecek."
     },
     {
       "id": "15845735622bdc689a12",
@@ -276,24 +330,6 @@
       "content": "Venedik'teki Complesso dell'Ospedaletto'da Fondazione In Between Art Film tarafından düzenlenen ve Alessandro Rabottini ile Leonardo Bigazzi'nin küratörlüğünü üstlendiği Canicula sergisi izleyiciyle buluştu. Bireysel ve kolektif tepkileri izleyen sergi, teknolojik aşırı yüklenme, eşitsizlik ve propaganda ile şekillenen kültürel bir manzarayı ele alıyor. Sergi kapsamındaki sekiz hareketli görüntü yerleştirmesinden biri olan Janis Rafa'nın Baby I’m Yours, Forever başlıklı 2026 tarihli eseri dikkat çekiyor. Santa Maria dei Derelitti Kilisesi'ndeki büyük serbest duruşlu bir LED duvar üzerinde kurulan 17 dakikalık tek kanallı video, 8.1 çevre ses sistemi eşliğinde neredeyse hareketsiz tablolardan oluşuyor. Bir et soğutma tesisinde çekilen klostrofobik kurgu, et, makine ve ateşli dans unsurlarını bir araya getiriyor. Bu durum, bedensel tüketim süreçlerini yürüten sistemlerle hazzın birbirinden ayrılmasını zorlaştırıyor. Eserin sunduğu bu rahatsız edici yakınlık, bir görüntünün aynı zamanda güzel, baştan çıkarıcı ve neredeyse katlanılmaz olmasına imkan tanıyor."
     },
     {
-      "id": "451dc74e12b75d6449ee",
-      "category": "Architecture & Design",
-      "source": "Designboom",
-      "sourceDomain": "designboom.com",
-      "publishedAt": "2026-12-21T21:35:56.000Z",
-      "url": "https://www.designboom.com/architecture/top-10-private-houses-2026/",
-      "image": "https://www.designboom.com/twitterimages/uploads/2026/12/fran-silvester-intersecting-cylinders-house-designboom-FB.jpg",
-      "originalTitle": "the best houses of 2026: 10 extraordinary examples of residential architecture - Designboom",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 80,
-      "brandFit": 95,
-      "title": "Tasarım Dünyasından 2026 Yılının En Dikkat Çeken Konut Projeleri",
-      "excerpt": "Yıl boyunca dünya genelindeki konut projeleri, alışıgelmiş mimari kalıpları sorgulayan farklı malzeme ve tasarım anlayışlarını bir araya getirdi.",
-      "content": "Mimarlık alanında 2026 yılı boyunca öne çıkan on konut projesi, yerel malzemeleri ve zorlu coğrafi koşulları yeniden yorumlayan yaklaşımlar sundu. Yunanistan adasında yedi avluyla şekillenen terakota tonlarındaki M Residence ve Hindistan Maharashtra'da mağara benzeri tuğla odalarıyla dikkat çeken Anthill projesi bu örnekler arasında yer aldı. Ecuador'un Chocó ormanındaki Minqa Atelier tasarımı sığınak, orman eğimini takip ederken, Japonya'da Takaaki Fuji ve Yuko Fuji sökülüp taşınabilir Circularity Cabin modelini ele aldı. New York'ta tarımsal atıklardan üretilen yapı sistemi kullanan LTL Architects çalışması ile Norveç'te Viking tekne inşası geleneklerinden ilham alan Helen & Hard tasarımı dikkat çekti. İtalya Ligurya Alpleri'nde eski bir samanlığı ağaç ev konseptiyle buluşturan Officina82, Madrid'de beş kesişen silindirden oluşan Fran Silvestre çalışması, Portekiz Azorlar'da dikey yerleşime sahip SO Arquitetura projesi ve Washington Blakely Island bölgesinde orman içinde konumlanan Wittman Estes tasarımı yılın öne çıkan diğer konutları arasında gösterildi."
-    },
-    {
       "id": "be2646273f86dce2758e",
       "category": "Construction",
       "source": "Engineering News-Record",
@@ -307,9 +343,9 @@
       "editorialScore": 75,
       "technicalValue": 85,
       "brandFit": 80,
-      "title": "Tampa'daki Pendry Kulesi İnşaatında Karmaşık Jeolojik Engeller Aşıldı",
-      "excerpt": "Tampa'daki 39 katlı Pendry Tower projesinin inşası, karstik kayaçlar, aktif bir artesyen kaynak ve dar bir sahil alanında gerçekleştirilen kapsamlı derin temel çalışmalarıyla ilerliyor.",
-      "content": "Tampa Nehri Yürüyüşü boyunca yükselen ve maliyeti yaklaşık 413 milyon dolar olan Pendry Tower projesinin inşası, sahadaki karstik kayaçlar ve aktif bir artesyen kaynak nedeniyle önemli jeolojik engellerle karşılaştı. Genel yüklenici Coastal Construction, sağlam zemin elde etmek amacıyla 284 feet derinliğe kadar inen 232 adet delikli ankraj milini projeye entegre etti. Çalışmalar sırasında sahadaki boşlukları geçebilmek için kalıcı çelik mahfazalar kullanılırken, zemin suyu kontrolü için ise çevrede sürekli çalışan dizel pompalar ve kuyular devreye sokuldu. İki adet 8 feet kalınlığındaki beton temel matı, her biri 14 ila 16 saat süren ve yaklaşık 5 bin 600 küp yarda beton dökümünü içeren gece operasyonlarıyla tamamlandı. Hidratasyon ısısını kontrol altında tutmak amacıyla betonun içerisinden su dolaştırıldı. Projede ayrıca rüzgâr yüklerine karşı dayanıklılığı artırmak için kolonlar ve perde duvarlar içerisine 350'den fazla gömülü çelik bileşen yerleştirildi. Şantiye alanının darlığı nedeniyle malzeme depolama sorunu, Ashley Drive'daki bir şeridin lojistik plana dahil edilmesi ve yüksek platformlar kurulmasıyla çözüldü. İki Yolu Geliştirme tarafından hayata geçirilen ve Arquitectonica tarafından tasarlanan 39 katlı yapının 2027 yazında tamamlanması öngörülüyor."
+      "title": "Derin Temeller ve Jeolojik Zorluklar Tampa'daki Pendry Kulesi'ni Destekliyor",
+      "excerpt": "Tampa'da inşa edilen 39 katlı Pendry Kulesi, karstik formasyonlar ve aktif bir artizan kaynak nedeniyle 284 feet derinliğe ulaşan 232 delinmiş şaft üzerine inşa edildi.",
+      "content": "Tampa'daki Pendry Hotel and Residences projesinde inşaat ekipleri, zemin altındaki büyük bir karstik formasyon ve aktif bir artizan kaynak nedeniyle jeolojik zorluklarla karşılaştı. Genel müteahhit Coastal Construction yürütücülüğündeki projede, bu engelleri aşmak için 284 feet derinliğe kadar inen 232 delinmiş şaft uygulandı. Yaklaşık 413 milyon dolar değerindeki 39 katlı ve 1.4 milyon metrekarelik kule, bu şaftlar ile 8 feet kalınlığındaki iki beton mat temel üzerine oturuyor. Two Roads Development tarafından hayata geçirilen projenin tasarım mimarlığını Arquitectonica üstlenirken, mühendislik ekibinde DeSimone Consulting Engineering ve Langan yer aldı. Ağustos 2023'te başlayan inşaatın 2027 yazında tamamlanması öngörülüyor. Kazı alanındaki yeraltı suyuyla başa çıkmak için 24 saat çalışan pompalar ve kuyular kurulurken, çıkarılan sular arıtma sistemlerinden geçirildi. Kule dış cephesinde 10'dan fazla ticaret kolu görev alırken, yapının cephesi metal yüzgeçler ve üst katlarda yelken adı verilen detaylarla şekillendiriliyor."
     },
     {
       "id": "6350691d150c46517aad",
@@ -322,12 +358,12 @@
       "originalTitle": "How Alex Da Corte Reimagined Marisol’s ‘The Party’ as a Stop-Motion Animation Opera - ARTnews.com",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 85,
+      "editorialScore": 84,
       "technicalValue": 75,
-      "brandFit": 85,
-      "title": "Alex Da Corte Marisol'ün 'The Party' Eserini Stop-Motion Animasyon Operasına Dönüştürdü",
-      "excerpt": "Sanatçı Alex Da Corte, Marisol'ün 1965-1966 tarihli ikonik heykelsi yerleştirmesini yaklaşık 90 dakikalık üç perdelik bir stop-motion animasyon operası olarak yeniden hayat veriyor.",
-      "content": "Sanatçı Alex Da Corte, Marisol'ün aynı adı taşıyan ikonik 1965-1966 tarihli heykel grubunu üç perde ve yaklaşık 90 dakika süren bir stop-motion opera olarak yeniden yorumladı. Buffalo AKG Sanat Müzesi'nde sergilenen ve ardından Philadelphia Sanat Müzesi'ne taşınacak olan bu yapım, son altı yılda hazırlandı. Da Corte, Marisol'ün orijinal 15 figürünün her birini sadık bir şekilde yeniden üretti ve olağandışı boyutları nedeniyle bunları yaklaşık 45 santim boyunda üçte bir ölçekte özel olarak imal ettirdi. Projede, Marisol'ün yüzünün dökümleri yerine Da Corte'nin Marisol kılığına girdiği yüz dökümleri kullanıldı. Figürler heykelsi hareketler sergilerken, çoğunlukla İspanyolca bir opera şarkısı söylüyor. Kompozitör Austin Fisher müzikleri bestelerken, baş animatör Matt Bogacki ve ekip üyeleri stop-motion standardı olan 17 farklı ağız pozisyonunu oluşturmak için geniş çaplı araştırmalar yürüttü. Eser, Da Corte'nin hem çocukluğunda etkilendiği Marisol'e hem de Venezuela'daki kökenlerine ve ailesine bir saygı duruşu niteliği taşıyor."
+      "brandFit": 86,
+      "title": "Alex Da Corte'nin Stop-Motion Operası Marisol Heykelini Yeniden Canlandırıyor",
+      "excerpt": "Sanatçı Alex Da Corte, Marisol'ün 1965-66 tarihli The Party heykelini yaklaşık 90 dakikalık stop-motion operaya uyarladı. Buffalo AKG Art Museum'da sergilenen eser, Philadelphia Museum of Art'a gidecek.",
+      "content": "Sanatçı Alex Da Corte, Marisol'ün 1965-66 tarihli The Party adlı ikonik heykelini yaklaşık 90 dakikalık üç perdelik stop-motion operaya dönüştürdü. Buffalo AKG Art Museum'da sergilenen yapım, sanatçının uzun süredir yaşadığı şehir olan Philadelphia Museum of Art'a taşınacak. Altı yıldan uzun sürede tamamlanan projede Da Corte, Marisol'ün 15 figürünün her birini üçte bir ölçekte, yaklaşık 46 santim boyunda yeniden üretti. Filmin baş animatörü Matt Bogacki ile çalışan ekip, Marisol'ün Life dergisindeki kaynak fotoğraflarını inceledi. Eserin önemli bir değişikliği olarak, Marisol'ün yüzünün oyuncu kalıpları yerine Da Corte'nin yüz kalıpları kullanıldı. Figürler İspanyolca bir opera söylerken, besteci Austin Fisher müziklerde Da Corte ile çalıştı, Buffalo AKG sanat direktörü Cathleen Chaffey ise küratörlük ve danışmanlık yaptı. Da Corte, yapımın el yapımı olmasının ve çok sayıda işbirlikçi barındırmasının önemine dikkat çekti. Animasyon standartlarında 17 farklı ağız pozisyonu oluşturuldu ve demo vokalist Liesl Quigley operayı seslendirdi. Eser, sanatçının çocukluğunda Venezuela'da geçirdiği yıllara ve ailesine bir saygı duruşu niteliği taşıyor."
     },
     {
       "id": "736aea48e4c0f11fff90",
@@ -359,29 +395,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 80,
-      "technicalValue": 75,
-      "brandFit": 85,
-      "title": "La Biennale di Venezia'da Gösterilecek Gu Shi Filminden İlk Detaylar",
-      "excerpt": "Amie Song'un yönetmenliğini üstlendiği Gu Shi filmi, okyanus ile orman arasındaki gizemli bir evde yaşayan dört kişilik bir ailenin yaşadığı olayları ve bellek kaybı temasını işliyor.",
-      "content": "Amie Song tarafından yönetilen ve yapımcılığını Osmanthus Studios, Alien Makes Film ile Electric Eel Films şirketlerinin üstlendiği Gu Shi, Venedik Uluslararası Film Festivali'nin seçkisinde yer alıyor. ABD, Hong Kong ÖİB ve Tayland ortak yapımı olan film, okyanus ile orman arasında gizemli bir eve varan dört kişilik bir ailenin hikayesini konu alıyor. Yaşanan bir kazanın ardından oğullarının yatağa bağımlı hale gelmesiyle aile, insanlara unutmayı vadeden okyanus hikayeleri anlatma ritüeline yöneliyor. Kaybolan çocukluk anıları ile yeşil elbiseli bir kız arasında bağ kurmaya çalışan kız çocuğu, gerçeğin ve hikayenin sınırlarının çözüldüğü bir süreçte hatırlama biçimini seçmek zorunda kalıyor. Yönetmen Amie Song, eserin çağdaş dönem için siyasi bir alegori işlevi gördüğünü belirtiyor. Ailenin her bireyinin geçmişle yüzleşme veya kaçınma biçimlerini ele alan yapım, kolektif amnezinin yaygınlaştığı bir dönemde hafızanın kırılganlığı üzerine bir meditasyon niteliği taşıyor. Prodüksiyon ortakları arasında Amerika Birleşik Devletleri'nden Osmanthus Studios, Hong Kong'dan Alien Makes Film ve Tayland'dan Electric Eel Films bulunuyor."
-    },
-    {
-      "id": "ed6782a11b2d731968b9",
-      "category": "Art & Exhibitions",
-      "source": "The Art Newspaper",
-      "sourceDomain": "theartnewspaper.com",
-      "publishedAt": "2026-12-17T16:09:05.026Z",
-      "url": "https://www.theartnewspaper.com/2026/12/17/manga-anime-art-world-seal-approval-blockbuster-museum-shows",
-      "image": "https://cdn.sanity.io/images/cxgd3urn/production/ca8bbd9a903a965a84abe4de3774d7d23ea940c6-2135x1201.jpg?rect=67,0,2002,1201&w=1200&h=720&q=85&fit=crop&auto=format",
-      "originalTitle": "Manga and anime get art world seal of approval with blockbuster museum shows - The Art Newspaper",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 40,
-      "brandFit": 80,
-      "title": "Manga ve Anime Kültürü Dünya Çapındaki Müzelerde Geniş Yer Buluyor",
-      "excerpt": "Manga ve anime, dünya genelindeki müze sergileri ve müzayedelerdeki yüksek satış rakamlarıyla sanat dünyasında daha fazla yer edinirken, bu popüler kültür biçimleri kurumsal düzeyde kabul görmeye devam ediyor.",
-      "content": "Manga ve anime, dünyanın dört bir yanındaki müzelerde düzenlenen büyük sergilerle sanat dünyasında kabul görmeye devam ediyor. New York'tan Hong Kong'a uzanan merkezlerde bu görsel kültür biçimlerine adanan etkinlikler izleyiciyle buluşurken, eserler müzayedelerde de dikkat çekici alıcı buluyor. Modern manga, 19 ve 20. yüzyılların dönemeçlerinde ortaya çıkarken, anime ise 20. yüzyıldan itibaren küresel bir fenomene dönüşmüştür. Bu anlatı sanatlarıyla büyüyen nesiller artık sanatçılar, küratörler, koleksiyoncular ve önemli harcama gücüne sahip kültürel tüketiciler olarak sektörde yer almaktadır. British Museum'un 2019 yılında gerçekleştirdiği manga sergisi, kurumun o dönemdeki en genç izleyici kitlesini çekerek önemli bir dönüm noktası oluşturdu. Singapur'daki ArtScience Museum, Paris'teki Musée Guimet, Tokyo'daki National Art Center ve Los Angeles'taki Lucas Museum of Narrative Art gibi kurumlar da benzer sergilere ev sahipliği yaptı. Hong Kong'daki M+ müzesinde sergilenen Oscar Chan Yik-long'un işleri gibi projeler, bu kültürün çağdaş sanat üzerindeki derin etkisini ortaya koymaktadır. Öte yandan Christie's gibi müzayede evleri, anime ve manga temalı çevrim içi satışlarda beklentilerin üzerinde sonuçlar elde etti. Uzmanlar, bu küresel eğilimin kimlik, teknoloji ve çevre krizi gibi toplumsal meseleleri ele almak adına güçlü bir zemin sunduğunu belirtmektedir."
+      "technicalValue": 70,
+      "brandFit": 90,
+      "title": "Amie Song İmzalı Gu shi Venedik Uluslararası Film Festivali'nde İzleyiciyle Buluşuyor",
+      "excerpt": "Amie Song'un yönettiği Gu shi adlı film, okyanus ile orman arasındaki gizemli bir eve varan dört kişilik bir ailenin yaşadığı krizi ve hafıza temalarını işliyor.",
+      "content": "Amie Song tarafından yönetilen Gu shi, okyanus ile orman arasında gizemli bir eve varan ve isimsiz bir kriz hisseden dört kişilik bir ailenin hikayesini anlatıyor. Olaylar, oğullarının yatağa mahkûm kalmasına yol açan bir kaza sonrasında ailenin okyanus hakkında hikayeler anlatma ritüeline yönelmesiyle gelişiyor. Tekrarlayan kabusların etkisindeki kız çocuk, kayıp çocukluk anılarının evle ve yeşil elbiseli bir kızla bağlantılı olduğunu fark ediyor. Yönetmen Amie Song, filmdeki aile dinamiklerinin çağdaş dönem için siyasi bir alegori işlevi gördüğünü, bastırılmış bir aile sırrı etrafında şekillenen yapımın hafızanın kırılganlığı üzerine bir meditasyon olduğunu belirtiyor. Osmanthus Studios, Alien Makes Film ve Electric Eel Films ortaklığıyla üretilen yapımın küresel tanıtım ve basın operasyonları La Biennale di Venezia bünyesinde yürütülüyor."
     },
     {
       "id": "0f087e9d6ee548b33ea2",
@@ -418,24 +436,6 @@
       "title": "Victoria and Albert Müzesi Osmanlı Sanatı Çevrim İçi Kursu Düzenliyor",
       "excerpt": "Victoria and Albert Müzesi, 14. yüzyıldan 19. yüzyılın sonuna kadar Osmanlı sanatı ve mimarisini inceleyen beş haftalık çevrim içi bir kurs duyurdu.",
       "content": "Victoria and Albert Müzesi, Osmanlı İmparatorluğu'nun sanatsal mirasını ele alan \"Art of the Ottomans: Faith, Beauty and Power\" başlıklı çevrim içi bir kurs sunuyor. 22 Şubat 2027 ile 22 Mart 2027 tarihleri arasında gerçekleştirilecek olan programın ücreti 125,00 GBP olarak belirlendi. Sanat tarihçisi Dr. Antonia Gatward Cevizli liderliğinde yürütülecek dersler, katılımcılara Bursa'daki Yeşil Cami'den İstanbul'daki Dolmabahçe Sarayı'na kadar uzanan bir görsel yolculuk vadediyor. Beş hafta sürecek olan canlı oturumların ardından, katılımcılara ders kayıtlarına erişim için ek beş hafta süre tanınıyor. Kurs programı, Osmanlı çinilerinden halılara, el yazmalarından mimari eserlere kadar geniş bir yelpazeyi kapsıyor. İstanbul'daki Sabancı Üniversitesi'nde ders vermiş olan Cevizli, Doğu ile Batı arasındaki kültürel alışverişe odaklanıyor. Kurs, 18 yaş ve üzeri katılımcılara açık olup genel kayıtlar 4 Aralık 2026 tarihinde başladı."
-    },
-    {
-      "id": "941dbc79439cef82c924",
-      "category": "Galleries & Museums",
-      "source": "The National Gallery, London",
-      "sourceDomain": "nationalgallery.org.uk",
-      "publishedAt": "2026-12-13T22:18:25.000Z",
-      "url": "https://www.nationalgallery.org.uk/paintings/camillo-procaccini-descent-into-limbo",
-      "image": "https://www.nationalgallery.org.uk/paintings/camillo-procaccini-descent-into-limbo",
-      "originalTitle": "Camillo Procaccini | Descent into Limbo | NG6714 - The National Gallery, London",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 35,
-      "brandFit": 85,
-      "title": "Camillo Procaccini'nin Kayıp Araf'tan İniş Tablosu Londra'daki National Gallery'de Sergileniyor",
-      "excerpt": "İtalya sanat piyasasında 2017 yılında yeniden ortaya çıkan ve Camillo Procaccini'ye ait olduğu belirlenen 1598 tarihli Araf'tan İniş tablosu, Londra'daki National Gallery koleksiyonuna katıldı.",
-      "content": "İtalyan sanatçı Camillo Procaccini'nin 1598-1599 yıllarında ahşap üzerine yağlı boya olarak yaptığı Araf'tan İniş isimli lunet biçimindeki tablosu Londra'daki National Gallery'de sergilenmeye başlandı. Pavia'daki bir kartoziye ait olan ve Napolyon dönemindeki manastır mülklerine el konulmasından önce kayıt altına alınan eser, 2017 yılında İtalyan sanat piyasasında yeniden gün yüzüne çıktı. Kültür Hediyeleri Programı kapsamında Hükümet aracılığıyla kabul edilerek mübadele edilen 55,2 x 111,6 santimetre boyutlarındaki eser, kurumun 6 numaralı odasında yer alıyor. İsa'nın çarmıha gerilişi ile dirilişi arasında ölüler diyarına inerek ataların ruhlarını özgürleştirmesini konu alan kompozisyon, dönemin Karşı Reformasyon ideallerine dayanıyor. Eserin yatay düzenlemesi, yapının orijinal mimari bağlamına uyum sağlarken, Correggio'nun geceleri işleyen tasvirleriyle diyalog kuruyor. Tablonun güncel çerçevesi, Pavia'daki manastırda bulunan orijinal ahşap oymaların ölçü ve desenleri kopyalanarak hazırlandı."
     }
   ]
 }

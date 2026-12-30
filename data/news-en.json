@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "en",
-  "generatedAt": "2026-12-28T11:57:30.979Z",
+  "generatedAt": "2026-12-30T03:33:13.757Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -20,13 +20,13 @@
   "categoryCounts": {
     "Art & Exhibitions": 5,
     "Exhibitions": 2,
-    "Galleries & Museums": 5,
+    "Galleries & Museums": 4,
     "Architecture & Design": 6,
     "Construction": 1,
     "Urban Transformation": 0,
     "Kadıköy": 0,
     "Technical & Legal": 0,
-    "Fashion & Luxury": 1
+    "Fashion & Luxury": 2
   },
   "coverage": {
     "Art & Exhibitions": {
@@ -40,7 +40,7 @@
       "targetMet": false
     },
     "Galleries & Museums": {
-      "count": 5,
+      "count": 4,
       "target": 4,
       "targetMet": true
     },
@@ -70,13 +70,49 @@
       "targetMet": false
     },
     "Fashion & Luxury": {
-      "count": 1,
+      "count": 2,
       "target": 3,
       "targetMet": false
     }
   },
   "total": 20,
   "articles": [
+    {
+      "id": "6c95b5912c1c647db25f",
+      "category": "Art & Exhibitions",
+      "source": "The Art Newspaper",
+      "sourceDomain": "theartnewspaper.com",
+      "publishedAt": "2026-12-29T09:07:50.330Z",
+      "url": "https://www.theartnewspaper.com/2026/12/29/the-must-see-exhibitions-of-2027-from-rembrandt-to-caravaggio-and-frida-kahlo",
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/a366208c41f57aa9a9d8298aba4a208e0f5f039e-2478x3150.jpg?rect=0,832,2478,1487&w=1200&h=720&q=85&fit=crop&auto=format",
+      "originalTitle": "The must-see exhibitions of 2027: from Rembrandt to Caravaggio and Frida Kahlo - The Art Newspaper",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 90,
+      "technicalValue": 50,
+      "brandFit": 95,
+      "title": "Must-See Art Exhibitions Scheduled for 2027",
+      "excerpt": "International exhibitions featuring master artists such as Rembrandt, Caravaggio, and Frida Kahlo will anchor the global art calendar in 2027.",
+      "content": "International cultural institutions have announced major exhibition programming scheduled for the year 2027, featuring retrospectives of renowned historical artists. Fondation Beyeler in Switzerland is preparing to host the nation's first retrospective dedicated to Mexican painter Frida Kahlo, bringing together approximately 50 self-portraits and paintings on loan from public and private collections. In London, Tate Modern will mark the anniversary of Claude Monet's death with a survey staged in collaboration with the Musée de l'Orangerie, displaying more than 60 paintings that trace the artist's engagement with light and industrialisation. Meanwhile, the Detroit Institute of Arts will present an exhibition focused on the models of Italian Baroque painter Caravaggio, gathering roughly 30 works by the artist with support from the Italian Ministry of Culture. This represents the largest gathering of Caravaggio's works in the United States since 1985. Additional programming across London, Amsterdam, Paris, and New York will feature printmaking and biographical surveys of Rembrandt van Rijn throughout the year."
+    },
+    {
+      "id": "636c411ef5af46a4e580",
+      "category": "Fashion & Luxury",
+      "source": "Wallpaper*",
+      "sourceDomain": "wallpaper.com",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "url": "https://www.wallpaper.com/fashion-beauty/best-fashion-exhibitions-2027",
+      "image": "https://cdn.mos.cms.futurecdn.net/9H4o6s6W7S4f6e2TfmnPTe-1844-80.jpg",
+      "originalTitle": "Unmissable fashion exhibitions to add to your calendar in 2027 - Wallpaper*",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 75,
+      "technicalValue": 60,
+      "brandFit": 85,
+      "title": "Global Fashion Exhibitions Set for 2027 Cultural Calendars Worldwide",
+      "excerpt": "Museums and institutions across major cultural hubs such as New York, London, Paris, and Antwerp are preparing extensive exhibitions for 2027 exploring historic and contemporary designers, haute couture creations, and intersections with art.",
+      "content": "Art and design institutions worldwide have announced a series of exhibitions opening in 2027 to examine various facets of fashion. The FIT Museum in New York will present a bilingual exhibition featuring Willy Chavarria and Bárbara Sánchez-Kane, while the Metropolitan Museum of Art’s Costume Institute prepares an exhibition focusing on everyday materials that replaces a previously planned John Galliano showcase. In London, V&A East will host a South Asian exhibition featuring over 200 pieces from Bangladesh, India, Nepal, Pakistan, and Sri Lanka. V&A South Kensington has scheduled an immersive exhibition examining the period between 1972 and 1985. In Paris, the Musée des Arts Décoratifs will exhibit three decades of haute couture by Viktor&Rolf, and the Musée Yves Saint Laurent will reopen following renovations. MoMu in Antwerp will display Azzedine Alaïa's collection of works by fellow designers. Institutions such as the Barbican and V&A Dundee have also announced programming centered on literature, fashion, and jewellery design."
+    },
     {
       "id": "9f364ddad79c3a8d6145",
       "category": "Architecture & Design",
@@ -124,12 +160,12 @@
       "originalTitle": "Roméo Mivekannin Turns Paris’s Quai Branly Museum into a Space of Reckoning for France’s Colonial Past - ARTnews.com",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 50,
-      "brandFit": 80,
-      "title": "Roméo Mivekannin Confronts France's Colonial Past at Paris Museum",
-      "excerpt": "On view at the Musée du Quai Branly–Jacques Chirac in Paris, Roméo Mivekannin's Silent Violence exhibition addresses France's colonial-era human zoos and institutional structures.",
-      "content": "Opening at the Musée du Quai Branly–Jacques Chirac in Paris, the exhibition titled Silent Violence presents the works of artist Roméo Mivekannin. Born in Ivory Coast and tracing his lineage to King Béhanzin of Dahomey, the Beninese French artist paints enlargements of archival photographs documenting colonial-era human zoos staged between the 1870s and 1930s onto unstretched cloths. These giant suspended canvases are stained with earthy pigments derived from ritual elixir baths. By painting his own portrait among the anonymous faces, Mivekannin disrupts the historical record and eliminates the passive stance of the observer. His practice integrates art history, ethnography, architecture, and Vodun cosmology. On view through April 4, the exhibition begins with skeletal iron sculptures representing historical Parisian museums built during the French colonial empire that previously held looted African cultural heritage. Rather than focusing merely on possession, Mivekannin advocates for the circulation of works and images so that beauty remains accessible to everyone."
+      "editorialScore": 82,
+      "technicalValue": 60,
+      "brandFit": 85,
+      "title": "Roméo Mivekannin Confronts Colonial History at the Quai Branly Museum",
+      "excerpt": "The Musée du Quai Branly-Jacques Chirac in Paris hosts giant paintings by Roméo Mivekannin featuring archival photographs from colonial-era human zoos.",
+      "content": "The Musée du Quai Branly-Jacques Chirac in Paris is hosting an exhibition titled Silent Violence by Beninese French artist Roméo Mivekannin, on view through April 4. The exhibition opens with skeletal iron sculptures evoking museum buildings constructed during the French colonial empire, including the Trocadéro, Musée de l'Homme, and Palais de la Porte Dorée. Mivekannin uses unstretched cloth stained with earthy pigments from ritual elixir baths, painting enlargements of archival photographs documenting colonial-era human zoos staged between the 1870s and 1930s. By replacing the faces of unidentified figures with his own black-and-white self-portrait, the artist creates a visual confrontation with the viewer. Born in the Ivory Coast and raised in Benin, Mivekannin is the great-great-grandson of King Béhanzin, the last ruler of the Kingdom of Dahomey. Integrating architecture, art history, and Vodun cosmology, his practice engages with institutional ideologies, colonial memory, and ongoing debates surrounding cultural provenance and restitution."
     },
     {
       "id": "20688928a646504fd705",
@@ -143,11 +179,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 75,
-      "technicalValue": 40,
+      "technicalValue": 60,
       "brandFit": 85,
-      "title": "Venice International Film Festival Announces Industry Accreditation Dates and Guidelines",
-      "excerpt": "La Biennale di Venezia has outlined the accreditation categories, fees, and deadlines for the upcoming Venice Production Bridge during the 84th edition of the festival.",
-      "content": "As part of its commitment to obtaining carbon footprint certification in accordance with the ISO 14067 standard, La Biennale di Venezia has detailed the accreditation framework for the upcoming 84th edition of the Venice International Film Festival, scheduled from 1st to 11th September 2027. The Venice Production Bridge will take place from 2nd to 7th September. Three primary accreditation typologies are available: Industry Gold, Industry Trade, and Industry Professional. Early bird fees are set at € 300 for Gold, € 250 for Trade, and € 200 for Professional, requiring requests by 3rd June 2027 and online payment by 10th June 2027 at 2:30 pm CET. Full fees increase to € 350, € 300, and € 250 respectively, with request deadlines on 29th July 2027 and online payments due by 5th August 2027 at 2:30 pm CET. Late fees, applicable from 30th July 2027 onwards, are established at € 450 for Gold, € 400 for Trade, and € 350 for Professional. Applicants must provide official supporting documents demonstrating active professional engagement within the audiovisual sector to be evaluated by the Registration Office."
+      "title": "Venice Film Festival Announces Industry Accreditation and Application Schedule",
+      "excerpt": "La Biennale di Venezia has announced industry accreditation guidelines, fees, and deadlines for the upcoming Venice Production Bridge during the 84th Venice International Film Festival.",
+      "content": "La Biennale di Venezia aims to secure certification for its carbon footprint calculation under the ISO 14067 standard and achieve carbon neutrality across its scheduled events. The Venice Production Bridge will take place from 2 September to 7 September 2027, alongside the 84th edition of the Venice International Film Festival running from 1 September to 11 September 2027. Accreditation is divided into three tiers: Industry Gold, Industry Trade, and Industry Professional. Early bird applications close on 3 June 2027, with online payment required by 10 June 2027 at 2:30 pm CET. Full fee requests can be submitted until 29 July 2027, and online payments must be completed by 5 August 2027 at 2:30 pm CET. Late applications open on 30 July 2027, with payment available online or at the Accreditation Desk. Applicants must submit official documentation proving active engagement in the audio-visual sector. The issuance of accreditations remains at the sole discretion of La Biennale di Venezia."
     },
     {
       "id": "2372f3ada438cce4d825",
@@ -160,12 +196,30 @@
       "originalTitle": "Perkin&Will’s Suzhou Science and Technology Museum Melds Nature with Futuristic Architecture - Architectural Record",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 75,
+      "editorialScore": 88,
+      "technicalValue": 85,
       "brandFit": 90,
-      "title": "Suzhou Science and Technology Museum Opens its Doors",
-      "excerpt": "Designed by Perkins&Will, the Suzhou Science and Technology Museum in China blends nature and futuristic architecture at the base of Lion Mountain.",
-      "content": "Constructed in the Chinese city of Suzhou, the Suzhou Science and Technology Museum sits at the base of Lion Mountain and along the edge of a lake. Designed by Perkins&Will, the 678,000-square-foot structure is lifted on four immense mushroom columns to allow pedestrian and site flow underneath. Wrapped in a brushed aluminum skin and covered with a planted roof, one end engages the mountain trail network, while the other cantilevered end is topped with photovoltaic panels above the lake. Design director Ralph Johnson states that connections to nature and surroundings determined the selection. As the final piece of a 180-acre cultural campus based on a TLS Landscape master plan, the building features an aluminum rainscreen skin with a woven fabric appearance referencing Suzhou's silk industry. Spanning one below-grade level and three above-ground floors, the interior houses seven permanent galleries featuring immersive exhibits on the natural world, physics, and science history. The visitor route culminates at a viewing platform on the cantilever tip overlooking the lake and Lion Mountain."
+      "title": "Perkins&Will's Suzhou Science and Technology Museum Melds Nature with Futuristic Architecture",
+      "excerpt": "Completed in Suzhou, China, the Suzhou Science and Technology Museum features a futuristic structure lifted on massive mushroom columns. The design team successfully integrated nature with the city's industrial heritage.",
+      "content": "Constructed in Suzhou, China, the Suzhou Science and Technology Museum sits at the base of Lion Mountain and along the edge of a lake. Designed by Perkins&Will, the 678,000-square-foot structure is elevated on four immense mushroom columns that allow the landscape to flow beneath it. Design director Ralph Johnson notes that the scheme was selected primarily for its strong links to the mountain and surrounding landscape. The building's sinuous form is wrapped in brushed aluminum panels arranged in a crisscrossing pattern that references Suzhou's historic silk industry. Landscape lead Zan Stewart incorporated rain gardens featuring native plants to filter runoff and protect the adjacent lake. Spanning one below-grade level and three upper floors, the museum houses seven permanent galleries dedicated to the natural world, physics, and regional technological history. A viewing platform at the tip of the structure's cantilever overlooks the lake and Lion Mountain."
+    },
+    {
+      "id": "9f2b882c19294036cc56",
+      "category": "Architecture & Design",
+      "source": "Designboom",
+      "sourceDomain": "designboom.com",
+      "publishedAt": "2026-12-23T10:56:15.000Z",
+      "url": "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront/",
+      "image": "https://www.designboom.com/twitterimages/uploads/2026/12/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront-designboom-1200.jpg",
+      "originalTitle": "snøhetta and batlleiroig win competition for liceu mar, a cultural landmark on barcelona's waterfront - Designboom",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 86,
+      "technicalValue": 80,
+      "brandFit": 90,
+      "title": "Snøhetta and Batlleiroig Win Competition for Liceu Mar on Barcelona Waterfront",
+      "excerpt": "A team led by Snøhetta and Batlleiroig has won an international architecture competition to transform Barcelona's Moll d’Espanya into a cultural destination featuring a performing arts center.",
+      "content": "A team led by Snøhetta and Batlleiroig won the international architecture and urban design competition for Liceu Mar, transforming the Moll d’Espanya at Port Vell into a cultural destination combining a performing arts center and public landscape. Titled Ona de Llum, the proposal was developed in collaboration with the historic opera house Gran Teatre del Liceu and the Port of Barcelona. The development covers 46,000 square meters, with the cultural building occupying 10 to 15 percent of the site while leaving the remainder for public space. The venue is designed to include an International Centre for New Opera, educational activities through Petit Liceu, and a regular dance season. The competition attracted 55 international submissions. The contract with the winning team is expected to be formalized by the end of February 2027, with a public presentation planned from March onwards. The development forms part of the second major transformation of Port Vell following the 1992 Olympic Games, coinciding with Barcelona's designation as World Capital of Architecture 2026."
     },
     {
       "id": "65ca3aa7beb46c044520",
@@ -196,12 +250,12 @@
       "originalTitle": "The top 10 houses of 2026, as picked by architecture director Ellie Stathaki - Wallpaper*",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 75,
-      "brandFit": 90,
-      "title": "Wallpaper* Architecture Director Ellie Stathaki Selects the Top 10 Houses of 2026",
-      "excerpt": "Wallpaper* architecture director Ellie Stathaki has curated the most notable residential designs of 2026, bringing together global projects across diverse geographies.",
-      "content": "Wallpaper* Architecture and Environment Director Ellie Stathaki has compiled the top 10 residential projects for 2026. The selection features diverse homes, including House in Narutaki in Kyoto, updated within strict preservation rules, and a Gujarat home by Studio Sangath centered around sapodilla trees in India. In South Africa, Kenmore acts as a viewing platform designed by SAOTA, while Jennifer Bonner's Kate's House in Florida challenges local HOA guidelines. Australia's Sculpted House combines brutalist concrete echoes with earthy bricks. Coyote House in New Mexico stems from a zoomorphic dream vision, and Canada's Skybox offers a modest profile in Nova Scotia. Casa das Palmeiras in São Paulo operates as a low-lying urban sanctuary, whereas Tosin Oshinowo's OA House rests on the coastline of Ikaare Island in Nigeria. Finally, Meadow House near London by Ström Architects nods formally to modernist architecture."
+      "editorialScore": 90,
+      "technicalValue": 85,
+      "brandFit": 95,
+      "title": "Wallpaper* Architecture Director Ellie Stathaki Picks the Top 10 Houses for 2026",
+      "excerpt": "Wallpaper* architecture director Ellie Stathaki has curated the most notable residential designs of 2026. Spanning diverse geographies and approaches, this selection highlights the breadth of contemporary architecture.",
+      "content": "Wallpaper* architecture director Ellie Stathaki has reviewed the past year's residential architecture to select the top 10 houses for 2026. The curation spans a wide variety of projects, ranging from a sensitively updated urban residence in the historic fabric of Kyoto, Japan, to a modest dwelling in Gujarat, India, anchored around two existing sapodilla trees. Other notable selections include a Cape Town home perched on a sloped site to maximize long vistas, and a South Florida residence that challenges local zoning restrictions. The list also features a sculptural, brutalist-inspired Australian home, a zoomorphic camp design in New Mexico, a modest timber structure in Nova Scotia, an urban sanctuary nestled among palm trees in São Paulo, a coastal retreat off the Lagos lagoon in Nigeria, and a modernist-influenced family residence near London. Together, these projects demonstrate how contemporary residential architects respond to distinct regional contexts, topography, and client briefs."
     },
     {
       "id": "6a44824f67be9e212011",
@@ -214,12 +268,12 @@
       "originalTitle": "Acquired by the National Gallery – first pictures by Procaccini and de Moucheron in new Christmas display - The National Gallery, London",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 45,
+      "editorialScore": 80,
+      "technicalValue": 65,
       "brandFit": 85,
-      "title": "National Gallery Exhibits Paintings by Procaccini and de Moucheron for First Time",
-      "excerpt": "The National Gallery in London has added two works by Italian and Dutch artists to its collection. Paintings by Camillo Procaccini and Isaac de Moucheron are on display at the museum starting in December.",
-      "content": "The National Gallery in London is presenting two newly acquired paintings on special display starting in December. Camillo Procaccini's 1598-1599 painting 'Descent into Limbo' was allocated to the institution under the Cultural Gifts Scheme by HM Government from Todd Longstaffe-Gowan and Tim Knox. The lunette-shaped panel, originally from a monastery complex near Milan, depicts the narrative following the Crucifixion and is now on display in Room 6. Another addition to the collection is Isaac de Moucheron's 'A view of the Vatican, looking south', created around 1710-1720. Acquired through the support of Brian and Janice Capstick, the canvas captures the Rome skyline and St Peter's Basilica from an unusual perspective and is exhibited in Room 39. National Gallery Director Sir Gabriele Finaldi expressed gratitude for the allocations and support that enabled the acquisition of these works. Both paintings are accessible to visitors at the museum."
+      "title": "National Gallery Acquires New Works for Collection",
+      "excerpt": "The National Gallery in London has added works by Italian painter Camillo Procaccini and Dutch painter Isaac de Moucheron to its collection.",
+      "content": "The National Gallery in London is featuring newly acquired works by artists joining its collection for the first time. Camillo Procaccini's 1598–1599 panel painting 'Descent into Limbo' was accepted under the Cultural Gifts Scheme by HM Government and allocated to the gallery in 2026. Originally set into a monastery near Milan, the work depicts a rare subject in Italian painting. Meanwhile, Dutch painter Isaac de Moucheron's 'A view of the Vatican, looking south', created around 1710–20, was acquired through the support of Brian and Janice Capstick. The canvas captures a Rome skyline with a spontaneous perspective. Both works went on special display for the Christmas season starting December 9, 2026. Gallery directors expressed gratitude for the government scheme and private support that enabled the acquisitions. The paintings are currently exhibited in designated rooms within the gallery, offering visitors an opportunity to view these recent additions to the institution's permanent holdings."
     },
     {
       "id": "d147faca510799922d20",
@@ -232,12 +286,12 @@
       "originalTitle": "Nice’s contemporary art museum reopens following controversial redevelopment - The Art Newspaper",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 88,
-      "technicalValue": 80,
-      "brandFit": 92,
-      "title": "Nice's Contemporary Art Museum Reopens Following Controversial Redevelopment",
-      "excerpt": "Closed for nearly three years, Nice's Musée d'Art Moderne et d'Art Contemporain is welcoming visitors again today despite municipal contract disputes with its architect and union concerns.",
-      "content": "After being closed for nearly three years, the Musée d'Art Moderne et d'Art Contemporain in Nice is partially reopening ahead of anticipated schedules amid political tensions surrounding its renovation. Inaugurated in 1990, the institution holds more than 1,400 works by roughly 370 artists spanning artistic movements from the 1950s onward. The museum's January 2024 closure was initially part of an urban park project, but the redevelopment encountered a setback in February 2025 when the municipality terminated its contract with architect João Luís Carrilho da Graça, prompting a legal compensation claim. Following his election in March 2026, Mayor Éric Ciotti announced a partial reopening before the end of the year rather than an extended closure. This accelerated timetable drew criticism from representatives of the CGT trade union regarding building conditions and safety. Museum director Céline Kopp emphasized that artwork and visitor safety remained the primary priority. Galleries have been equipped with updated lighting, climate-control systems, and UV filters. Visitors will encounter a new entrance from the Promenade du Paillon, while construction on the remainder of the site is scheduled to begin in 2029 and take approximately two years."
+      "editorialScore": 82,
+      "technicalValue": 70,
+      "brandFit": 85,
+      "title": "Nice's Contemporary Art Museum Mamac Reopens Following Controversial Redevelopment",
+      "excerpt": "Following nearly three years behind closed doors, Nice's Mamac has staged a partial reopening amid political tensions and trade union concerns.",
+      "content": "After nearly 3 years behind closed doors, Nice's Musée d'Art Moderne et d'Art Contemporain has begun welcoming visitors again earlier than anticipated. Established in 1990, the institution houses over 1,400 works by roughly 370 artists spanning movements from the 1950s onward. The museum's closure in January 2024 formed part of the second phase of the Promenade du Paillon urban park project. The redevelopment encountered a setback in February 2025 when the municipality terminated its contract with architect João Luís Carrilho da Graça, who subsequently contested the decision in court. Following his election in March 2026, Mayor Éric Ciotti announced a partial reopening before the end of the year. The CGT trade union raised concerns regarding building conditions, accessibility, and safety standards. Director Céline Kopp stated that safety remained the priority while introducing a new arrangement featuring approximately 100 works. Galleries were fitted with updated lighting, climate-control equipment, and UV filters. A new entrance from the Promenade du Paillon was introduced under the direction of Freaks Architecture. Construction for the remaining site, including a sculpture park, is scheduled to begin in 2029 and last about 2 years."
     },
     {
       "id": "5bb49a9a9a3d6c3bbf03",
@@ -251,11 +305,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 85,
-      "technicalValue": 40,
+      "technicalValue": 70,
       "brandFit": 90,
-      "title": "Musée du Louvre Announces Comprehensive Programme of Temporary Exhibitions for 2027",
-      "excerpt": "The Musée du Louvre has announced its 2027 temporary exhibition schedule, featuring a collaboration with the Centre Pompidou, alongside explorations of Amazons, Seti I, and Antonio Canova.",
-      "content": "The Musée du Louvre has released its exhibition schedule for 2027, featuring four distinct temporary presentations across its galleries. From 17 February to 30 August 2027, the Richelieu Wing will host 'The Object', marking the first time the Louvre receives over 150 works from the Centre Pompidou collection as part of its 'Constellation' programme. Curated by Olivier Gabet, Marie-Ange Brayer, and Sophie Duplaix, the exhibition examines the role of the object in modern and contemporary art from Picasso to Sheila Hicks. Running from 14 April to 12 July 2027, 'Amazons: Myths and Battles' in the Hall Napoléon explores the warrior women myth through history, archaeology, and pop culture in partnership with the British Museum. To mark the bicentennial of the Department of Egyptian Antiquities, the Mezzanine Napoléon will present 'Revoir Sethi' from 30 June to 15 December 2027, displaying the newly restored relief of Pharaoh Seti I alongside approximately one hundred objects following scientific analyses conducted with C2RMF. Finally, an exhibition dedicated to Neoclassical sculptor Antonio Canova will run from 6 October 2027 to 3 January 2028 in the Hall Napoléon under the direction of Stéphanie Deschamps-Tan."
+      "title": "Louvre Museum Announces 2027 Temporary Exhibition Programme",
+      "excerpt": "The Louvre Museum has released its temporary exhibition schedule for 2027, featuring collaborative loans from the Centre Pompidou, ancient Egyptian antiquities, and neoclassical sculpture.",
+      "content": "The Louvre Museum will host over 150 works from the Centre Pompidou's collection as part of its 'Constellation' programme during renovations. Titled 'The Object', the exhibition will run from 17 February to 30 August 2027 in the Richelieu Wing. Organized in partnership with the British Museum, 'Amazons: Myths and Battles' will be presented in the Hall Napoléon from 14 April to 12 July 2027. Celebrating the bicentennial of the Department of Egyptian Antiquities, 'Revoir Sethi' will run from 30 June to 15 December 2027 in the Mezzanine Napoléon, showcasing around one hundred objects including the recently restored relief of Pharaoh Seti I. Additionally, an exhibition dedicated to the sculptor Antonio Canova is scheduled from 6 October 2027 to 3 January 2028 in the Hall Napoléon."
     },
     {
       "id": "15845735622bdc689a12",
@@ -276,24 +330,6 @@
       "content": "Curated by Alessandro Rabottini and Leonardo Bigazzi and presented by Fondazione In Between Art Film at the Complesso dell'Ospedaletto in Venice, the Canicula exhibition explores individual and collective responses to a cultural landscape shaped by technological overload, inequality, and propaganda. Among the eight moving-image installations featured in the exhibition, Janis Rafa's 2026 single-channel video Baby I’m Yours, Forever stands out. Installed on a large freestanding LED wall inside the Church of Santa Maria dei Derelitti, the 17-minute work unfolds through linked, nearly static tableaux accompanied by an 8.1 surround sound system. Filmed inside a meat refrigeration facility, the claustrophobic staging intertwines flesh, machinery, and feverish dancing, making pleasure difficult to disentangle from the systems processing bodies for consumption. This uncomfortable proximity allows an image to remain simultaneously beautiful, seductive, and almost unbearable."
     },
     {
-      "id": "451dc74e12b75d6449ee",
-      "category": "Architecture & Design",
-      "source": "Designboom",
-      "sourceDomain": "designboom.com",
-      "publishedAt": "2026-12-21T21:35:56.000Z",
-      "url": "https://www.designboom.com/architecture/top-10-private-houses-2026/",
-      "image": "https://www.designboom.com/twitterimages/uploads/2026/12/fran-silvester-intersecting-cylinders-house-designboom-FB.jpg",
-      "originalTitle": "the best houses of 2026: 10 extraordinary examples of residential architecture - Designboom",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 80,
-      "brandFit": 95,
-      "title": "Residential Architecture Highlights Ten Standout Houses from 2026",
-      "excerpt": "Throughout the year, residential projects worldwide combined diverse material and design approaches that challenged conventional architectural patterns.",
-      "content": "Ten prominent residential projects featured throughout 2026 offered approaches that reinterpreted local materials and challenging geographical conditions. Examples included the terracotta-colored M Residence on a Greek island shaped by seven courtyards and the Anthill project in Maharashtra, India, characterized by subterranean brick chambers. A refuge by Minqa Atelier in Ecuador's Chocó forest followed the slope of the site, while Takaaki Fuji and Yuko Fuji explored a dismantlable Circularity Cabin in Japan. Additional notable designs comprised an all-straw residence by LTL Architects in New York, a Norwegian cabin by Helen & Hard inspired by Viking boatbuilding traditions, a timber retreat by Officina82 in the Italian Ligurian Alps, a geometric house of five intersecting cylinders by Fran Silvestre in Madrid, a compact vertical home by SO Arquitetura in the Azores, and a forest cabin by Wittman Estes on Washington's Blakely Island."
-    },
-    {
       "id": "be2646273f86dce2758e",
       "category": "Construction",
       "source": "Engineering News-Record",
@@ -307,9 +343,9 @@
       "editorialScore": 75,
       "technicalValue": 85,
       "brandFit": 80,
-      "title": "Complex Geological Challenges Overcome During Construction of Tampa's Pendry Tower",
-      "excerpt": "Construction of the 39-story Pendry Tower in Tampa advances with extensive deep foundation work addressing karst formations, an active artesian spring, and a constrained waterfront site.",
-      "content": "Rising along the Tampa Riverwalk, the approximately $413-million Pendry Tower project encountered significant geological hurdles due to subsurface karst formations and an active artesian spring. General contractor Coastal Construction integrated 232 drilled shafts extending as deep as 284 ft to reach competent ground. During excavation, permanent steel casing was utilized to bridge subsurface voids, while continuous diesel pumps and additional wells managed artesian groundwater. Two 8-ft-thick concrete mat foundations were poured during overnight operations lasting 14 to 16 hours each, requiring more than 5,600 cu yd of concrete. Water was circulated through embedded pipes within the mats to control hydration heat. To resist lateral and wind loads, the structure incorporates more than 350 embedded steel components within columns and shear walls. Due to severely restricted material staging space, the team integrated a traffic lane of Ashley Drive into the logistics plan and constructed elevated platforms for steel assembly. Developed by Two Roads Development and designed by Arquitectonica, the 39-story development is anticipated to reach completion in summer 2027."
+      "title": "Deep Foundations and Geological Challenges Anchor Tampa's Pendry Tower",
+      "excerpt": "The 39-story Pendry Tampa tower relies on 232 drilled shafts extending up to 284 feet deep to overcome subsurface karst formations and an active artesian spring.",
+      "content": "Construction crews for the Pendry Tampa Hotel and Residences faced geological challenges including a large karst formation and an active artesian spring beneath the property. General contractor Coastal Construction addressed these issues by installing 232 drilled shafts extending as deep as 284 feet below grade. The roughly $413-million, 39-story tower rests on those shafts and two 8-ft-thick concrete mat foundations. Developed by Two Roads Development, the project features design architecture by Arquitectonica, with structural engineering by DeSimone Consulting Engineering and geotechnical engineering by Langan. Construction began in August 2023, with completion anticipated in summer 2027. Dewatering required 24-hour pumps and well systems to manage artesian water before discharging into the stormwater system. The exterior envelope involves more than 10 trades, incorporating ornamental metal fins and a metal feature known as the sail across upper levels."
     },
     {
       "id": "6350691d150c46517aad",
@@ -322,12 +358,12 @@
       "originalTitle": "How Alex Da Corte Reimagined Marisol’s ‘The Party’ as a Stop-Motion Animation Opera - ARTnews.com",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 85,
+      "editorialScore": 84,
       "technicalValue": 75,
-      "brandFit": 85,
-      "title": "Alex Da Corte Reimagines Marisol's 'The Party' as a Stop-Motion Animation Opera",
-      "excerpt": "Artist Alex Da Corte has brought Marisol's iconic 1965-1966 sculptural installation to life as a nearly 90-minute stop-motion animation opera across three acts.",
-      "content": "Artist Alex Da Corte has transformed Marisol's iconic 1965-1966 sculptural installation into a stop-motion opera spanning three acts and nearly 90 minutes. Currently on view at the Buffalo AKG Art Museum before traveling to the Philadelphia Museum of Art, the production has been in development over the past six years. Da Corte faithfully recreated each of Marisol's 15 figures at one-third scale, custom fabricating them to stand roughly 18 inches tall. A key visual alteration features casts of Da Corte's face as Marisol rather than the original facial casts. Within the film, the sculptures move, gesture, and sing an opera primarily in Spanish. Composer Austin Fisher worked alongside Da Corte on the musical score, while lead animator Matt Bogacki and collaborators implemented the 17 standard mouth positions required for stop-motion animation. The project serves as a tribute by Da Corte to both Marisol, whose work influenced him since his art school years, and to his family's Venezuelan heritage."
+      "brandFit": 86,
+      "title": "Alex Da Corte Reimagines Marisol Sculpture in Stop-Motion Opera",
+      "excerpt": "Artist Alex Da Corte adapted Marisol's 1965-66 sculpture The Party into a nearly 90-minute stop-motion opera. Currently on view at Buffalo AKG Art Museum, the work travels next to the Philadelphia Museum of Art.",
+      "content": "Artist Alex Da Corte transformed Marisol's iconic 1965-66 sculpture The Party into a nearly 90-minute, three-act stop-motion opera. Currently on view at the Buffalo AKG Art Museum, the production will travel to the Philadelphia Museum of Art in the city where Da Corte has long been based. Developed over six years, Da Corte recreated each of Marisol's 15 figures at one-third scale, making them approximately 18 inches tall. Working with lead animator Matt Bogacki, the team researched source photographs of Marisol in publications like Life. In a key alteration, the cast sculptures of Marisol's face were replaced with casts of Da Corte's face. The figures sing an opera primarily in Spanish, with composer Austin Fisher collaborating on the music and Buffalo AKG artistic director Cathleen Chaffey serving as curator and consultant. Da Corte emphasized the handmade nature of the production and the labor of numerous collaborators. Animators created 17 different mouth positions, with demo vocalist Liesl Quigley performing the opera beforehand. The work pays tribute to Marisol and to Da Corte's family and his early years spent in Venezuela."
     },
     {
       "id": "736aea48e4c0f11fff90",
@@ -359,29 +395,11 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 80,
-      "technicalValue": 75,
-      "brandFit": 85,
-      "title": "New Details Emerge Regarding Gu Shi Ahead of Venice Biennale",
-      "excerpt": "Directed by Amie Song, Gu Shi explores memory, isolation, and a mysterious family dynamic set against a backdrop between the ocean and the forest.",
-      "content": "Directed by Amie Song and produced by Osmanthus Studios, Alien Makes Film, and Electric Eel Films, Gu Shi features in the Biennale College Cinema programme. A co-production between the United States, Hong Kong SAR, and Thailand, the narrative follows a family of four arriving at a mysterious house situated between the ocean and the forest. Following an accident that leaves the son bedridden, the family engages in a ritual of telling stories about the ocean. As recurring nightmares haunt the daughter, she senses her missing childhood memories connect to the house and a girl in a green dress. According to the director's statement, the family dynamics serve as a political allegory for the contemporary era, examining how different members confront or avoid their past amid widespread collective amnesia. Father distorts memory through control, mother survives in silence, daughter inherits fragmented truths, and son remains detached. Production entities include Osmanthus Studios in Long Island City, Alien Makes Film in Hong Kong, and Electric Eel Films in Bangkok, with international press representation handled by dedicated agencies in Venice and New York."
-    },
-    {
-      "id": "ed6782a11b2d731968b9",
-      "category": "Art & Exhibitions",
-      "source": "The Art Newspaper",
-      "sourceDomain": "theartnewspaper.com",
-      "publishedAt": "2026-12-17T16:09:05.026Z",
-      "url": "https://www.theartnewspaper.com/2026/12/17/manga-anime-art-world-seal-approval-blockbuster-museum-shows",
-      "image": "https://cdn.sanity.io/images/cxgd3urn/production/ca8bbd9a903a965a84abe4de3774d7d23ea940c6-2135x1201.jpg?rect=67,0,2002,1201&w=1200&h=720&q=85&fit=crop&auto=format",
-      "originalTitle": "Manga and anime get art world seal of approval with blockbuster museum shows - The Art Newspaper",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 40,
-      "brandFit": 80,
-      "title": "Manga and Anime Gain Major Institutional Recognition in Global Museums",
-      "excerpt": "Manga and anime are gaining increased recognition in the art world through museum exhibitions and high-profile auction sales across the globe, reflecting a broader shift in institutional attitudes.",
-      "content": "Manga and anime continue to secure institutional recognition through major museum exhibitions staged from New York to Hong Kong, while also achieving notable sales at auction houses. Rooted in Japan's illustrated storytelling traditions, modern manga emerged in the late 19th and early 20th centuries, alongside the parallel development of anime as a globally influential cultural phenomenon. Individuals who grew up with these narrative art forms now occupy key roles across the art world as artists, curators, collectors, and consumers. A watershed moment occurred in 2019 when the British Museum staged a major manga exhibition that drew its youngest-ever audience at the time. Subsequent institutional presentations have been mounted by venues such as Singapore's ArtScience Museum, Paris's Musée Guimet, Tokyo's National Art Center, and the Lucas Museum of Narrative Art in Los Angeles. Exhibitions like the one featuring Oscar Chan Yik-long at Hong Kong's M+ museum highlight the ongoing integration of these visual traditions into contemporary fine art spaces. Meanwhile, online auctions hosted by Christie's featuring Japanese subculture items have consistently outperformed initial presale estimates. Curators note that these narrative forms offer powerful frameworks for exploring pressing societal questions regarding identity, technology, and spirituality."
+      "technicalValue": 70,
+      "brandFit": 90,
+      "title": "Amie Song's Gu shi Featured in Biennale College Cinema",
+      "excerpt": "Directed by Amie Song, Gu shi follows a family of four arriving at a mysterious house, exploring crises and the fragility of memory.",
+      "content": "Directed by Amie Song, Gu shi centers on a family of four arriving at a mysterious house between the ocean and a forest, experiencing an unnamed crisis. After an accident leaves their son bedridden, the family turns to telling stories about the ocean. Haunted by recurring nightmares, the daughter begins sensing her missing childhood memories connect to the house and a girl in a green dress. Director Amie Song notes that the family dynamics serve as a political allegory for the contemporary moment, framing the narrative around a buried family secret as a meditation on the fragility of memory. Produced by Osmanthus Studios, Alien Makes Film, and Electric Eel Films, the project is presented under the auspices of La Biennale di Venezia."
     },
     {
       "id": "0f087e9d6ee548b33ea2",
@@ -418,24 +436,6 @@
       "title": "Victoria and Albert Museum Hosts Online Course on Ottoman Art",
       "excerpt": "The Victoria and Albert Museum has announced a five-week online course examining Ottoman art and architecture from the 14th century to the late 19th century.",
       "content": "The Victoria and Albert Museum is offering an online course titled Art of the Ottomans: Faith, Beauty and Power, exploring the artistic heritage of the Ottoman Empire. Scheduled to run from 22 February 2027 to 22 March 2027, the course is priced at 125.00 GBP. Led by art historian Dr. Antonia Gatward Cevizli, the programme guides participants through a visual journey spanning from the Green Mosque in Bursa to Dolmabahçe Palace in Istanbul. Running every Monday for five weeks, attendees will also receive an additional five weeks of access to lecture recordings. The curriculum covers a diverse array of subjects, including Iznik ceramics, carpets, manuscripts, and imperial architecture. Dr. Cevizli, who has previously lectured at Sabancı University, focuses on cultural exchanges between East and West. The course is open to participants aged 18 and over, with general booking having opened on 4 December 2026."
-    },
-    {
-      "id": "941dbc79439cef82c924",
-      "category": "Galleries & Museums",
-      "source": "The National Gallery, London",
-      "sourceDomain": "nationalgallery.org.uk",
-      "publishedAt": "2026-12-13T22:18:25.000Z",
-      "url": "https://www.nationalgallery.org.uk/paintings/camillo-procaccini-descent-into-limbo",
-      "image": "https://www.nationalgallery.org.uk/paintings/camillo-procaccini-descent-into-limbo",
-      "originalTitle": "Camillo Procaccini | Descent into Limbo | NG6714 - The National Gallery, London",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 35,
-      "brandFit": 85,
-      "title": "Camillo Procaccini's Long-Lost Descent into Limbo Enters the National Gallery",
-      "excerpt": "Surface on the Italian art market in 2017, Camillo Procaccini's 1598 painting Descent into Limbo has been allocated to the National Gallery collection in London.",
-      "content": "Painted around 1598 and 1599 by Camillo Procaccini, the lunette-shaped Descent into Limbo has entered the collection of the National Gallery in London. Measuring 55.2 by 111.6 centimeters, the oil-on-wood panel was accepted under the Cultural Gifts Scheme and allocated to the gallery. The painting originally belonged to the charterhouse in Pavia before monastic properties were confiscated during the Napoleonic era, later resurfacing on the Italian art market in 2017. Depicting Christ descending into the realm of the dead to liberate the patriarchs, the composition reflects the Counter-Reformation ideals advocated by Milan's Archbishop Carlo Borromeo. Its horizontal format echoes the original architectural setting above the sacristy door in Pavia. The gallery has constructed a bespoke frame mimicking the dark tones and patterns of the charterhouse's surviving woodcarvings. The work now hangs in Room 6, complementing other pieces from the monastery already held in the institution's collection."
     }
   ]
 }
