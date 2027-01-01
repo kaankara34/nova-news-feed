@@ -4,7 +4,7 @@
   "editorialPolicy": "NOVA Verified Premium Editorial Feed",
   "aiModel": "gemini-3.5-flash-lite",
   "language": "en",
-  "generatedAt": "2026-12-30T03:33:13.757Z",
+  "generatedAt": "2027-01-01T03:33:03.106Z",
   "retentionDays": 15,
   "categories": [
     "Art & Exhibitions",
@@ -26,7 +26,7 @@
     "Urban Transformation": 0,
     "Kadıköy": 0,
     "Technical & Legal": 0,
-    "Fashion & Luxury": 2
+    "Fashion & Luxury": 1
   },
   "coverage": {
     "Art & Exhibitions": {
@@ -70,13 +70,49 @@
       "targetMet": false
     },
     "Fashion & Luxury": {
-      "count": 2,
+      "count": 1,
       "target": 3,
       "targetMet": false
     }
   },
-  "total": 20,
+  "total": 19,
   "articles": [
+    {
+      "id": "32004c784bc455a91729",
+      "category": "Art & Exhibitions",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "publishedAt": "2026-12-31T14:30:00.000Z",
+      "url": "https://www.artnews.com/list/art-news/news/2027-art-preview-openings-exhibitions-biennials-1234811624/",
+      "image": "https://www.artnews.com/wp-content/uploads/2022/07/GettyImages-1403102319.jpg?w=1024",
+      "originalTitle": "2027 Preview: 20 Museum Openings, Art Exhibitions, and Biennials to Look Forward To - ARTnews.com",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 85,
+      "technicalValue": 50,
+      "brandFit": 90,
+      "title": "Museum Openings and Art Exhibitions Shape the 2027 Cultural Calendar",
+      "excerpt": "The arts and culture world is preparing to host numerous developments in 2027, ranging from the Documenta exhibition in Kassel to new museums opening in Paris and Las Vegas.",
+      "content": "The Documenta exhibition, held every five years in Kassel, Germany, is preparing to open its doors in June. The Centre Pompidou Francilien, opening in the Parisian suburb of Massy, will offer visitors the opportunity to observe the restoration processes of artworks. Meanwhile, the Las Vegas Museum of Art will begin its exhibition program in April with a selection from its collection. The Art Gallery of Ontario in Toronto will open its new 5-floor expansion for modern and contemporary art in September. The Metropolitan Museum of Art in New York will unveil its renovated galleries dedicated to West Asian and Cypriot art, while the Brooklyn Museum will display its African art collection in a new space in October. Canyon, a new museum opening on New York's Lower East Side, will focus on video and sound art. Tate Liverpool and Berlin's Pergamon Museum, which have been closed for renovations, are also among the institutions reopening to visitors this year."
+    },
+    {
+      "id": "941dbc79439cef82c924",
+      "category": "Galleries & Museums",
+      "source": "The National Gallery, London",
+      "sourceDomain": "nationalgallery.org.uk",
+      "publishedAt": "2026-12-29T13:20:29.000Z",
+      "url": "https://www.nationalgallery.org.uk/paintings/camillo-procaccini-descent-into-limbo",
+      "image": "https://www.nationalgallery.org.uk/paintings/camillo-procaccini-descent-into-limbo",
+      "originalTitle": "Camillo Procaccini | Descent into Limbo | NG6714 - The National Gallery, London",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 75,
+      "technicalValue": 60,
+      "brandFit": 80,
+      "title": "Camillo Procaccini's Long-Lost Painting Goes on Display at the National Gallery",
+      "excerpt": "Resurfacing on the Italian art market in 2017, Camillo Procaccini's 1598–99 painting 'Descent into Limbo' is now exhibited in Room 6 at the National Gallery in London.",
+      "content": "Executed around 1598–99 by Italian painter Camillo Procaccini, the oil-on-wood painting 'Descent into Limbo' resurfaced on the Italian art market in 2017 and has since entered the National Gallery collection. Originally positioned above a doorway in the New Sacristy of the Certosa di Pavia charterhouse before Napoleonic property confiscations, the lunette measures 55.2 by 111.6 cm. The horizontal composition depicts Christ liberating patriarchs, reflecting the rigorous spirituality promoted by Milan Archbishop Carlo Borromeo. Procaccini employed dramatic contrasts of light and darkness that echo Correggio's devotional style. Accepted under the Cultural Gifts Scheme from Todd Longstaffe-Gowan and Tim Knox, the work was allocated to the institution in 2026. A custom frame was constructed to mirror the original dark woodcarving patterns still present in the Pavia charterhouse. The painting joins other institutional holdings originating from the same northern Italian monastic complex."
+    },
     {
       "id": "6c95b5912c1c647db25f",
       "category": "Art & Exhibitions",
@@ -89,11 +125,47 @@
       "originalLanguage": "en",
       "contentMode": "full-source",
       "editorialScore": 90,
-      "technicalValue": 50,
-      "brandFit": 95,
-      "title": "Must-See Art Exhibitions Scheduled for 2027",
-      "excerpt": "International exhibitions featuring master artists such as Rembrandt, Caravaggio, and Frida Kahlo will anchor the global art calendar in 2027.",
-      "content": "International cultural institutions have announced major exhibition programming scheduled for the year 2027, featuring retrospectives of renowned historical artists. Fondation Beyeler in Switzerland is preparing to host the nation's first retrospective dedicated to Mexican painter Frida Kahlo, bringing together approximately 50 self-portraits and paintings on loan from public and private collections. In London, Tate Modern will mark the anniversary of Claude Monet's death with a survey staged in collaboration with the Musée de l'Orangerie, displaying more than 60 paintings that trace the artist's engagement with light and industrialisation. Meanwhile, the Detroit Institute of Arts will present an exhibition focused on the models of Italian Baroque painter Caravaggio, gathering roughly 30 works by the artist with support from the Italian Ministry of Culture. This represents the largest gathering of Caravaggio's works in the United States since 1985. Additional programming across London, Amsterdam, Paris, and New York will feature printmaking and biographical surveys of Rembrandt van Rijn throughout the year."
+      "technicalValue": 70,
+      "brandFit": 92,
+      "title": "Major 2027 Art Exhibitions Feature Frida Kahlo and Claude Monet",
+      "excerpt": "Major global art exhibitions scheduled for 2027 are set to bring together works by notable figures ranging from Frida Kahlo to Claude Monet and Caravaggio.",
+      "content": "The Fondation Beyeler in Switzerland is preparing to host a comprehensive retrospective exhibition focusing on the works of Frida Kahlo. Curated by Raphael Bouvier, this monographic exhibition will bring together approximately 50 portraits and self-portraits by the artist. Meanwhile, Tate Modern in London will stage a major exhibition marking the centenary of Claude Monet's death. Organized in collaboration with the Musée de l'Orangerie in Paris, the event will explore the artist's fascination with the transient effects of light and weather through more than 60 paintings. The Detroit Institute of Arts will present an exhibition featuring approximately 30 paintings centered on the models of Italian Baroque painter Caravaggio. Supported by the Italian Ministry of Culture, this selection aims to examine the social and economic dynamics behind the figures in the artist's compositions. The Royal Academy of Arts in London and the Metropolitan Museum of Art in New York are among other notable institutions scheduling Rembrandt exhibitions throughout the year."
+    },
+    {
+      "id": "40d334d9684f36562b61",
+      "category": "Art & Exhibitions",
+      "source": "ARTnews.com",
+      "sourceDomain": "artnews.com",
+      "publishedAt": "2026-12-28T17:53:04.000Z",
+      "url": "https://www.artnews.com/art-news/news/sanaz-askari-sheikh-zayed-art-curator-middle-east-market-1234811767/",
+      "image": "https://www.artnews.com/wp-content/uploads/2026/12/split-image-1000-12.jpg?w=1000",
+      "originalTitle": "Sanaz Askari, Advisor and Curator, Discusses the Middle East’s Art Market Boom - ARTnews.com",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 78,
+      "technicalValue": 65,
+      "brandFit": 82,
+      "title": "Sanaz Askari Discusses the Middle East's Art Market Boom and Collections",
+      "excerpt": "Curator and adviser Sanaz Askari discusses the evolution of the Middle East art market and opening Sheikh Zayed's collection at Al Bateen Palace.",
+      "content": "While the Middle East art market continues to grow despite regional political unrest, new initiatives such as Art Basel Qatar, Frieze Abu Dhabi, and Guggenheim Abu Dhabi have been launched. This active scene has encouraged auction houses like Christie's and Sotheby's to deepen their ties with the region. One of the UAE's prominent collectors, Sheikh Zayed bin Sultan bin Khalifa Al Nahyan, recently opened his extensive collection to the public for the first time with the help of adviser and curator Sanaz Askari. The tour at Al Bateen Palace during Frieze Abu Dhabi showcased between 1,200 and 1,500 works. Askari, who has worked in the UAE for nearly 20 years, previously founded the art incubator The Mine and managed youth-focused cultural strategies for the Dubai Media Office. Askari and Sheikh Zayed continue to collaborate on initiatives that support artists and highlight collections centered on the human condition."
+    },
+    {
+      "id": "0884be95c2f132a292d7",
+      "category": "Architecture & Design",
+      "source": "Wallpaper*",
+      "sourceDomain": "wallpaper.com",
+      "publishedAt": "2026-12-27T22:52:39.000Z",
+      "url": "https://www.wallpaper.com/travel/hotels/nomad-singapore-review",
+      "image": "https://cdn.mos.cms.futurecdn.net/BWGWn4H9CUhvp9NJNhGrzG-2500-80.jpg",
+      "originalTitle": "This new Singapore hotel has a 14-storey waterfall cascading down its façade - Wallpaper*",
+      "originalLanguage": "en",
+      "contentMode": "full-source",
+      "editorialScore": 88,
+      "technicalValue": 85,
+      "brandFit": 90,
+      "title": "New Singapore Hotel on Orchard Road Features a 14-Storey Waterfall Facade",
+      "excerpt": "Designed by WOHA, the new NoMad hotel in Singapore features green terraces, a 14-storey waterfall facade, and 173 rooms, incorporating numerous original artworks by local creators.",
+      "content": "Located on Singapore's Orchard Road, the new NoMad hotel is designed as a slender tower wrapped in green terraces by architects WOHA, featuring a 14-storey waterfall cascading down its facade. Accommodating 173 rooms and four food and beverage outlets, the property features an open-air reception on the fifth level beside the pool. Interior designer Kevin Klein incorporated nearly 2,000 pieces of art, predominantly by Singapore-based artists, throughout the building. The 19th floor houses the NoMad Grill, led by Lorenz Hoja, serving live-fire dry-aged steaks, alongside the Tropicana Club, which references 1960s Singapore cabaret. Amenities include a 40-metre pool on the fifth level and the adjoining Lù Bar. Room rates start from 500 Singapore dollars per night."
     },
     {
       "id": "636c411ef5af46a4e580",
@@ -178,12 +250,12 @@
       "originalTitle": "Industry Accreditation - La Biennale di Venezia",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 75,
-      "technicalValue": 60,
-      "brandFit": 85,
-      "title": "Venice Film Festival Announces Industry Accreditation and Application Schedule",
-      "excerpt": "La Biennale di Venezia has announced industry accreditation guidelines, fees, and deadlines for the upcoming Venice Production Bridge during the 84th Venice International Film Festival.",
-      "content": "La Biennale di Venezia aims to secure certification for its carbon footprint calculation under the ISO 14067 standard and achieve carbon neutrality across its scheduled events. The Venice Production Bridge will take place from 2 September to 7 September 2027, alongside the 84th edition of the Venice International Film Festival running from 1 September to 11 September 2027. Accreditation is divided into three tiers: Industry Gold, Industry Trade, and Industry Professional. Early bird applications close on 3 June 2027, with online payment required by 10 June 2027 at 2:30 pm CET. Full fee requests can be submitted until 29 July 2027, and online payments must be completed by 5 August 2027 at 2:30 pm CET. Late applications open on 30 July 2027, with payment available online or at the Accreditation Desk. Applicants must submit official documentation proving active engagement in the audio-visual sector. The issuance of accreditations remains at the sole discretion of La Biennale di Venezia."
+      "editorialScore": 85,
+      "technicalValue": 70,
+      "brandFit": 90,
+      "title": "Industry Accreditation Details Announced for the Venice International Film Festival",
+      "excerpt": "La Biennale di Venezia has detailed the accreditation categories, fees, and deadlines for the upcoming Venice International Film Festival, aligned with carbon footprint reduction targets.",
+      "content": "La Biennale di Venezia has outlined the accreditation framework, fees, and deadlines for the upcoming 84th edition of the Venice International Film Festival. Operating under a commitment to obtain ISO 14067 carbon footprint certification and achieve event carbon neutrality, the organization structured its industry credentials into Gold, Trade, and Professional tiers. Early bird fees are set at 300 euros for Gold, 250 euros for Trade, and 200 euros for Professional, requiring requests by June 3, 2027. Full fee requests submitted by July 29, 2027, increase to 350 euros, 300 euros, and 250 euros respectively, with online payments due by August 5. Late applications starting July 30 incur fees of 450 euros, 400 euros, and 350 euros. Applicants must submit verified professional documentation in either Italian or English to substantiate their industry activity over the past three years. The Venice Production Bridge will run from September 2 to 7, 2027, alongside the main festival dates spanning September 1 through 11."
     },
     {
       "id": "2372f3ada438cce4d825",
@@ -196,12 +268,12 @@
       "originalTitle": "Perkin&Will’s Suzhou Science and Technology Museum Melds Nature with Futuristic Architecture - Architectural Record",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 88,
-      "technicalValue": 85,
-      "brandFit": 90,
-      "title": "Perkins&Will's Suzhou Science and Technology Museum Melds Nature with Futuristic Architecture",
-      "excerpt": "Completed in Suzhou, China, the Suzhou Science and Technology Museum features a futuristic structure lifted on massive mushroom columns. The design team successfully integrated nature with the city's industrial heritage.",
-      "content": "Constructed in Suzhou, China, the Suzhou Science and Technology Museum sits at the base of Lion Mountain and along the edge of a lake. Designed by Perkins&Will, the 678,000-square-foot structure is elevated on four immense mushroom columns that allow the landscape to flow beneath it. Design director Ralph Johnson notes that the scheme was selected primarily for its strong links to the mountain and surrounding landscape. The building's sinuous form is wrapped in brushed aluminum panels arranged in a crisscrossing pattern that references Suzhou's historic silk industry. Landscape lead Zan Stewart incorporated rain gardens featuring native plants to filter runoff and protect the adjacent lake. Spanning one below-grade level and three upper floors, the museum houses seven permanent galleries dedicated to the natural world, physics, and regional technological history. A viewing platform at the tip of the structure's cantilever overlooks the lake and Lion Mountain."
+      "editorialScore": 85,
+      "technicalValue": 80,
+      "brandFit": 88,
+      "title": "Suzhou Science and Technology Museum Blends Organic Design with Futuristic Architecture",
+      "excerpt": "Designed by Perkins&Will, the 678,000-square-foot Suzhou Science and Technology Museum integrates organic landscape with futuristic architecture. Located at the base of Lion Mountain, the structure features green roofs, photovoltaic panels, and immersive galleries.",
+      "content": "Situated at the base of Lion Mountain in Suzhou, China, the new Science and Technology Museum designed by Perkins&Will spans 678,000 square feet. The structure rests on four immense mushroom-shaped columns, allowing the site and visitors to flow beneath and through it. Wrapped in a woven-patterned aluminum rainscreen, the sinuous form features a planted roof and walking paths that connect to mountain trails on one end and jut out over a lake with photovoltaic panels on the other. Serving as the final component of a 180-acre cultural campus master-planned by TLS Landscape, the museum integrates surrounding rain gardens designed to protect the local watershed. The interior spans one below-grade level and three above-ground floors, housing seven permanent galleries dedicated to the natural world, physics, and local technological history, alongside classrooms, cafés, and theaters. A continuous circulation route culminates in a viewing platform at the tip of the cantilever, overlooking both the lake and Lion Mountain."
     },
     {
       "id": "9f2b882c19294036cc56",
@@ -240,24 +312,6 @@
       "content": "A multidisciplinary team led by Snøhetta and Batlleiroig has been selected to design Liceu Mar, a cultural venue for the Gran Teatre del Liceu in Barcelona. Situated on the Moll d'Espanya in Port Vell near the historic center, the development covers 46,000 square meters. The project is a collaboration between the Gran Teatre del Liceu and the Port of Barcelona as part of the second major transformation of Port Vell. The winning scheme, titled 'Ona de Llum', was chosen from 55 international submissions following an anonymous evaluation process that weighed architectural quality, acoustic needs, and spatial permeability. The proposal treats the building as a landscape, dedicating the majority of the site to public spaces, pedestrian connections, and waterfront views. The cultural program will encompass a new opera center, educational activities, and a dance season. The development now transitions into architectural advancement and institutional coordination, with municipal and port entities managing construction and public space transformation respectively."
     },
     {
-      "id": "70b3a28be5da9fd2a0f9",
-      "category": "Architecture & Design",
-      "source": "Wallpaper*",
-      "sourceDomain": "wallpaper.com",
-      "publishedAt": "2026-12-23T05:00:00.000Z",
-      "url": "https://www.wallpaper.com/architecture/residential/top-10-houses-of-2026",
-      "image": "https://cdn.mos.cms.futurecdn.net/Zg5vJwRWXsBkSo4xmWjgdc-2000-80.jpg",
-      "originalTitle": "The top 10 houses of 2026, as picked by architecture director Ellie Stathaki - Wallpaper*",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 90,
-      "technicalValue": 85,
-      "brandFit": 95,
-      "title": "Wallpaper* Architecture Director Ellie Stathaki Picks the Top 10 Houses for 2026",
-      "excerpt": "Wallpaper* architecture director Ellie Stathaki has curated the most notable residential designs of 2026. Spanning diverse geographies and approaches, this selection highlights the breadth of contemporary architecture.",
-      "content": "Wallpaper* architecture director Ellie Stathaki has reviewed the past year's residential architecture to select the top 10 houses for 2026. The curation spans a wide variety of projects, ranging from a sensitively updated urban residence in the historic fabric of Kyoto, Japan, to a modest dwelling in Gujarat, India, anchored around two existing sapodilla trees. Other notable selections include a Cape Town home perched on a sloped site to maximize long vistas, and a South Florida residence that challenges local zoning restrictions. The list also features a sculptural, brutalist-inspired Australian home, a zoomorphic camp design in New Mexico, a modest timber structure in Nova Scotia, an urban sanctuary nestled among palm trees in São Paulo, a coastal retreat off the Lagos lagoon in Nigeria, and a modernist-influenced family residence near London. Together, these projects demonstrate how contemporary residential architects respond to distinct regional contexts, topography, and client briefs."
-    },
-    {
       "id": "6a44824f67be9e212011",
       "category": "Galleries & Museums",
       "source": "The National Gallery, London",
@@ -271,9 +325,9 @@
       "editorialScore": 80,
       "technicalValue": 65,
       "brandFit": 85,
-      "title": "National Gallery Acquires New Works for Collection",
-      "excerpt": "The National Gallery in London has added works by Italian painter Camillo Procaccini and Dutch painter Isaac de Moucheron to its collection.",
-      "content": "The National Gallery in London is featuring newly acquired works by artists joining its collection for the first time. Camillo Procaccini's 1598–1599 panel painting 'Descent into Limbo' was accepted under the Cultural Gifts Scheme by HM Government and allocated to the gallery in 2026. Originally set into a monastery near Milan, the work depicts a rare subject in Italian painting. Meanwhile, Dutch painter Isaac de Moucheron's 'A view of the Vatican, looking south', created around 1710–20, was acquired through the support of Brian and Janice Capstick. The canvas captures a Rome skyline with a spontaneous perspective. Both works went on special display for the Christmas season starting December 9, 2026. Gallery directors expressed gratitude for the government scheme and private support that enabled the acquisitions. The paintings are currently exhibited in designated rooms within the gallery, offering visitors an opportunity to view these recent additions to the institution's permanent holdings."
+      "title": "National Gallery Unveils Two Recent Acquisitions in Christmas Display",
+      "excerpt": "The National Gallery in London has placed two recently acquired paintings on special display starting 9 December 2026, marking the entry of works by Camillo Procaccini and Isaac de Moucheron into its collection.",
+      "content": "Two paintings with historical links to Italy have entered the National Gallery collection for the first time and are on special display for the Christmas season from 9 December 2026. Camillo Procaccini's 1598–99 work 'Descent into Limbo' was accepted under the Cultural Gifts Scheme by HM Government and allocated to the Gallery in 2026. Originally set into the panelling above a doorway in the Certosa monastery near Milan, the lunette-shaped panel depicts Christ liberating figures after the Crucifixion. Additionally, 'A view of the Vatican, looking south', created around 1710–20 by Dutch painter Isaac de Moucheron, was acquired in 2026 through support from Brian and Janice Capstick. This canvas captures the Rome skyline and St Peter's Basilica from an unusual perspective, anticipating later open-air painting traditions. National Gallery Director Sir Gabriele Finaldi expressed gratitude for the government scheme and private contributions that enabled the acquisitions. Arts Council England representatives noted that the Cultural Gifts Scheme continues to facilitate public-spirited giving, allowing institutions to house remarkable artworks. Procaccini's painting is exhibited in Room 6, while de Moucheron's work is displayed in Room 39."
     },
     {
       "id": "d147faca510799922d20",
@@ -312,24 +366,6 @@
       "content": "The Louvre Museum will host over 150 works from the Centre Pompidou's collection as part of its 'Constellation' programme during renovations. Titled 'The Object', the exhibition will run from 17 February to 30 August 2027 in the Richelieu Wing. Organized in partnership with the British Museum, 'Amazons: Myths and Battles' will be presented in the Hall Napoléon from 14 April to 12 July 2027. Celebrating the bicentennial of the Department of Egyptian Antiquities, 'Revoir Sethi' will run from 30 June to 15 December 2027 in the Mezzanine Napoléon, showcasing around one hundred objects including the recently restored relief of Pharaoh Seti I. Additionally, an exhibition dedicated to the sculptor Antonio Canova is scheduled from 6 October 2027 to 3 January 2028 in the Hall Napoléon."
     },
     {
-      "id": "15845735622bdc689a12",
-      "category": "Art & Exhibitions",
-      "source": "Artforum",
-      "sourceDomain": "artforum.com",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "url": "https://www.artforum.com/lists/sam-bardaouil-top-ten/",
-      "image": "https://www.artforum.com/wp-content/uploads/2026/12/7-2023AC59461-produced_mol___.jpg?w=650",
-      "originalTitle": "Sam Bardaouil: The Politics of Aesthetic Pleasure - Artforum",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 82,
-      "technicalValue": 70,
-      "brandFit": 85,
-      "title": "Canicula Exhibition Examines Themes of Technological Overload and Propaganda",
-      "excerpt": "Held at the Complesso dell'Ospedaletto in Venice, the Canicula exhibition brings together eight moving-image installations addressing a cultural landscape of technological overload and inequality.",
-      "content": "Curated by Alessandro Rabottini and Leonardo Bigazzi and presented by Fondazione In Between Art Film at the Complesso dell'Ospedaletto in Venice, the Canicula exhibition explores individual and collective responses to a cultural landscape shaped by technological overload, inequality, and propaganda. Among the eight moving-image installations featured in the exhibition, Janis Rafa's 2026 single-channel video Baby I’m Yours, Forever stands out. Installed on a large freestanding LED wall inside the Church of Santa Maria dei Derelitti, the 17-minute work unfolds through linked, nearly static tableaux accompanied by an 8.1 surround sound system. Filmed inside a meat refrigeration facility, the claustrophobic staging intertwines flesh, machinery, and feverish dancing, making pleasure difficult to disentangle from the systems processing bodies for consumption. This uncomfortable proximity allows an image to remain simultaneously beautiful, seductive, and almost unbearable."
-    },
-    {
       "id": "be2646273f86dce2758e",
       "category": "Construction",
       "source": "Engineering News-Record",
@@ -343,27 +379,9 @@
       "editorialScore": 75,
       "technicalValue": 85,
       "brandFit": 80,
-      "title": "Deep Foundations and Geological Challenges Anchor Tampa's Pendry Tower",
-      "excerpt": "The 39-story Pendry Tampa tower relies on 232 drilled shafts extending up to 284 feet deep to overcome subsurface karst formations and an active artesian spring.",
-      "content": "Construction crews for the Pendry Tampa Hotel and Residences faced geological challenges including a large karst formation and an active artesian spring beneath the property. General contractor Coastal Construction addressed these issues by installing 232 drilled shafts extending as deep as 284 feet below grade. The roughly $413-million, 39-story tower rests on those shafts and two 8-ft-thick concrete mat foundations. Developed by Two Roads Development, the project features design architecture by Arquitectonica, with structural engineering by DeSimone Consulting Engineering and geotechnical engineering by Langan. Construction began in August 2023, with completion anticipated in summer 2027. Dewatering required 24-hour pumps and well systems to manage artesian water before discharging into the stormwater system. The exterior envelope involves more than 10 trades, incorporating ornamental metal fins and a metal feature known as the sail across upper levels."
-    },
-    {
-      "id": "6350691d150c46517aad",
-      "category": "Art & Exhibitions",
-      "source": "ARTnews.com",
-      "sourceDomain": "artnews.com",
-      "publishedAt": "2026-12-18T14:00:00.000Z",
-      "url": "https://www.artnews.com/art-news/artists/alex-da-corte-stop-motion-animation-opera-the-party-marisol-1234811076/",
-      "image": "https://www.artnews.com/wp-content/uploads/2026/12/WhoIsThere_13.jpg?w=1024",
-      "originalTitle": "How Alex Da Corte Reimagined Marisol’s ‘The Party’ as a Stop-Motion Animation Opera - ARTnews.com",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 84,
-      "technicalValue": 75,
-      "brandFit": 86,
-      "title": "Alex Da Corte Reimagines Marisol Sculpture in Stop-Motion Opera",
-      "excerpt": "Artist Alex Da Corte adapted Marisol's 1965-66 sculpture The Party into a nearly 90-minute stop-motion opera. Currently on view at Buffalo AKG Art Museum, the work travels next to the Philadelphia Museum of Art.",
-      "content": "Artist Alex Da Corte transformed Marisol's iconic 1965-66 sculpture The Party into a nearly 90-minute, three-act stop-motion opera. Currently on view at the Buffalo AKG Art Museum, the production will travel to the Philadelphia Museum of Art in the city where Da Corte has long been based. Developed over six years, Da Corte recreated each of Marisol's 15 figures at one-third scale, making them approximately 18 inches tall. Working with lead animator Matt Bogacki, the team researched source photographs of Marisol in publications like Life. In a key alteration, the cast sculptures of Marisol's face were replaced with casts of Da Corte's face. The figures sing an opera primarily in Spanish, with composer Austin Fisher collaborating on the music and Buffalo AKG artistic director Cathleen Chaffey serving as curator and consultant. Da Corte emphasized the handmade nature of the production and the labor of numerous collaborators. Animators created 17 different mouth positions, with demo vocalist Liesl Quigley performing the opera beforehand. The work pays tribute to Marisol and to Da Corte's family and his early years spent in Venezuela."
+      "title": "Deep Foundations Overcome Geological Challenges at Tampa's Pendry Tower",
+      "excerpt": "Construction of the 39-story Pendry Tower in Tampa utilized 232 drilled shafts and concrete mat foundations to overcome challenging karst formations and artesian groundwater. The development combines residential and hotel spaces.",
+      "content": "The approximately $413-million Pendry Tampa tower project required an extensive subterranean foundation effort after encounter with a large karst formation and an active artesian spring. General contractor Coastal Construction installed 232 drilled shafts extending as deep as 284 ft below grade, supported by two 8-ft-thick concrete mat foundations. Developed by Two Roads Development, the 39-story structure features design by Arquitectonica, architect-of-record Adache Group Architects, and structural engineering by DeSimone Consulting Engineering. Subsurface voids required extensive permanent steel casing solutions developed alongside Bauer Foundation Corp. and Langan. To manage artesian groundwater during excavation, crews operated up to 15 diesel-powered pumps around the clock. Mass concrete placements for the heavy mats incorporated embedded water-cooling pipes to control hydration temperatures. Additional structural reinforcement included over 350 embedded steel components within columns and shear walls to resist lateral and shear loads. The nearly 1.4-million-square-foot development combines hotel rooms and residences."
     },
     {
       "id": "736aea48e4c0f11fff90",
@@ -394,48 +412,12 @@
       "originalTitle": "Gu shi - La Biennale di Venezia",
       "originalLanguage": "en",
       "contentMode": "full-source",
-      "editorialScore": 80,
-      "technicalValue": 70,
-      "brandFit": 90,
-      "title": "Amie Song's Gu shi Featured in Biennale College Cinema",
-      "excerpt": "Directed by Amie Song, Gu shi follows a family of four arriving at a mysterious house, exploring crises and the fragility of memory.",
-      "content": "Directed by Amie Song, Gu shi centers on a family of four arriving at a mysterious house between the ocean and a forest, experiencing an unnamed crisis. After an accident leaves their son bedridden, the family turns to telling stories about the ocean. Haunted by recurring nightmares, the daughter begins sensing her missing childhood memories connect to the house and a girl in a green dress. Director Amie Song notes that the family dynamics serve as a political allegory for the contemporary moment, framing the narrative around a buried family secret as a meditation on the fragility of memory. Produced by Osmanthus Studios, Alien Makes Film, and Electric Eel Films, the project is presented under the auspices of La Biennale di Venezia."
-    },
-    {
-      "id": "0f087e9d6ee548b33ea2",
-      "category": "Fashion & Luxury",
-      "source": "WWD",
-      "sourceDomain": "wwd.com",
-      "publishedAt": "2026-12-16T21:10:24.000Z",
-      "url": "https://wwd.com/fashion-news/fashion-features/bfc-kings-foundation-free-studio-space-designers-london-1239502595/",
-      "image": "https://wwd.com/wp-content/uploads/2026/12/BFC-GROUP-new-studio-space-resized.jpg?crop=0px%2C242px%2C2048px%2C1146px&resize=1000%2C563",
-      "originalTitle": "The British Fashion Council, King’s Foundation Unveil Free Studio Space for Emerging Designers - WWD",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 70,
-      "brandFit": 90,
-      "title": "British Fashion Council and Foundation Launch Free Studio Space for Designers",
-      "excerpt": "The British Fashion Council and The King's Foundation opened a shared studio space in east London to house six designers. The two-year residency program offers mentoring and business support.",
-      "content": "The British Fashion Council and The King's Foundation have launched a shared studio space at Trinity Buoy Wharf in east London to support emerging design talent. The facility can accommodate six designers simultaneously, marking the debut of the Council's Fashion House initiative under its 2030 Access, Creativity, Growth strategy. Six selected designers—Barnaby Horn, Benny Andallo, Yodea Marquel Williams, Ariello Uno-Ekwang, Stella Efua, and Ruth Kent—settled into the space and will receive a two-year residency alongside mentorship from industry veterans such as Daniel Marks and Ida Petersson. A report published by the Greater London Authority indicated that London's fashion design and manufacturing sector lost 25 percent of its working space between 2022 and 2025. Ruth Kent, one of the resident designers, noted that the program allows funds otherwise spent on expensive London studio rent to be invested directly into business development. British Fashion Council Chief Executive Officer Laura Weir stated that access to space remains a primary obstacle on the path to industry success. The King's Foundation operates as a global educational charity established in 1990 by King Charles III, maintaining partnerships at Trinity Buoy Wharf since 2024."
-    },
-    {
-      "id": "f547041b1e256a8e0d60",
-      "category": "Galleries & Museums",
-      "source": "Victoria and Albert Museum",
-      "sourceDomain": "vam.ac.uk",
-      "publishedAt": "2026-12-16T02:29:15.000Z",
-      "url": "https://www.vam.ac.uk/event/rbXnxQ4lDP/o27008-art-of-the-ottomans-faith-beauty-and-power",
-      "image": "https://assets-cdn.vam.ac.uk/2026/10/02/16/01/18/ad6e5788-aecf-4498-8cb8-b0ec28050d92/art-of-the-ottomans-faith-beauty-and-power-online_640.jpg",
-      "originalTitle": "Art of the Ottomans: Faith, Beauty and Power - Victoria and Albert Museum",
-      "originalLanguage": "en",
-      "contentMode": "full-source",
-      "editorialScore": 85,
-      "technicalValue": 70,
-      "brandFit": 90,
-      "title": "Victoria and Albert Museum Hosts Online Course on Ottoman Art",
-      "excerpt": "The Victoria and Albert Museum has announced a five-week online course examining Ottoman art and architecture from the 14th century to the late 19th century.",
-      "content": "The Victoria and Albert Museum is offering an online course titled Art of the Ottomans: Faith, Beauty and Power, exploring the artistic heritage of the Ottoman Empire. Scheduled to run from 22 February 2027 to 22 March 2027, the course is priced at 125.00 GBP. Led by art historian Dr. Antonia Gatward Cevizli, the programme guides participants through a visual journey spanning from the Green Mosque in Bursa to Dolmabahçe Palace in Istanbul. Running every Monday for five weeks, attendees will also receive an additional five weeks of access to lecture recordings. The curriculum covers a diverse array of subjects, including Iznik ceramics, carpets, manuscripts, and imperial architecture. Dr. Cevizli, who has previously lectured at Sabancı University, focuses on cultural exchanges between East and West. The course is open to participants aged 18 and over, with general booking having opened on 4 December 2026."
+      "editorialScore": 75,
+      "technicalValue": 60,
+      "brandFit": 80,
+      "title": "Gu shi Directed by Amie Song Announced Under Biennale College Cinema",
+      "excerpt": "Directed by Amie Song, the film Gu shi has been presented under Biennale College Cinema as a co-production involving the United States, Hong Kong SAR, and Thailand.",
+      "content": "Directed by Amie Song, Gu shi has been detailed as part of the Biennale College Cinema initiative. The feature involves production backing from Osmanthus Studios, Alien Makes Film, and Electric Eel Films, with international collaboration spanning the United States, Hong Kong SAR, and Thailand. The narrative follows a family experiencing an unusual isolation in a secluded house, exploring themes of memory, trauma, and political allegory as articulated in the director statement. Yican Zheng serves as the set designer. Key production representatives include Joyce Yueyi Xing for Osmanthus Studios and Alien Makes Film, alongside Anocha Suwichakornpong for Electric Eel Films. Press operations for the project are coordinated through La Biennale di Venezia and TAKA PR."
     }
   ]
 }
